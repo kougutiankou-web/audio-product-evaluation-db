@@ -1,0 +1,10 @@
+{
+  "name": "audio-product-evaluation-db",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node serve_local_app.js",
+    "validate": "node validate_audio_db.js audio_db.with_sources.json",
+    "check": "node --check serve_local_app.js && node --check api/research.js"
+  }
+}

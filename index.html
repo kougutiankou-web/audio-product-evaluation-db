@@ -1,0 +1,1565 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>オーディオ製品 評価データベース</title>
+  <style>
+    :root {
+      --color-background-base: #111827;
+      --color-background-primary: #1F2937;
+      --color-background-secondary: #374151;
+      --color-text-primary: #F9FAFB;
+      --color-text-secondary: #9CA3AF;
+      --color-border-primary: #4B5563;
+      --color-border-secondary: #374151;
+      --color-border-tertiary: #4B5563;
+      --border-radius-sm: 4px;
+      --border-radius-md: 8px;
+      --border-radius-lg: 16px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background-color: var(--color-background-base); color: var(--color-text-primary); line-height: 1.5; padding: 20px; }
+    .container { max-width: 900px; margin: 0 auto; }
+    header { margin-bottom: 2rem; }
+    h1 { font-size: 24px; margin-bottom: 8px; display: flex; align-items: center; gap: 10px; }
+    .cloud-icon { font-size: 20px; }
+    .header-desc { font-size: 13px; color: var(--color-text-secondary); margin-bottom: 16px; }
+
+    .status-box { background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); color: #10B981; padding: 12px; border-radius: var(--border-radius-md); font-size: 13px; text-align: center; margin-bottom: 20px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px; }
+    .status-error { background: rgba(239, 68, 68, 0.1); border-color: rgba(239, 68, 68, 0.2); color: #EF4444; }
+
+    .search-box { display: flex; gap: 12px; margin-bottom: 24px; position: relative; }
+    .search-input { flex: 1; padding: 12px 16px; font-size: 16px; background: var(--color-background-primary); border: 1px solid var(--color-border-primary); color: white; border-radius: var(--border-radius-md); }
+    .search-input:focus { outline: none; border-color: #3b82f6; box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.3); }
+    .search-btn { padding: 10px 24px; font-size: 15px; font-weight: 500; background: #3b82f6; color: white; border: none; border-radius: var(--border-radius-md); cursor: pointer; }
+    .ai-research-card { background: rgba(59, 130, 246, 0.08); border: 1px solid rgba(59, 130, 246, 0.22); border-radius: var(--border-radius-lg); padding: 0; margin: 0 0 22px; overflow: hidden; }
+    .ai-research-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; padding: 16px 18px; cursor: pointer; user-select: none; background: rgba(59, 130, 246, 0.08); }
+    .ai-research-head:hover { background: rgba(59, 130, 246, 0.13); }
+    .ai-research-toggle { display: inline-flex; align-items: center; gap: 8px; }
+    .ai-research-toggle .rot-icon { color: var(--color-text-secondary); }
+    .ai-research-body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.35s cubic-bezier(0.4, 0, 0.2, 1); }
+    .ai-research-body.is-open { grid-template-rows: 1fr; }
+    .ai-research-inner { overflow: hidden; padding: 0 18px; }
+    .ai-research-body.is-open .ai-research-inner { padding-top: 14px; padding-bottom: 18px; }
+    .ai-research-title { font-size: 16px; font-weight: 900; color: var(--color-text-primary); }
+    .ai-research-sub { color: var(--color-text-secondary); font-size: 12px; margin-top: 3px; line-height: 1.5; }
+    .ai-research-row { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    @media(min-width:720px) { .ai-research-row { grid-template-columns: 1fr auto; align-items: end; } }
+    .ai-research-input { width: 100%; padding: 11px 13px; background: var(--color-background-primary); border: 1px solid var(--color-border-primary); color: var(--color-text-primary); border-radius: var(--border-radius-md); font-size: 14px; }
+    .ai-key-row { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 10px; }
+    @media(min-width:720px) { .ai-key-row { grid-template-columns: 1fr auto; align-items: center; } }
+    .ai-provider-row { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 10px; }
+    @media(min-width:720px) { .ai-provider-row { grid-template-columns: 220px 1fr; align-items: center; } }
+    .ai-provider-select { width: 100%; padding: 11px 13px; background: var(--color-background-primary); border: 1px solid var(--color-border-primary); color: var(--color-text-primary); border-radius: var(--border-radius-md); font-size: 14px; }
+    .ai-key-input { width: 100%; padding: 11px 13px; background: #0B1220; border: 1px solid rgba(139, 92, 246, 0.45); color: var(--color-text-primary); border-radius: var(--border-radius-md); font-size: 14px; }
+    .ai-key-toggle { display: inline-flex; align-items: center; gap: 7px; color: var(--color-text-secondary); font-size: 12px; font-weight: 800; white-space: nowrap; user-select: none; }
+    .ai-safety-note { margin-top: 10px; padding: 10px 12px; border-radius: var(--border-radius-md); background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.22); color: var(--color-text-secondary); font-size: 12px; line-height: 1.6; }
+    .ai-safety-note strong { color: #A7F3D0; }
+    .ai-research-btn { background: #8B5CF6; color: white; border: none; border-radius: var(--border-radius-md); padding: 11px 16px; font-size: 14px; font-weight: 900; cursor: pointer; white-space: nowrap; }
+    .ai-research-btn:disabled { opacity: 0.55; cursor: wait; }
+    .ai-research-status { margin-top: 12px; color: var(--color-text-secondary); font-size: 12px; line-height: 1.6; }
+    .ai-draft { margin-top: 14px; background: var(--color-background-primary); border: 1px solid var(--color-border-tertiary); border-radius: var(--border-radius-md); padding: 16px; }
+    .ai-draft-top { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; margin-bottom: 12px; }
+    .ai-draft-name { font-size: 18px; font-weight: 900; }
+    .ai-draft-badge { color: #DDD6FE; background: rgba(139, 92, 246, 0.18); border: 1px solid rgba(139, 92, 246, 0.35); border-radius: 999px; padding: 4px 9px; font-size: 11px; font-weight: 900; white-space: nowrap; }
+    .ai-draft-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px; margin: 12px 0; }
+    .ai-draft-metric { background: var(--color-background-secondary); border-radius: var(--border-radius-sm); padding: 8px 10px; font-size: 12px; }
+    .ai-draft-metric strong { display: block; color: var(--color-text-primary); font-size: 16px; margin-bottom: 2px; }
+    .ai-draft-text { color: var(--color-text-secondary); font-size: 13px; line-height: 1.65; margin-top: 10px; }
+    .ai-draft-list { margin-top: 10px; display: grid; gap: 6px; color: var(--color-text-secondary); font-size: 13px; }
+    .ai-draft-sources { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .sort-controls { display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin: -10px 0 18px; }
+    .sort-label { color: var(--color-text-secondary); font-size: 12px; font-weight: 700; margin-right: 2px; }
+    .sort-btn { border: 1px solid var(--color-border-tertiary); background: var(--color-background-primary); color: var(--color-text-secondary); border-radius: 999px; padding: 7px 12px; font-size: 12px; font-weight: 800; cursor: pointer; transition: all 0.2s; }
+    .sort-btn:hover { border-color: #3b82f6; color: var(--color-text-primary); }
+    .sort-btn.is-active { background: rgba(59, 130, 246, 0.15); border-color: #3b82f6; color: #93C5FD; }
+    .view-divider { width: 1px; height: 22px; background: var(--color-border-tertiary); margin: 0 2px; }
+
+    #category-container { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; margin-bottom: 20px; align-items: start; }
+    .brand-group { border: 1px solid var(--color-border-tertiary); border-radius: var(--border-radius-md); background: var(--color-background-primary); overflow: hidden; }
+    .brand-group[open] { grid-column: 1 / -1; }
+    .brand-label { font-size: 14px; font-weight: 700; color: var(--color-text-primary); padding: 12px 16px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--color-background-secondary); user-select: none; }
+    .brand-group[open] .arrow { transform: rotate(180deg); }
+    .arrow { transition: transform 0.3s; font-size: 12px; }
+
+    .chips { padding: 12px; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+    .chip { width: 100%; text-align: left; font-size: 13px; padding: 10px 12px; border: 1px solid var(--color-border-secondary); border-radius: 6px; cursor: pointer; background: var(--color-background-primary); color: var(--color-text-primary); transition: all 0.2s; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .chip:hover { background: var(--color-background-secondary); border-color: #3b82f6; }
+    .chip-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .chip-meta { display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .chip-tag { font-size: 10px; color: var(--color-text-secondary); background: var(--color-background-secondary); padding: 2px 6px; border-radius: 4px; white-space: nowrap; flex-shrink: 0; font-weight: 600; }
+    .chip-score { color: #93C5FD; border: 1px solid rgba(147, 197, 253, 0.25); }
+    .match-tool { background: var(--color-background-primary); border: 1px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 0; margin: 0 0 22px; overflow: hidden; }
+    .match-tool.in-card { margin: 1rem 0 0; border-radius: var(--border-radius-md); background: rgba(59, 130, 246, 0.05); }
+    .match-tool.in-card .match-head { cursor: default; padding: 12px 14px; }
+    .match-tool.in-card .match-body-inner { padding: 14px; }
+    .match-tool.in-card .match-body { display: block; }
+    .match-tool.in-card .match-grid { grid-template-columns: 1fr; }
+    @media(min-width:720px) { .match-tool.in-card .match-grid { grid-template-columns: 0.8fr 1fr auto; align-items: end; } }
+    .match-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 18px; cursor: pointer; user-select: none; background: var(--color-background-secondary); }
+    .match-head:hover { background: #4B5563; }
+    .match-title { font-size: 16px; font-weight: 900; }
+    .match-sub { color: var(--color-text-secondary); font-size: 12px; margin-top: 2px; }
+    .match-toggle { color: var(--color-text-secondary); font-size: 12px; font-weight: 900; display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+    .match-body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.35s cubic-bezier(0.4, 0, 0.2, 1); }
+    .match-body.is-open { grid-template-rows: 1fr; }
+    .match-body-inner { overflow: hidden; padding: 0 18px; }
+    .match-body.is-open .match-body-inner { padding-top: 16px; padding-bottom: 18px; }
+    .match-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    @media(min-width:720px) { .match-grid { grid-template-columns: 1fr 0.8fr 1fr auto; align-items: end; } }
+    .match-field label { display: block; color: var(--color-text-secondary); font-size: 12px; font-weight: 800; margin-bottom: 6px; }
+    .match-select { width: 100%; background: var(--color-background-secondary); color: var(--color-text-primary); border: 1px solid var(--color-border-primary); border-radius: var(--border-radius-md); padding: 10px 12px; font-size: 14px; }
+    .match-btn { background: #10B981; color: #06251b; border: none; border-radius: var(--border-radius-md); padding: 11px 16px; font-size: 14px; font-weight: 900; cursor: pointer; white-space: nowrap; }
+    .match-result { margin-top: 14px; border-top: 1px solid var(--color-border-secondary); padding-top: 14px; display: none; }
+    .match-result.is-visible { display: block; }
+    .match-score-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 10px; }
+    .match-score { font-size: 30px; font-weight: 900; line-height: 1; }
+    .match-grade { font-size: 13px; font-weight: 900; color: var(--color-text-secondary); }
+    .match-bar { height: 8px; border-radius: 999px; background: #374151; overflow: hidden; margin-bottom: 12px; }
+    .match-bar-fill { height: 100%; border-radius: 999px; background: #10B981; }
+    .match-list { display: grid; gap: 8px; color: var(--color-text-secondary); font-size: 13px; line-height: 1.55; }
+    .match-list strong { color: var(--color-text-primary); }
+
+    .card { background: var(--color-background-primary); border: 1px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 1.5rem; margin-top: 2rem; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+    .grade-block { text-align: center; background: var(--color-background-secondary); padding: 12px 20px; border-radius: var(--border-radius-lg); }
+    .grade-letter { font-size: 32px; font-weight: 800; line-height: 1; margin-bottom: 4px; }
+    .grade-score { font-size: 13px; font-weight: 600; color: var(--color-text-secondary); }
+    .prod-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1.5rem; }
+    .prod-name { font-size: 22px; font-weight: 800; margin-bottom: 6px; }
+    .prod-sub { font-size: 14px; color: var(--color-text-secondary); }
+    .product-media { margin: -0.25rem 0 1rem; border: 1px solid var(--color-border-tertiary); border-radius: var(--border-radius-md); background: #111827; overflow: hidden; }
+    .product-media-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 10px; background: var(--color-background-secondary); border-bottom: 1px solid var(--color-border-tertiary); }
+    .product-media-title { color: var(--color-text-secondary); font-size: 11px; font-weight: 800; letter-spacing: 0.02em; }
+    .image-toggle-btn { border: 1px solid var(--color-border-tertiary); background: var(--color-background-primary); color: var(--color-text-secondary); border-radius: 999px; padding: 5px 10px; font-size: 11px; font-weight: 900; cursor: pointer; transition: all 0.2s; white-space: nowrap; }
+    .image-toggle-btn:hover { border-color: #3b82f6; color: var(--color-text-primary); }
+    .prod-actions { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+    .product-image-link { display: block; color: inherit; text-decoration: none; }
+    .product-image { display: block; width: 100%; height: clamp(180px, 32vw, 320px); object-fit: contain; background: #f8fafc; }
+    .product-image-meta { display: flex; justify-content: space-between; gap: 12px; padding: 8px 10px; font-size: 11px; color: var(--color-text-secondary); background: var(--color-background-secondary); }
+    .product-image-source { color: #93C5FD; font-weight: 700; white-space: nowrap; }
+
+    .content-row { display: flex; flex-direction: column; gap: 2rem; }
+    @media(min-width:768px) { .content-row { flex-direction: row; } .col-metrics { flex: 0 0 35%; } .col-sound { flex: 1; } }
+
+    .metric { display: flex; align-items: center; margin-bottom: 14px; font-size: 13px; }
+    .m-lbl { width: 80px; font-weight: 600; color: var(--color-text-secondary); }
+    .m-bar-bg { flex: 1; height: 6px; background: #374151; border-radius: 3px; margin: 0 12px; overflow: hidden; }
+    .m-bar { height: 100%; border-radius: 3px; }
+    .m-val { width: 24px; text-align: right; font-weight: 700; }
+
+    .toggle-btn { padding: 8px 16px; border: 1px solid var(--color-border-tertiary); border-radius: 20px; font-size: 13px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; background: var(--color-background-secondary); color: var(--color-text-secondary); transition: all 0.2s; }
+    .toggle-btn.on-eq { background: rgba(139, 92, 246, 0.1); border-color: #8B5CF6; color: #8B5CF6; }
+    .toggle-btn.on-sub { background: rgba(236, 72, 153, 0.1); border-color: #EC4899; color: #EC4899; }
+    .chk-box { width: 14px; height: 14px; border: 2px solid currentColor; border-radius: 3px; display: inline-block; position: relative; }
+    .toggle-btn[class*="on-"] .chk-box::after { content: ''; position: absolute; top: 1px; left: 4px; width: 4px; height: 8px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+
+    .radar-wrap { text-align: center; }
+    .radar-svg { width: 100%; max-width: 450px; height: auto; display: block; margin: 0 auto; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.3)); }
+
+    .bar-track { height: 8px; background: #374151; border-radius: 4px; margin-top: 6px; position: relative; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 4px; position: absolute; left: 0; top: 0; }
+    .threshold-line { position: absolute; top: 0; bottom: 0; width: 2px; }
+
+    .summary { background: rgba(59, 130, 246, 0.1); border-left: 4px solid #3b82f6; padding: 16px; border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0; font-size: 14px; line-height: 1.6; margin-top: 1.5rem; }
+    .evidence-box { background: rgba(16, 185, 129, 0.06); border: 1px solid rgba(16, 185, 129, 0.18); padding: 16px; border-radius: var(--border-radius-md); margin-top: 1rem; font-size: 13px; color: var(--color-text-secondary); }
+    .evidence-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 10px; }
+    .evidence-title { color: var(--color-text-primary); font-weight: 800; font-size: 14px; }
+    .confidence-pill { color: #10B981; background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.28); border-radius: 999px; padding: 3px 9px; font-size: 11px; font-weight: 800; white-space: nowrap; }
+    .evidence-note { line-height: 1.6; margin-bottom: 10px; }
+    .evidence-basis { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .basis-chip { background: var(--color-background-secondary); border: 1px solid var(--color-border-tertiary); border-radius: 999px; color: var(--color-text-primary); padding: 3px 8px; font-size: 11px; font-weight: 700; }
+    .source-list { display: flex; flex-wrap: wrap; gap: 8px; }
+    .source-link { color: #93C5FD; text-decoration: none; border-bottom: 1px solid rgba(147, 197, 253, 0.35); font-weight: 700; }
+    .source-link:hover { color: #BFDBFE; border-bottom-color: #BFDBFE; }
+    .eq-box { background: var(--color-background-secondary); border: 1px solid var(--color-border-tertiary); padding: 16px; border-radius: var(--border-radius-md); font-size: 13px; margin-top: 1rem; color: var(--color-text-secondary); }
+    .eq-box-item { margin-bottom: 6px; }
+    .eq-box-item:last-child { margin-bottom: 0; }
+    .eq-box-item strong { color: var(--color-text-primary); }
+
+    /* 💡 ツールチップと無効化ボタン用のCSSを追加 */
+    .tooltip-wrap { position: relative; display: inline-flex; }
+    .tooltip-text { visibility: hidden; background-color: #1F2937; color: #F9FAFB; text-align: center; border-radius: 6px; padding: 6px 12px; position: absolute; z-index: 10; bottom: 130%; left: 50%; transform: translateX(-50%); opacity: 0; transition: opacity 0.2s; font-size: 12px; white-space: nowrap; border: 1px solid #4B5563; pointer-events: none; box-shadow: 0 4px 6px rgba(0,0,0,0.3); font-weight: 600; }
+    .tooltip-wrap:hover .tooltip-text { visibility: visible; opacity: 1; }
+    .toggle-btn.is-disabled { opacity: 0.4; cursor: help; }
+
+    .sound-section-header { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; background: var(--color-background-secondary); border-radius: var(--border-radius-md); cursor: pointer; user-select: none; transition: background 0.2s; }
+    .sound-section-header:hover { background: #4B5563; }
+    .sound-section-title { font-size: 16px; font-weight: 800; color: var(--color-text-primary); display: flex; align-items: center; gap: 8px; }
+    .rot-icon { transition: transform 0.3s; display: inline-block; font-size: 12px; }
+    .rot-icon.is-open { transform: rotate(180deg); }
+
+    .anim-box { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+    .anim-box.is-open { grid-template-rows: 1fr; }
+    .anim-inner { overflow: hidden; }
+
+    .modal { display: none; position: fixed; z-index: 100; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.8); backdrop-filter: blur(5px); justify-content: center; align-items: center; }
+    .modal-content { background-color: var(--color-background-primary); padding: 30px; border: 1px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); max-width: 800px; width: 90%; position: relative; box-shadow: 0 10px 25px rgba(0,0,0,0.5); }
+    .close-btn { color: var(--color-text-secondary); position: absolute; top: 15px; right: 20px; font-size: 28px; font-weight: bold; cursor: pointer; line-height: 1; }
+    .close-btn:hover { color: white; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>オーディオ製品 評価データベース <span class="cloud-icon">☁️</span></h1>
+      <p class="header-desc">AIが分析したオーディオ製品の評価データをクラウドから読み込みます。</p>
+      <div id="sync-status" class="status-box">⏳ データを同期中...</div>
+    </header>
+
+    <div class="search-box">
+      <input type="text" id="inp" class="search-input" placeholder="製品名を入力 (例: Susvara, 8030C)" onkeydown="if(event.key==='Enter') evaluateSearch()">
+      <button class="search-btn" onclick="evaluateSearch()">評価する</button>
+    </div>
+
+    <section class="ai-research-card" aria-label="AI仮調査">
+      <div class="ai-research-head" onclick="toggleAiResearch()">
+        <div>
+          <div class="ai-research-title">未登録製品をAIで仮調査</div>
+          <div class="ai-research-sub">利用者本人のAI APIキーで、公式仕様と第三者測定/レビューを探します。正式DBに入れる前の仮評価として表示します。</div>
+        </div>
+        <div class="ai-research-toggle">
+          <div class="ai-draft-badge">ユーザー持ち込みAI</div>
+          <span id="icon-ai-research" class="rot-icon is-open">▼</span>
+        </div>
+      </div>
+      <div id="ai-research-body" class="ai-research-body is-open">
+        <div class="ai-research-inner">
+          <div class="ai-research-row">
+            <input type="text" id="ai-research-input" class="ai-research-input" placeholder="例: Sony WH-1000XM6, KEF Q Concerto Meta">
+            <button type="button" id="ai-research-btn" class="ai-research-btn" onclick="event.stopPropagation();researchMissingProduct()">AIで調査する</button>
+          </div>
+          <div class="ai-provider-row">
+            <select id="ai-provider" class="ai-provider-select" onchange="updateAiProviderHelp()">
+              <option value="openai">OpenAI（GPT）</option>
+              <option value="gemini">Google Gemini</option>
+              <option value="anthropic">Anthropic Claude</option>
+            </select>
+            <div id="ai-provider-help" class="ai-research-sub">OpenAI Responses APIのWeb検索を使います。</div>
+          </div>
+          <div class="ai-key-row">
+            <input type="password" id="ai-api-key" class="ai-key-input" placeholder="あなたのOpenAI APIキーを入力（sk-...）" autocomplete="off" spellcheck="false">
+            <label class="ai-key-toggle"><input type="checkbox" id="ai-save-key"> このブラウザに保存</label>
+          </div>
+          <div class="ai-safety-note">
+            <strong>安心のための設計:</strong> APIキーは評価リクエスト1回ごとにサーバーへ送られ、サーバー側では保存しません。チェックを入れない限りブラウザにも保存しません。通信先はこのサイトの調査APIと、選択したAI会社のAPIだけです。
+          </div>
+          <div id="ai-research-status" class="ai-research-status">あなた自身のAPIキーで仮評価します。サイト運営側のAI費用ではなく、入力したキーのアカウントに課金されます。</div>
+          <div id="ai-research-result"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sort-controls" aria-label="product sort controls">
+      <span class="sort-label">並び替え</span>
+      <button type="button" id="sort-alpha" class="sort-btn is-active" onclick="setSortMode('alpha')">アルファベット順</button>
+      <button type="button" id="sort-sound" class="sort-btn" onclick="setSortMode('sound')">音質順</button>
+      <button type="button" id="sort-eq" class="sort-btn" onclick="setSortMode('eq')">EQ音質順</button>
+      <button type="button" id="sort-sub" class="sort-btn" onclick="setSortMode('sub')">EQ+SW音質順</button>
+    </div>
+
+    <div id="category-container"></div>
+    <div id="result"></div>
+  </div>
+
+  <div id="radar-modal" class="modal" onclick="closeRadarModal(event)">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <span class="close-btn" onclick="closeRadarModal(event)">&times;</span>
+      <div id="radar-modal-body"></div>
+      <div id="radar-modal-toggles" style="position: absolute; bottom: 32px; right: 40px; display: flex; gap: 12px; z-index: 10;"></div>
+    </div>
+  </div>
+
+<script src="audio_db.with_sources.js"></script>
+<script>
+const DATA_URLS = [
+  "audio_db.with_sources.json",
+  "https://gist.githubusercontent.com/kougutiankou-web/253ab0834b42f06b979a35266a3dc622/raw/audio_db.json"
+];
+const AI_RESEARCH_ENDPOINT = location.protocol === 'file:' ? 'http://127.0.0.1:8787/api/research' : '/api/research';
+const AI_KEY_STORAGE_PREFIX = 'audioDbUserAiApiKey:';
+let DB = {}, isEqOn = false, isSubOn = false, currentData = null, currentKey = null, radarOpen = true, barOpen = true, descDetailOpen = false, matchToolOpen = false, aiResearchOpen = true, categorySortMode = 'alpha', showProductImages = true;
+
+const AI_PROVIDERS = {
+  openai: {
+    label: 'OpenAI',
+    placeholder: 'あなたのOpenAI APIキーを入力（sk-...）',
+    help: 'OpenAI Responses APIのWeb検索を使います。根拠URLつきの仮評価に向いています。'
+  },
+  gemini: {
+    label: 'Google Gemini',
+    placeholder: 'あなたのGemini APIキーを入力',
+    help: 'Gemini APIのGoogle Search groundingを使います。Google検索ベースの根拠確認に向いています。'
+  },
+  anthropic: {
+    label: 'Anthropic Claude',
+    placeholder: 'あなたのAnthropic APIキーを入力（sk-ant-...）',
+    help: 'Claude APIのWeb search toolを使います。長めの仕様説明やレビュー要約に向いています。'
+  }
+};
+
+// 💡 4. デッドコード(tLabel, aLabel)を削除しスッキリさせました
+const THRESHOLDS = {
+  freqResponse: { label: "周波数特性", transparent: 90, audible: 80, color: '#3B82F6' },
+  lowFreq:      { label: "低域再生能力", transparent: 90, audible: 80, color: '#3B82F6' },
+  thdN:         { label: "歪み(THD/IMD)", transparent: 90, audible: 80, color: '#10B981' },
+  stepResponse: { label: "過渡応答", transparent: 90, audible: 80, color: '#8B5CF6' },
+  impulse:      { label: "指向性/制御", transparent: 90, audible: 80, color: '#8B5CF6' },
+  soundstage:   { label: "音場の広さ", transparent: 90, audible: 80, color: '#F59E0B' },
+  imaging:      { label: "定位/精度", transparent: 90, audible: 80, color: '#F59E0B' },
+  channelSep:   { label: "分離度", transparent: 90, audible: 80, color: '#06B6D4' },
+  resolution:   { label: "解像度", transparent: 90, audible: 80, color: '#EC4899' },
+  dynamicRange: { label: "ダイナミックレンジ", transparent: 90, audible: 80, color: '#10B981' },
+  timbre:       { label: "音色正確性", transparent: 90, audible: 80, color: '#F97316' },
+  micPre:       { label: "ﾏｲｸﾌﾟﾘ/ADC", transparent: 90, audible: 80, color: '#EC4899' },
+  outputPower:  { label: "鳴らしやすさ", transparent: 90, audible: 80, color: '#EF4444' },
+};
+const DESCRIPTIONS = {
+  freqResponse: "全体の帯域バランス（中低域〜高域）をどれだけ忠実に再現できるか。※重低音の深さは「低域再生能力」で評価します。",
+  lowFreq:      "サブベース（重低音）がどこまで深く、十分な音量と解像度を保って再生できるか。",
+  thdN:         "大音量時や複雑な音を再生した際の、不要なノイズや音の濁りのなさ。",
+  stepResponse: "音の立ち上がり・立ち下がりの速さ。ドラムなどのアタック感に影響。",
+  impulse:      "音が空間にどう広がるか（指向特性）。スイートスポットの広さや、軸外（正面以外）での音の崩れにくさ。",
+  soundstage:   "音楽が展開される空間の広がりや、立体的な奥行きのスケール感。",
+  imaging:      "ボーカルや各楽器が配置されている位置を、どれだけ正確に特定できるか。",
+  channelSep:   "左右の音の混ざりにくさ。各パートの聴き分けやすさ（アンプに強く依存）。",
+  resolution:   "息遣いやすれる音など、微細なニュアンスを克明に描き出す能力。",
+  dynamicRange: "微小な音から大音量まで、歪みなく表現できる音量の幅や出力の余裕。",
+  timbre:       "楽器やボーカルが持つ、本来の自然な響きや音色（ティンバー）の正確さ。",
+  micPre:       "マイクや楽器からの入力（録音）品質やプリアンプの低ノイズ性。（再生専用機はN/A）",
+  outputPower:  "十分に鳴らしきるためのハードルの低さ。数値が高いほど、スマホや安価な機器でも手軽に本来の音質を楽しめます。"
+};
+
+const ELEC_THRESHOLDS = {
+  freqResponse: { label: "周波数平坦性", transparent: 90, audible: 80, color: '#3B82F6' },
+  lowFreq:      { label: "低域拡張性", transparent: 90, audible: 80, color: '#3B82F6' },
+  thdN:         { label: "SINAD(歪み/ﾉｲｽﾞ)", transparent: 90, audible: 80, color: '#10B981' },
+  stepResponse: { label: "トランジェント", transparent: 90, audible: 80, color: '#8B5CF6' },
+  impulse:      { label: "出力インピーダンス", transparent: 90, audible: 80, color: '#8B5CF6' },
+  soundstage:   { label: "空間表現(付加無さ)", transparent: 90, audible: 80, color: '#F59E0B' },
+  imaging:      { label: "定位の正確性", transparent: 90, audible: 80, color: '#F59E0B' },
+  channelSep:   { label: "クロストーク", transparent: 90, audible: 80, color: '#06B6D4' },
+  resolution:   { label: "S/N比(微小信号)", transparent: 90, audible: 80, color: '#EC4899' },
+  dynamicRange: { label: "ダイナミックレンジ", transparent: 90, audible: 80, color: '#10B981' },
+  timbre:       { label: "音色の透明度", transparent: 90, audible: 80, color: '#F97316' },
+  micPre:       { label: "ﾏｲｸﾌﾟﾘ(ADC)", transparent: 90, audible: 80, color: '#EC4899' },
+  outputPower:  { label: "出力パワー/駆動力", transparent: 90, audible: 80, color: '#EF4444' },
+};
+const ELEC_DESCRIPTIONS = {
+  freqResponse: "高音から低音まで、一切の増減なく「完全に真っ直ぐ（フラット）」に出力できるか。",
+  lowFreq:      "DC（0Hz）付近の超低域信号まで減衰なく伝達・増幅できるか。（現代機は基本クリア）",
+  thdN:         "デジタルからアナログへ変換・増幅する際に、どれだけノイズや歪み（不純物）が混ざらないか。",
+  stepResponse: "音の立ち上がりの速さやキレ（スルーレート）など、信号への反応の良さ。",
+  impulse:      "アンプ側の抵抗値の低さ。低いほどイヤホン接続時に周波数特性が勝手に変わるのを防げる。",
+  soundstage:   "機器が独自の残響（エコー）を足していないか。（理想の機器に音場は存在しないため基本N/A）",
+  imaging:      "左右の位相差がないこと。（※定位は録音データとイヤホン等の再生機器に依存するため基本N/A）",
+  channelSep:   "左の音が右に、右の音が左に漏れないか。ここが優れていると各パートが聴き分けやすい。",
+  resolution:   "DACチップや回路の質による、息遣いや微細な信号（マイクロディテール）の再現性。",
+  dynamicRange: "無音時のノイズフロアの低さと、最大出力時の音量の幅の広さ。",
+  timbre:       "機器独自の「温かい」「冷たい」といった色付け（歪み）のなさ。（基本N/A）",
+  micPre:       "マイクプリアンプのノイズの少なさ（EIN）や、ADCの変換精度（録音品質）。",
+  outputPower:  "鳴らしにくい（低能率な）ヘッドホン等でも、余裕を持って大音量で駆動できる最大出力の高さ。"
+};
+
+const RADAR_KEYS = Object.keys(THRESHOLDS);
+const MAIN_LABELS = { build: '筐体設計', value: 'コスパ', specs: '測定性能', comfort: '装着/設置', features: '機能性' };
+
+// 💡 6. 戻り値のキー d を desc に変更して変数の衝突・混乱を防止
+function getThresholdsAndDesc(mainCat) {
+  const isElec = ['DAC', 'ヘッドホンアンプ', 'パワーアンプ', 'オーディオインターフェース'].includes(mainCat);
+  const t = JSON.parse(JSON.stringify(isElec ? ELEC_THRESHOLDS : THRESHOLDS));
+  const desc = JSON.parse(JSON.stringify(isElec ? ELEC_DESCRIPTIONS : DESCRIPTIONS));
+  
+  if (mainCat === 'マイク') {
+    t.lowFreq.label = "低域集音/近接効果";
+    desc.lowFreq = "低音域までクリアに録音できるか。また、口を近づけた際の不自然な低音の膨らみ（近接効果）の少なさ。";
+    
+    t.outputPower.label = "出力感度の高さ";
+    desc.outputPower = "適正な音量で録音するためのハードルの低さ。マイクの出力感度が高いほど、安価なIFでもゲインを無理に上げず、ノイズレスに録音できます。";
+    
+    t.impulse.label = "指向性/ノイズ耐性";
+    desc.impulse = "狙った声だけを録音し、周囲の環境音（キーボードやエアコン）をどれだけシャットアウトできるか。";
+    
+    t.dynamicRange.label = "耐音圧/S/N比";
+    desc.dynamicRange = "マイク自体のサーノイズの少なさと、大声で叫んだり楽器を録っても音が割れないか（最大SPL）。";
+  }
+
+  if (mainCat === 'サブウーファー') {
+    t.impulse.label = "群遅延/位相整合";
+    desc.impulse = "低音が遅れて聴こえる現象（群遅延）の少なさや、メインスピーカーと組み合わせた際の位相の合わせやすさ。";
+  }
+  
+  if (['スピーカー', 'サブウーファー'].includes(mainCat)) {
+    t.dynamicRange.label = "最大SPL(音圧)";
+    desc.dynamicRange = "音が歪んだりコンプレッション（頭打ち）がかかることなく、どれだけ大きな音量（音圧）を空間に放射できるか。";
+  }
+  
+  if (['イヤホン', 'ワイヤレスイヤホン', 'ヘッドフォン', 'ワイヤレスヘッドフォン'].includes(mainCat)) {
+    t.impulse.label = "共振制御/ディケイ";
+    desc.impulse = "ハウジング内の不要な響き（リンギング）の収束の速さ。音がピタッと止まり、付帯音や濁りがないか。";
+    
+    t.dynamicRange.label = "ダイナミクス(強弱)";
+    desc.dynamicRange = "微小な音から大音量への瞬間的な変化（マクロダイナミクス）を、音が潰れることなく余裕を持って表現できるか。";
+  }
+  
+  return { t, desc, isElec };
+}
+
+async function loadDatabase() {
+  const statusEl = document.getElementById('sync-status');
+  loadSavedAiKey();
+  if (window.LOCAL_AUDIO_DB) {
+    DB = window.LOCAL_AUDIO_DB;
+    const imageCount = Object.values(DB).filter(item => item.image || item.images).length;
+    statusEl.innerHTML = `✅ 同期完了：${Object.keys(DB).length} 機種読み込み（ローカルJS / 画像 ${imageCount}件）`;
+    statusEl.className = 'status-box';
+    buildCategoryUI();
+    return;
+  }
+  const cacheBust = '?t=' + new Date().getTime();
+  const errors = [];
+  for (const url of DATA_URLS) {
+    try {
+      const res = await fetch(url + cacheBust);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      DB = await res.json();
+      const sourceLabel = url.includes('audio_db.with_sources') ? 'ローカルJSON' : 'Gist';
+      const imageCount = Object.values(DB).filter(item => item.image || item.images).length;
+      statusEl.innerHTML = `✅ 同期完了：${Object.keys(DB).length} 機種読み込み（${sourceLabel} / 画像 ${imageCount}件）`;
+      statusEl.className = 'status-box';
+      buildCategoryUI();
+      return;
+    } catch (e) {
+      errors.push(`${url}: ${e.message}`);
+    }
+  }
+  statusEl.innerHTML = `❌ 同期失敗：ローカルJSONまたはGistのURLを確認してください`;
+  statusEl.className = 'status-box status-error';
+  console.warn('Database load failed', errors);
+}
+
+function getMainCategory(subCategory) {
+  if (!subCategory) return 'ヘッドフォン';
+  const cat = subCategory.toLowerCase();
+  
+  if (cat.includes('ヘッドホンアンプ') || cat.includes('dac/amp')) return 'ヘッドホンアンプ';
+  if (cat.includes('パワーアンプ') || cat.includes('power amplifier')) return 'パワーアンプ';
+  if (cat.includes('マイク') || cat.includes('mic')) return 'マイク';
+  if (cat.includes('インターフェース') || cat.includes('interface')) return 'オーディオインターフェース';
+  if (cat.includes('dac')) return 'DAC';
+  if (cat.includes('サブウーファー') || cat.includes('subwoofer')) return 'サブウーファー';
+  
+  if (cat.includes('完全ワイヤレス') || cat.includes('tws') || cat.includes('ワイヤレスイヤホン')) return 'ワイヤレスイヤホン';
+  if (cat.includes('ワイヤレスヘッド') || cat.includes('ワイヤレスnc')) return 'ワイヤレスヘッドフォン';
+  
+  if (cat.includes('iem') || cat.includes('インイヤーモニター') || cat.includes('イヤホン')) return 'イヤホン';
+
+  if (cat.includes('スピーカー') || cat.includes('モニター') || cat.includes('ブックシェルフ')) return 'スピーカー';
+  
+  if (cat.includes('ヘッドホン') || cat.includes('ヘッドフォン') || cat.includes('平面磁界型') || cat.includes('ダイナミック')) return 'ヘッドフォン';
+  
+  return 'その他';
+}
+
+function getProductTag(categoryStr) {
+  if (!categoryStr) return '';
+  // 💡 1. 判定前にtoLowerCase()を実行し、大文字小文字による漏れを防止
+  const cat = categoryStr.toLowerCase();
+  
+  if (cat.includes('開放')) return '開放型';
+  if (cat.includes('密閉') || cat.includes('ワイヤレスncヘッドホン') || cat.includes('ワイヤレスヘッドホン')) return '密閉型';
+  if (cat.includes('スタジオモニター') || cat.includes('サブウーファー') || cat.includes('アクティブ')) return 'アクティブ';
+  if (cat === 'スピーカー' || cat.includes('パッシブ')) return 'パッシブ'; 
+  
+  if (cat.includes('コンデンサー')) return 'コンデンサー';
+  if (cat.includes('ダイナミック')) return 'ダイナミック';
+  
+  return '';
+}
+
+function buildCategoryUI() {
+  const container = document.getElementById('category-container');
+  const categories = {};
+  Object.keys(DB).forEach(key => {
+    const mainCat = getMainCategory(DB[key].category);
+    if (!categories[mainCat]) categories[mainCat] = [];
+    categories[mainCat].push(key);
+  });
+  
+  const order = ['イヤホン', 'ワイヤレスイヤホン', 'ヘッドフォン', 'ワイヤレスヘッドフォン', 'スピーカー', 'サブウーファー', 'オーディオインターフェース', 'DAC', 'ヘッドホンアンプ', 'パワーアンプ', 'マイク', 'その他'];
+  let html = "";
+  order.filter(c => categories[c]).forEach(catName => {
+    const sortedKeys = [...categories[catName]].sort(compareProductKeys);
+    html += `<details class="brand-group"><summary class="brand-label"><span>${catName} (${sortedKeys.length})</span><span class="arrow">▼</span></summary><div class="chips">${sortedKeys.map(key => {
+      const tag = getProductTag(DB[key].category);
+      const tagHtml = tag ? `<span class="chip-tag">${tag}</span>` : '';
+      const scoreHtml = categorySortMode === 'sound' ? `<span class="chip-tag chip-score">${getProductScore(DB[key])}</span>` : '';
+      return `<div class="chip" onclick="setAndEvaluate('${key}')"><span class="chip-name">${DB[key].name}</span><span class="chip-meta">${scoreHtml}${tagHtml}</span></div>`;
+    }).join('')}</div></details>`;
+  });
+  container.innerHTML = html;
+  updateSortButtons();
+  populateCompatibilityTool();
+}
+
+function getProductScore(product, mode = categorySortMode) {
+  let score = product?.score;
+  if (mode === 'eq' && product?.eq && !product.eq.disabled) {
+    score = product.eq.scoreEq ?? score;
+  } else if (mode === 'sub' && product?.sub && !product.sub.disabled) {
+    score = product.sub.scoreSub ?? score;
+  }
+  score = Number(score);
+  return Number.isFinite(score) ? score : -1;
+}
+
+function compareProductKeys(a, b) {
+  const nameA = DB[a]?.name || a;
+  const nameB = DB[b]?.name || b;
+  if (categorySortMode !== 'alpha') {
+    const scoreDiff = getProductScore(DB[b]) - getProductScore(DB[a]);
+    if (scoreDiff !== 0) return scoreDiff;
+  }
+  return nameA.localeCompare(nameB, ['en', 'ja'], { numeric: true, sensitivity: 'base' });
+}
+
+function setSortMode(mode) {
+  categorySortMode = ['sound', 'eq', 'sub'].includes(mode) ? mode : 'alpha';
+  buildCategoryUI();
+}
+
+function toggleProductImages() {
+  showProductImages = !showProductImages;
+  updateImageToggleButton();
+  if (currentData) renderCard(currentData);
+}
+
+function updateSortButtons() {
+  ['alpha', 'sound', 'eq', 'sub'].forEach(mode => {
+    const btn = document.getElementById(`sort-${mode}`);
+    if (btn) btn.classList.toggle('is-active', categorySortMode === mode);
+  });
+}
+
+function updateImageToggleButton() {
+  document.querySelectorAll('[data-image-toggle]').forEach(btn => {
+    btn.textContent = showProductImages ? '写真を隠す' : '写真を表示';
+    btn.setAttribute('aria-pressed', showProductImages ? 'true' : 'false');
+  });
+}
+
+function toggleMatchTool(forceOpen = null) {
+  matchToolOpen = forceOpen === null ? !matchToolOpen : !!forceOpen;
+  const body = document.getElementById('match-body');
+  const icon = document.getElementById('icon-match');
+  const text = document.getElementById('match-toggle-text');
+  if (body) body.classList.toggle('is-open', matchToolOpen);
+  if (icon) icon.classList.toggle('is-open', matchToolOpen);
+  if (text) text.textContent = matchToolOpen ? '閉じる' : '開く';
+}
+
+function toggleAiResearch(forceOpen = null) {
+  aiResearchOpen = forceOpen === null ? !aiResearchOpen : !!forceOpen;
+  const body = document.getElementById('ai-research-body');
+  const icon = document.getElementById('icon-ai-research');
+  if (body) body.classList.toggle('is-open', aiResearchOpen);
+  if (icon) icon.classList.toggle('is-open', aiResearchOpen);
+}
+
+function populateCompatibilityTool() {
+  const targetSelect = document.getElementById('combo-target');
+  if (!targetSelect) return;
+
+  const entries = Object.entries(DB).sort(([aKey, a], [bKey, b]) => (a.name || aKey).localeCompare(b.name || bKey, ['en', 'ja'], { numeric: true, sensitivity: 'base' }));
+  const targetKeys = entries.filter(([key, product]) => isComboTarget(product)).map(([key]) => key);
+
+  targetSelect.innerHTML = targetKeys.map(key => `<option value="${escHtml(key)}">${escHtml(DB[key].name)} / ${escHtml(getMainCategory(DB[key].category))}</option>`).join('');
+  refreshPartnerOptions();
+}
+
+function isComboTarget(product) {
+  const mainCat = getMainCategory(product?.category);
+  return ['イヤホン', 'ワイヤレスイヤホン', 'ヘッドフォン', 'ワイヤレスヘッドフォン', 'スピーカー', 'サブウーファー'].includes(mainCat);
+}
+
+function isComboPartner(product) {
+  const mainCat = getMainCategory(product?.category);
+  return ['DAC', 'ヘッドホンアンプ', 'パワーアンプ', 'オーディオインターフェース', 'スピーカー', 'サブウーファー'].includes(mainCat);
+}
+
+function getPartnerRolesForTarget(target) {
+  const mainCat = getMainCategory(target?.category);
+  if (['イヤホン', 'ヘッドフォン'].includes(mainCat)) {
+    return [
+      { value: 'headphone-amp', label: 'ヘッドホンアンプ', cats: ['ヘッドホンアンプ'] },
+      { value: 'dac', label: 'DAC', cats: ['DAC'] },
+      { value: 'interface', label: 'オーディオIF', cats: ['オーディオインターフェース'] }
+    ];
+  }
+  if (['ワイヤレスイヤホン', 'ワイヤレスヘッドフォン'].includes(mainCat)) {
+    return [
+      { value: 'source-dac', label: 'USB DAC/IF', cats: ['DAC', 'オーディオインターフェース'] }
+    ];
+  }
+  if (mainCat === 'スピーカー') {
+    if ((target.category || '').includes('パッシブ')) {
+      return [
+        { value: 'speaker-amp', label: 'パワーアンプ', cats: ['パワーアンプ'] },
+        { value: 'dac', label: 'DAC', cats: ['DAC'] },
+        { value: 'interface', label: 'オーディオIF', cats: ['オーディオインターフェース'] },
+        { value: 'subwoofer', label: 'サブウーファー', cats: ['サブウーファー'] }
+      ];
+    }
+    return [
+      { value: 'dac', label: 'DAC', cats: ['DAC'] },
+      { value: 'interface', label: 'オーディオIF', cats: ['オーディオインターフェース'] },
+      { value: 'subwoofer', label: 'サブウーファー', cats: ['サブウーファー'] }
+    ];
+  }
+  if (mainCat === 'サブウーファー') {
+    return [
+      { value: 'speaker', label: 'メインスピーカー', cats: ['スピーカー'] },
+      { value: 'interface', label: 'オーディオIF', cats: ['オーディオインターフェース'] }
+    ];
+  }
+  return [
+    { value: 'dac', label: 'DAC', cats: ['DAC'] },
+    { value: 'interface', label: 'オーディオIF', cats: ['オーディオインターフェース'] }
+  ];
+}
+
+function refreshPartnerOptions(resetRole = true) {
+  const targetKey = document.getElementById('combo-target')?.value;
+  const roleSelect = document.getElementById('combo-role');
+  const partnerSelect = document.getElementById('combo-partner');
+  const resultEl = document.getElementById('combo-result');
+  if (!targetKey || !roleSelect || !partnerSelect || !DB[targetKey]) return;
+
+  const roles = getPartnerRolesForTarget(DB[targetKey]);
+  const currentRole = roleSelect.value;
+  roleSelect.innerHTML = roles.map(role => `<option value="${escHtml(role.value)}">${escHtml(role.label)}</option>`).join('');
+  if (!resetRole && roles.some(role => role.value === currentRole)) roleSelect.value = currentRole;
+
+  const selectedRole = roles.find(role => role.value === roleSelect.value) || roles[0];
+  const entries = Object.entries(DB).sort(([aKey, a], [bKey, b]) => (a.name || aKey).localeCompare(b.name || bKey, ['en', 'ja'], { numeric: true, sensitivity: 'base' }));
+  const partnerKeys = entries
+    .filter(([key, product]) => key !== targetKey && selectedRole.cats.includes(getMainCategory(product.category)))
+    .map(([key]) => key);
+
+  if (!partnerKeys.length) {
+    partnerSelect.innerHTML = `<option value="">この種類の登録機器がまだありません</option>`;
+    partnerSelect.disabled = true;
+  } else {
+    partnerSelect.innerHTML = partnerKeys.map(key => `<option value="${escHtml(key)}">${escHtml(DB[key].name)} / ${escHtml(getMainCategory(DB[key].category))}</option>`).join('');
+    partnerSelect.disabled = false;
+  }
+  if (resultEl) resultEl.classList.remove('is-visible');
+}
+
+function renderInlineCompatibilityTool(targetKey) {
+  const target = DB[targetKey];
+  if (!target || !isComboTarget(target)) return '';
+  const roles = getPartnerRolesForTarget(target);
+  if (!roles.length) return '';
+
+  return `
+    <section class="match-tool in-card" aria-label="選択製品の組み合わせ診断">
+      <div class="match-head">
+        <div>
+          <div class="match-title">組み合わせ診断</div>
+          <div class="match-sub">この製品とDAC・アンプ・オーディオIFとの駆動余裕を確認します。</div>
+        </div>
+      </div>
+      <div class="match-body">
+        <div class="match-body-inner">
+          <div class="match-grid">
+            <div class="match-field">
+              <label for="inline-combo-role">組み合わせる種類</label>
+              <select id="inline-combo-role" class="match-select" onchange="refreshInlinePartnerOptions(false)"></select>
+            </div>
+            <div class="match-field">
+              <label for="inline-combo-partner">組み合わせる機器</label>
+              <select id="inline-combo-partner" class="match-select"></select>
+            </div>
+            <button class="match-btn" type="button" onclick="evaluateInlineCompatibility()">診断する</button>
+          </div>
+          <div id="inline-combo-result" class="match-result"></div>
+        </div>
+      </div>
+    </section>`;
+}
+
+function populateInlineCompatibilityTool() {
+  const roleSelect = document.getElementById('inline-combo-role');
+  const partnerSelect = document.getElementById('inline-combo-partner');
+  if (!roleSelect || !partnerSelect || !currentKey || !DB[currentKey]) return;
+  refreshInlinePartnerOptions(true);
+}
+
+function refreshInlinePartnerOptions(resetRole = true) {
+  const roleSelect = document.getElementById('inline-combo-role');
+  const partnerSelect = document.getElementById('inline-combo-partner');
+  const resultEl = document.getElementById('inline-combo-result');
+  if (!roleSelect || !partnerSelect || !currentKey || !DB[currentKey]) return;
+
+  const roles = getPartnerRolesForTarget(DB[currentKey]);
+  const currentRole = roleSelect.value;
+  roleSelect.innerHTML = roles.map(role => `<option value="${escHtml(role.value)}">${escHtml(role.label)}</option>`).join('');
+  if (!resetRole && roles.some(role => role.value === currentRole)) roleSelect.value = currentRole;
+
+  const selectedRole = roles.find(role => role.value === roleSelect.value) || roles[0];
+  const entries = Object.entries(DB).sort(([aKey, a], [bKey, b]) => (a.name || aKey).localeCompare(b.name || bKey, ['en', 'ja'], { numeric: true, sensitivity: 'base' }));
+  const partnerKeys = entries
+    .filter(([key, product]) => key !== currentKey && selectedRole.cats.includes(getMainCategory(product.category)))
+    .map(([key]) => key);
+
+  if (!partnerKeys.length) {
+    partnerSelect.innerHTML = `<option value="">この種類の登録機器がまだありません</option>`;
+    partnerSelect.disabled = true;
+  } else {
+    partnerSelect.innerHTML = partnerKeys.map(key => `<option value="${escHtml(key)}">${escHtml(DB[key].name)} / ${escHtml(getMainCategory(DB[key].category))}</option>`).join('');
+    partnerSelect.disabled = false;
+  }
+  if (resultEl) resultEl.classList.remove('is-visible');
+}
+
+function clampScore(value) {
+  return Math.max(0, Math.min(100, Math.round(value)));
+}
+
+function getSpecNumber(product, field) {
+  const rawValue = product?.[field];
+  if (rawValue === null || rawValue === undefined || rawValue === '') return null;
+  const value = Number(rawValue);
+  return Number.isFinite(value) && value >= 0 ? value : null;
+}
+
+function getDriveEase(product) {
+  const impedance = getSpecNumber(product, 'impedance');
+  const sensitivity = getSpecNumber(product, 'sensitivity');
+  const requiredPower = getSpecNumber(product, 'requiredPower');
+  if (requiredPower !== null) {
+    const unit = product.requiredPowerUnit || 'W';
+    const maxReasonable = unit === 'mW' ? 300 : 200;
+    return clampScore(100 - (requiredPower / maxReasonable) * 70);
+  }
+  if (impedance !== null && sensitivity !== null) {
+    const unit = product.sensitivityUnit || '';
+    if (unit.includes('mW')) return clampScore(sensitivity - Math.max(0, impedance - 32) * 0.04);
+    return clampScore((sensitivity - 78) * 5);
+  }
+  const soundPower = Number(product?.sound?.outputPower);
+  if (Number.isFinite(soundPower) && soundPower >= 0) return soundPower;
+  const metricPower = Number(product?.metrics?.specs);
+  return Number.isFinite(metricPower) ? metricPower : 75;
+}
+
+function getDriveSupply(product, target = null) {
+  const targetImpedance = getSpecNumber(target, 'impedance');
+  const hp32 = getSpecNumber(product, 'headphonePower32ohm');
+  const hp300 = getSpecNumber(product, 'headphonePower300ohm');
+  if (hp32 !== null || hp300 !== null) {
+    let power = hp32 ?? hp300;
+    if (targetImpedance !== null && hp32 !== null && hp300 !== null) {
+      power = targetImpedance >= 150 ? hp300 : hp32;
+    }
+    return clampScore(45 + Math.log10(Math.max(power, 1)) * 18);
+  }
+  const amp8 = getSpecNumber(product, 'ampPower8ohm');
+  const amp4 = getSpecNumber(product, 'ampPower4ohm');
+  if (amp8 !== null || amp4 !== null) {
+    let power = amp8 ?? amp4;
+    if (targetImpedance !== null && amp8 !== null && amp4 !== null) {
+      power = targetImpedance <= 6 ? amp4 : amp8;
+    }
+    return clampScore(45 + Math.log10(Math.max(power, 1)) * 28);
+  }
+  const soundPower = Number(product?.sound?.outputPower);
+  const dynamicRange = Number(product?.sound?.dynamicRange);
+  const specs = Number(product?.metrics?.specs);
+  const values = [soundPower, dynamicRange, specs].filter(v => Number.isFinite(v) && v >= 0);
+  if (!values.length) return 75;
+  return values.reduce((sum, v) => sum + v, 0) / values.length;
+}
+
+function getHeadphonePowerForTarget(partner, target) {
+  const targetImpedance = getSpecNumber(target, 'impedance');
+  const hp32 = getSpecNumber(partner, 'headphonePower32ohm');
+  const hp300 = getSpecNumber(partner, 'headphonePower300ohm');
+  if (hp32 === null && hp300 === null) return null;
+  if (targetImpedance !== null && hp32 !== null && hp300 !== null) return targetImpedance >= 150 ? hp300 : hp32;
+  return hp32 ?? hp300;
+}
+
+function getPowerAdequacy(target, partner) {
+  const requiredPower = getSpecNumber(target, 'requiredPower');
+  const availablePower = getHeadphonePowerForTarget(partner, target);
+  if (requiredPower === null || availablePower === null || requiredPower <= 0) return null;
+  const marginDb = 10 * Math.log10(Math.max(availablePower, 0.1) / requiredPower);
+  return {
+    availablePower,
+    requiredPower,
+    marginDb,
+    score: clampScore(70 + marginDb * 8)
+  };
+}
+
+function getSpecDrivenNotes(target, partner) {
+  const notes = [];
+  const impedance = getSpecNumber(target, 'impedance');
+  const sensitivity = getSpecNumber(target, 'sensitivity');
+  const requiredPower = getSpecNumber(target, 'requiredPower');
+  const outputImpedance = getSpecNumber(partner, 'outputImpedance');
+  const amp8 = getSpecNumber(partner, 'ampPower8ohm');
+  const amp4 = getSpecNumber(partner, 'ampPower4ohm');
+  const hp32 = getSpecNumber(partner, 'headphonePower32ohm');
+  const hp300 = getSpecNumber(partner, 'headphonePower300ohm');
+  const lineOutputImpedance = getSpecNumber(partner, 'lineOutputImpedance');
+  const partnerInternalAmpPower = getSpecNumber(partner, 'internalAmpPower');
+  const targetInternalAmpPower = getSpecNumber(target, 'internalAmpPower');
+  const partnerMaxSPL = getSpecNumber(partner, 'maxSPL');
+  const targetMaxSPL = getSpecNumber(target, 'maxSPL');
+
+  if (impedance !== null) notes.push(`再生機インピーダンス: ${impedance}Ω`);
+  if (sensitivity !== null) notes.push(`再生機感度: ${sensitivity}${target.sensitivityUnit ? ` ${target.sensitivityUnit}` : ''}`);
+  if (requiredPower !== null) notes.push(`必要出力目安: ${requiredPower}${target.requiredPowerUnit || ''}`);
+  if (outputImpedance !== null) notes.push(`機器側出力インピーダンス: ${outputImpedance}Ω`);
+  if (lineOutputImpedance !== null) notes.push(`ライン出力インピーダンス: ${lineOutputImpedance}Ω`);
+  if (hp32 !== null || hp300 !== null) notes.push(`ヘッドホン出力: ${hp32 ?? '-'}mW/32Ω・${hp300 ?? '-'}mW/300Ω`);
+  if (amp8 !== null || amp4 !== null) notes.push(`アンプ出力: ${amp8 ?? '-'}W/8Ω・${amp4 ?? '-'}W/4Ω`);
+  if (partnerInternalAmpPower !== null || targetInternalAmpPower !== null) notes.push(`内蔵アンプ出力: ${partnerInternalAmpPower ?? targetInternalAmpPower}W`);
+  if (partnerMaxSPL !== null || targetMaxSPL !== null) notes.push(`最大SPL目安: ${partnerMaxSPL ?? targetMaxSPL}dB SPL`);
+  const powerAdequacy = getPowerAdequacy(target, partner);
+  if (powerAdequacy) {
+    notes.push(`出力余裕: ${powerAdequacy.availablePower}mW / 必要目安 ${powerAdequacy.requiredPower}mW (${powerAdequacy.marginDb >= 0 ? '+' : ''}${powerAdequacy.marginDb.toFixed(1)}dB)`);
+  }
+  if (impedance !== null && outputImpedance !== null && outputImpedance > 0) {
+    const damping = impedance / outputImpedance;
+    if (damping < 8) notes.push('出力インピーダンスが高めです。周波数特性変化や低域制動の悪化に注意してください。');
+    else notes.push('出力インピーダンスとの関係は良好です。再生機側の特性変化は出にくい組み合わせです。');
+  }
+  if (!notes.length) notes.push('詳細仕様はまだ未入力です。現在は既存スコアから推定しています。');
+  return notes;
+}
+
+function evaluateInlineCompatibility() {
+  const partnerKey = document.getElementById('inline-combo-partner')?.value;
+  const selectedRoleLabel = document.getElementById('inline-combo-role')?.selectedOptions?.[0]?.textContent || '';
+  const resultEl = document.getElementById('inline-combo-result');
+  evaluateCompatibilitySelection(currentKey, partnerKey, selectedRoleLabel, resultEl);
+}
+
+function evaluateCompatibility() {
+  toggleMatchTool(true);
+  const targetKey = document.getElementById('combo-target')?.value;
+  const partnerKey = document.getElementById('combo-partner')?.value;
+  const selectedRoleLabel = document.getElementById('combo-role')?.selectedOptions?.[0]?.textContent || '';
+  const resultEl = document.getElementById('combo-result');
+  evaluateCompatibilitySelection(targetKey, partnerKey, selectedRoleLabel, resultEl);
+}
+
+function evaluateCompatibilitySelection(targetKey, partnerKey, selectedRoleLabel, resultEl) {
+  if (!targetKey || !resultEl) return;
+
+  if (!partnerKey || !DB[partnerKey]) {
+    const target = DB[targetKey];
+    const targetCat = getMainCategory(target?.category);
+    resultEl.innerHTML = `
+      <div class="match-list">
+        <div><strong>${escHtml(selectedRoleLabel || '選択した種類')}</strong> の登録製品がまだありません。</div>
+        <div>${targetCat === 'スピーカー' && (target?.category || '').includes('パッシブ') ? 'パッシブスピーカーの駆動判定には、アンプ側の8Ω/4Ω出力、対応インピーダンス、スピーカー感度をJSONに追加すると精度が上がります。' : 'この種類の製品をJSONに追加すると、ここで組み合わせ診断できます。'}</div>
+      </div>`;
+    resultEl.classList.add('is-visible');
+    return;
+  }
+
+  const target = DB[targetKey];
+  const partner = DB[partnerKey];
+  const targetCat = getMainCategory(target.category);
+  const partnerCat = getMainCategory(partner.category);
+  const driveEase = getDriveEase(target);
+  const driveSupply = getDriveSupply(partner, target);
+  const driveNeed = 100 - driveEase;
+  const driveMargin = driveSupply - driveNeed;
+  const powerAdequacy = getPowerAdequacy(target, partner);
+  const outputImpedance = getSpecNumber(partner, 'outputImpedance');
+  const targetImpedance = getSpecNumber(target, 'impedance');
+  const dampingFactor = outputImpedance !== null && targetImpedance !== null && outputImpedance > 0 ? targetImpedance / outputImpedance : null;
+  const needsSeparateHeadphoneAmp = ['イヤホン', 'ヘッドフォン'].includes(targetCat) && partnerCat === 'DAC' && getHeadphonePowerForTarget(partner, target) === null;
+  const tonalMatch = 100 - Math.abs((target.sound?.freqResponse ?? target.score ?? 75) - (partner.sound?.freqResponse ?? partner.score ?? 75)) * 0.45;
+  const resolutionMatch = ((target.sound?.resolution ?? target.score ?? 75) * 0.55) + ((partner.sound?.resolution ?? partner.score ?? 75) * 0.45);
+  const driveScore = needsSeparateHeadphoneAmp ? 20 : (powerAdequacy ? powerAdequacy.score : clampScore(driveMargin + 55));
+  let score = driveScore * 0.45 + tonalMatch * 0.25 + resolutionMatch * 0.2 + Math.min(target.score ?? 75, partner.score ?? 75) * 0.1;
+
+  const notes = [];
+  notes.push(`選択中の組み合わせ種類: ${selectedRoleLabel}`);
+  if (targetKey === partnerKey) notes.push('同じ製品同士が選ばれています。比較対象を変えると相性診断として使いやすくなります。');
+  if (['スピーカー', 'サブウーファー'].includes(targetCat) && ['DAC', 'ヘッドホンアンプ', 'オーディオインターフェース'].includes(partnerCat)) {
+    notes.push('スピーカーの実駆動には通常パワーアンプが必要です。この診断は信号品質・出力余裕の目安で、W数や対応インピーダンスの確認は別途必要です。');
+    score -= target.category.includes('パッシブ') ? 18 : 4;
+  }
+  if (needsSeparateHeadphoneAmp) {
+    notes.push('このDACはヘッドホン出力を持たない、または出力値が未入力です。ヘッドホン/イヤホンには別途ヘッドホンアンプを組み合わせてください。');
+    score -= 18;
+  }
+  if (['イヤホン', 'ワイヤレスイヤホン'].includes(targetCat) && driveSupply > 92) {
+    notes.push('高出力機器との組み合わせです。高感度イヤホンでは音量調整幅や残留ノイズに注意してください。');
+  }
+  if (powerAdequacy) {
+    if (powerAdequacy.marginDb >= 6) notes.push('出力には十分な余裕があります。大きな音量変化でも余裕を保ちやすい組み合わせです。');
+    else if (powerAdequacy.marginDb >= 0) notes.push('出力は必要目安を少し上回ります。通常音量なら実用的ですが、大音量では余裕が大きい組み合わせではありません。');
+    else notes.push('出力が必要目安を下回ります。音量不足やピーク時の余裕不足が出る可能性があります。');
+  } else if (driveMargin >= 25) notes.push('駆動余裕はかなりあります。大きな音量変化でも余裕を保ちやすい組み合わせです。');
+  else if (driveMargin >= 5) notes.push('駆動力は概ね足りています。通常音量なら問題が出にくい組み合わせです。');
+  else notes.push('駆動余裕は小さめです。音量不足、低域の締まり、ピーク時の余裕不足が出る可能性があります。');
+  if (dampingFactor !== null && dampingFactor < 2) {
+    score -= 18;
+    notes.push('出力インピーダンスが再生機のインピーダンスに対してかなり高く、音量低下や制動不足が起きやすい組み合わせです。');
+  } else if (dampingFactor !== null && dampingFactor < 8) {
+    score -= 8;
+    notes.push('出力インピーダンスがやや高めです。低インピーダンス機では相性点を少し下げています。');
+  }
+
+  if (partner.eq && target.eq) notes.push('両方にEQ情報があります。補正後スコアも見ながら使うと判断精度が上がります。');
+  notes.push(...getSpecDrivenNotes(target, partner));
+  const finalScore = clampScore(score);
+  const color = finalScore >= 85 ? '#10B981' : finalScore >= 70 ? '#3B82F6' : finalScore >= 55 ? '#F59E0B' : '#EF4444';
+  const grade = finalScore >= 85 ? '相性良好' : finalScore >= 70 ? '実用上良い' : finalScore >= 55 ? '条件付き' : '注意';
+
+  resultEl.innerHTML = `
+    <div class="match-score-row">
+      <div>
+        <div class="match-score" style="color:${color}">${finalScore}</div>
+        <div class="match-grade">${grade}</div>
+      </div>
+      <div style="text-align:right;font-size:12px;color:var(--color-text-secondary);font-weight:800;">
+        ${escHtml(target.name)} × ${escHtml(partner.name)}
+      </div>
+    </div>
+    <div class="match-bar"><div class="match-bar-fill" style="width:${finalScore}%;background:${color};"></div></div>
+    <div class="match-list">
+      <div><strong>駆動余裕:</strong> ${Math.round(driveMargin)} / 鳴らしやすさ ${Math.round(driveEase)}・供給力 ${Math.round(driveSupply)}</div>
+      ${powerAdequacy ? `<div><strong>実出力判定:</strong> 必要 ${powerAdequacy.requiredPower}mW・供給 ${powerAdequacy.availablePower}mW・余裕 ${powerAdequacy.marginDb >= 0 ? '+' : ''}${powerAdequacy.marginDb.toFixed(1)}dB</div>` : ''}
+      <div><strong>音質整合:</strong> 周波数傾向 ${clampScore(tonalMatch)}・解像/透明度 ${clampScore(resolutionMatch)}</div>
+      ${notes.map(note => `<div>${escHtml(note)}</div>`).join('')}
+    </div>`;
+  resultEl.classList.add('is-visible');
+}
+
+function setAndEvaluate(key) { document.getElementById('inp').value = DB[key].name; evaluateSearch(key); }
+
+function evaluateSearch(specificKey = null) {
+  const query = specificKey || document.getElementById('inp').value.trim().toLowerCase();
+  let found = DB[query];
+  if (!found) { for (const k in DB) { if (k.includes(query) || DB[k].name.toLowerCase().includes(query)) { found = DB[k]; break; } } }
+  
+  // 💡 2. 見つからなかった時に親切なエラーメッセージを表示
+  if (!found) { 
+    const researchQuery = escHtml(JSON.stringify(query));
+    document.getElementById('result').innerHTML = `<div class="card" style="text-align:center; padding: 3rem 1rem; color: var(--color-text-secondary);">「${escHtml(query)}」は見つかりませんでした。<br>別のキーワードで検索するか、AI仮調査を試してください。<br><button type="button" class="ai-research-btn" style="margin-top:16px;" onclick="seedAiResearch(${researchQuery})">この製品をAIで仮調査</button></div>`;
+    currentKey = null;
+    return; 
+  }
+  
+  if (!found.eq) isEqOn = false;
+  if (!found.sub) isSubOn = false;
+  
+  currentKey = specificKey || Object.keys(DB).find(k => DB[k] === found) || null;
+  currentData = found; renderCard(found);
+}
+
+function toggleMode(type) {
+  if (type === 'eq') {
+    isEqOn = !isEqOn;
+    if (!isEqOn) isSubOn = false;
+  } else if (type === 'sub') {
+    isSubOn = !isSubOn;
+    if (isSubOn && currentData.eq) isEqOn = true;
+  }
+  renderCard(currentData);
+}
+
+function drawRadar(soundBase, soundTarget, mode, cid, tVals, isElec, mainCat, compareLabel = 'EQ') {
+  const compareColor = '#8B5CF6';
+  
+  const activeKeys = RADAR_KEYS.filter(k => {
+    const valBase = soundBase[k] !== undefined ? soundBase[k] : -1;
+    if (valBase < 0) {
+      // 💡 3. サブウーファーのchannelSepも「アンプ依存」の表示として残す
+      if ((mainCat === 'スピーカー' || mainCat === 'サブウーファー') && k === 'channelSep') return true;
+      if (!isElec && mainCat !== 'サブウーファー' && k === 'outputPower') return true;
+      return false;
+    }
+    return true;
+  });
+
+  const n = activeKeys.length;
+  const cx = 320, cy = 180, r = 120, ao = -Math.PI / 2;
+  const pt = (i, v) => [(cx + (v/100)*r * Math.cos((2*Math.PI*i/n)+ao)), (cy + (v/100)*r * Math.sin((2*Math.PI*i/n)+ao))];
+  const ptL = (i) => [(cx + (r + 65) * Math.cos((2*Math.PI*i/n)+ao)), (cy + (r + 65) * Math.sin((2*Math.PI*i/n)+ao))];
+  
+  let svg = `<svg class="radar-svg" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg">`;
+  [25, 50, 75, 100].forEach(p => { svg += `<circle cx="${cx}" cy="${cy}" r="${r*p/100}" fill="none" stroke="var(--color-border-tertiary)" stroke-width="1"/>`; });
+  svg += `<polygon points="${activeKeys.map((k, i) => pt(i, tVals[k].transparent).join(',')).join(' ')}" fill="rgba(16, 185, 129, 0.03)" stroke="#10B981" stroke-width="1.5" stroke-dasharray="4,4"/>`;
+  svg += `<polygon points="${activeKeys.map((k, i) => pt(i, tVals[k].audible).join(',')).join(' ')}" fill="none" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="4,4"/>`;
+  
+  const getPath = (data) => {
+    let d = '';
+    activeKeys.forEach((k, i) => {
+      let val = data[k] !== undefined ? data[k] : -1;
+      // 💡 7. EQデータが欠落している項目は、元の数値を引き継いでパスの歪みを防ぐ
+      if (val < 0 && soundBase[k] >= 0) val = soundBase[k];
+      if (val < 0) val = 0; // 万が一それでも無い場合は0にして形状を維持
+      const p = pt(i, val);
+      if (d === '') d += `M ${p[0]},${p[1]} `;
+      else d += `L ${p[0]},${p[1]} `;
+    });
+    if (d !== '') d += 'Z';
+    return d;
+  };
+
+  if (mode > 0 && soundTarget) { 
+    svg += `<path d="${getPath(soundBase)}" fill="none" stroke="#3B82F6" stroke-width="2" stroke-dasharray="4,4" stroke-linejoin="round" opacity="0.7"/>`;
+    svg += `<path d="${getPath(soundTarget)}" fill="none" stroke="${compareColor}" stroke-width="3" stroke-linejoin="round"/>`; 
+  } else {
+    svg += `<path d="${getPath(soundBase)}" fill="none" stroke="#3B82F6" stroke-width="3" stroke-linejoin="round"/>`;
+  }
+  
+  activeKeys.forEach((k, i) => { 
+    const [lx, ly] = ptL(i); 
+    const valBase = soundBase[k] !== undefined ? soundBase[k] : -1;
+    const valTarget = soundTarget ? (soundTarget[k] !== undefined ? soundTarget[k] : -1) : null;
+    const currentVal = (mode > 0 && valTarget !== null) ? valTarget : valBase;
+    
+    let displayVal = currentVal;
+    if (valBase < 0) {
+      if ((mainCat === 'スピーカー' || mainCat === 'サブウーファー') && k === 'channelSep') displayVal = 'ｱﾝﾌﾟ依存';
+      else displayVal = 'N/A';
+    }
+    
+    const valColor = valBase < 0 ? 'var(--color-text-secondary)' : (mode > 0 ? compareColor : '#3B82F6');
+    const opacity = (valBase < 0) ? '0.4' : '1'; 
+    svg += `<text x="${lx}" y="${ly}" text-anchor="${lx < cx - 10 ? 'end' : lx > cx + 10 ? 'start' : 'middle'}" dominant-baseline="middle" font-size="15" fill="var(--color-text-primary)" font-weight="700" opacity="${opacity}">${tVals[k].label} <tspan fill="${valColor}">${displayVal}</tspan></text>`; 
+  });
+  
+  const legendY = 395;
+  if (mode > 0) {
+    svg += `<text x="60" y="${legendY}" font-size="15" fill="#3B82F6" font-weight="800" opacity="0.7">- - 単体</text>`;
+    svg += `<text x="140" y="${legendY}" font-size="15" fill="${compareColor}" font-weight="800">— ${compareLabel}</text>`;
+  } else {
+    svg += `<text x="60" y="${legendY}" font-size="15" fill="#3B82F6" font-weight="800">— 単体</text>`;
+  }
+  svg += `<text x="${mode>0?240:150}" y="${legendY}" font-size="15" fill="#10B981" font-weight="600">··· 理想水準(90)</text>`;
+  svg += `<text x="${mode>0?360:270}" y="${legendY}" font-size="15" fill="#F59E0B" font-weight="600">··· 実用水準(80)</text>`;
+  
+  document.getElementById(cid).innerHTML = svg + `</svg>`;
+}
+
+function escHtml(value) {
+  return String(value ?? '').replace(/[&<>"']/g, (ch) => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;'
+  }[ch]));
+}
+
+function loadSavedAiKey() {
+  const input = document.getElementById('ai-api-key');
+  const save = document.getElementById('ai-save-key');
+  const providerSelect = document.getElementById('ai-provider');
+  if (!input || !save || !providerSelect) return;
+  updateAiProviderHelp();
+  const provider = providerSelect.value || 'openai';
+  const saved = localStorage.getItem(AI_KEY_STORAGE_PREFIX + provider) || '';
+  if (saved) {
+    input.value = saved;
+    save.checked = true;
+  }
+  save.addEventListener('change', () => {
+    const currentProvider = providerSelect.value || 'openai';
+    if (save.checked && input.value.trim()) localStorage.setItem(AI_KEY_STORAGE_PREFIX + currentProvider, input.value.trim());
+    if (!save.checked) localStorage.removeItem(AI_KEY_STORAGE_PREFIX + currentProvider);
+  });
+  input.addEventListener('input', () => {
+    const currentProvider = providerSelect.value || 'openai';
+    if (save.checked) localStorage.setItem(AI_KEY_STORAGE_PREFIX + currentProvider, input.value.trim());
+  });
+}
+
+function updateAiProviderHelp() {
+  const providerSelect = document.getElementById('ai-provider');
+  const input = document.getElementById('ai-api-key');
+  const save = document.getElementById('ai-save-key');
+  const help = document.getElementById('ai-provider-help');
+  const provider = providerSelect?.value || 'openai';
+  const info = AI_PROVIDERS[provider] || AI_PROVIDERS.openai;
+  if (input) {
+    input.placeholder = info.placeholder;
+    const saved = localStorage.getItem(AI_KEY_STORAGE_PREFIX + provider) || '';
+    input.value = saved;
+  }
+  if (save) save.checked = !!localStorage.getItem(AI_KEY_STORAGE_PREFIX + provider);
+  if (help) help.textContent = info.help;
+}
+
+function seedAiResearch(query) {
+  const input = document.getElementById('ai-research-input');
+  if (input) input.value = query || document.getElementById('inp').value.trim();
+  document.getElementById('ai-research-result').innerHTML = '';
+  researchMissingProduct();
+}
+
+function setAiResearchBusy(isBusy, message = '') {
+  const btn = document.getElementById('ai-research-btn');
+  const status = document.getElementById('ai-research-status');
+  if (btn) {
+    btn.disabled = isBusy;
+    btn.textContent = isBusy ? '調査中...' : 'AIで調査する';
+  }
+  if (status && message) status.textContent = message;
+}
+
+function renderAiDraft(data) {
+  if (!data || typeof data !== 'object') {
+    return `<div class="ai-draft-text">AIから読み取れる仮評価が返りませんでした。</div>`;
+  }
+
+  const sources = Array.isArray(data.sources) ? data.sources : [];
+  const metrics = data.scores || data.sound || {};
+  const scoreItems = [
+    ['総合', data.score],
+    ['信頼度', data.confidence],
+    ['周波数', metrics.freqResponse],
+    ['歪み/ノイズ', metrics.thdN],
+    ['解像度', metrics.resolution],
+    ['駆動/出力', metrics.outputPower || metrics.drive]
+  ].filter(([, value]) => value !== undefined && value !== null && value !== '');
+
+  const sourceHtml = sources.map((src, idx) => {
+    const url = typeof src === 'string' ? src : src.url;
+    const label = typeof src === 'string' ? `Source ${idx + 1}` : (src.label || src.title || `Source ${idx + 1}`);
+    return url ? `<a class="source-link" href="${escHtml(url)}" target="_blank" rel="noopener noreferrer">${escHtml(label)}</a>` : '';
+  }).join('');
+
+  const pros = Array.isArray(data.pros) ? data.pros : [];
+  const cons = Array.isArray(data.cons) ? data.cons : [];
+
+  return `
+    <div class="ai-draft">
+      <div class="ai-draft-top">
+        <div>
+          <div class="ai-draft-name">${escHtml(data.name || '未登録製品')}</div>
+          <div class="ai-research-sub">${escHtml(data.category || 'カテゴリ未判定')} ${data.price ? ` / ${escHtml(data.price)}` : ''}</div>
+        </div>
+        <div class="ai-draft-badge">${escHtml(data.grade || '仮評価')}</div>
+      </div>
+      <div class="ai-draft-grid">
+        ${scoreItems.map(([label, value]) => `<div class="ai-draft-metric"><strong>${escHtml(value)}</strong>${escHtml(label)}</div>`).join('')}
+      </div>
+      ${data.summary ? `<div class="ai-draft-text">${escHtml(data.summary)}</div>` : ''}
+      ${(pros.length || cons.length) ? `
+        <div class="ai-draft-list">
+          ${pros.length ? `<div><strong style="color:var(--color-text-primary);">強み:</strong> ${pros.map(escHtml).join(' / ')}</div>` : ''}
+          ${cons.length ? `<div><strong style="color:var(--color-text-primary);">注意:</strong> ${cons.map(escHtml).join(' / ')}</div>` : ''}
+        </div>
+      ` : ''}
+      ${data.notes ? `<div class="ai-draft-text">${escHtml(data.notes)}</div>` : ''}
+      ${sourceHtml ? `<div class="ai-draft-sources">${sourceHtml}</div>` : ''}
+      <div class="ai-research-status">これは正式DBには保存されていない仮評価です。根拠URLを確認してからJSONへ追加してください。</div>
+    </div>
+  `;
+}
+
+async function researchMissingProduct() {
+  const input = document.getElementById('ai-research-input');
+  const keyInput = document.getElementById('ai-api-key');
+  const saveKey = document.getElementById('ai-save-key');
+  const resultEl = document.getElementById('ai-research-result');
+  const query = (input?.value || document.getElementById('inp').value || '').trim();
+  const userApiKey = (keyInput?.value || '').trim();
+  const provider = document.getElementById('ai-provider')?.value || 'openai';
+  const providerLabel = AI_PROVIDERS[provider]?.label || 'AI';
+  if (!query) {
+    setAiResearchBusy(false, '調べたい製品名を入力してください。');
+    return;
+  }
+  if (!userApiKey) {
+    setAiResearchBusy(false, `あなたの${providerLabel} APIキーを入力してください。キーはサーバー側に保存されません。`);
+    return;
+  }
+
+  if (saveKey?.checked) localStorage.setItem(AI_KEY_STORAGE_PREFIX + provider, userApiKey);
+  else localStorage.removeItem(AI_KEY_STORAGE_PREFIX + provider);
+
+  setAiResearchBusy(true, `あなたの${providerLabel} APIキーで公式仕様と第三者情報を検索しています。数十秒かかることがあります。`);
+  resultEl.innerHTML = '';
+
+  try {
+    const res = await fetch(AI_RESEARCH_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ query, provider, userApiKey })
+    });
+    const payload = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(payload.error || `HTTP ${res.status}`);
+
+    setAiResearchBusy(false, '仮評価を生成しました。正式追加前に根拠URLを確認してください。');
+    resultEl.innerHTML = renderAiDraft(payload.product || payload);
+  } catch (err) {
+    const isFile = location.protocol === 'file:';
+    const serverHint = isFile
+      ? 'file://で開いている場合は、ローカルサーバー http://127.0.0.1:8787/index.html を起動して使います。'
+      : 'サーバー側のOPENAI_API_KEY設定を確認してください。';
+    setAiResearchBusy(false, `AI仮調査を実行できませんでした。${serverHint}`);
+    resultEl.innerHTML = `<div class="ai-draft"><div class="ai-draft-text">${escHtml(err.message)}</div></div>`;
+  }
+}
+
+function renderEvidence(d) {
+  const ev = d.evidence;
+  if (!ev) return '';
+
+  const confidence = typeof ev.confidence === 'object'
+    ? ev.confidence
+    : { level: ev.confidence, score: null };
+  const levelMap = { high: '高', medium: '中', low: '低' };
+  const levelText = levelMap[confidence.level] || escHtml(confidence.level || '未設定');
+  const scoreText = confidence.score !== undefined && confidence.score !== null
+    ? ` ${Math.round(Number(confidence.score) * 100)}%`
+    : '';
+  const basis = Array.isArray(ev.basis) ? ev.basis : [];
+  const sources = Array.isArray(ev.sources) ? ev.sources : [];
+  const basisHtml = basis.map(item => `<span class="basis-chip">${escHtml(item)}</span>`).join('');
+  const sourcesHtml = sources.map((src, idx) => {
+    const label = src.label || src.type || `Source ${idx + 1}`;
+    const url = src.url || '#';
+    return `<a class="source-link" href="${escHtml(url)}" target="_blank" rel="noopener noreferrer">${escHtml(label)}</a>`;
+  }).join('');
+
+  return `
+    <div class="evidence-box">
+      <div class="evidence-head">
+        <div class="evidence-title">評価根拠</div>
+        <div class="confidence-pill">信頼度 ${levelText}${scoreText}</div>
+      </div>
+      ${ev.note ? `<div class="evidence-note">${escHtml(ev.note)}</div>` : ''}
+      ${basisHtml ? `<div class="evidence-basis">${basisHtml}</div>` : ''}
+      ${sourcesHtml ? `<div class="source-list">${sourcesHtml}</div>` : ''}
+    </div>
+  `;
+}
+
+function renderProductImage(d) {
+  if (!showProductImages) return '';
+  const img = d.image || (Array.isArray(d.images) ? d.images[0] : null);
+  if (!img) return '';
+  const url = typeof img === 'string' ? img : img.url;
+  if (!url) return '';
+
+  const alt = typeof img === 'object' && img.alt ? img.alt : `${d.name || 'Product'} image`;
+  const credit = typeof img === 'object' && img.credit ? img.credit : '';
+  const sourceUrl = typeof img === 'object' ? (img.sourceUrl || img.pageUrl || '') : '';
+  const sourceHtml = sourceUrl
+    ? `<span class="product-image-source">source</span>`
+    : '';
+  const metaHtml = credit || sourceHtml
+    ? `<div class="product-image-meta"><span>${escHtml(credit)}</span>${sourceHtml}</div>`
+    : '';
+  const imageHtml = `<img class="product-image" src="${escHtml(url)}" alt="${escHtml(alt)}" loading="lazy" onerror="this.closest('.product-media').style.display='none'">`;
+  const content = sourceUrl
+    ? `<a class="product-image-link" href="${escHtml(sourceUrl)}" target="_blank" rel="noopener noreferrer">${imageHtml}${metaHtml}</a>`
+    : `${imageHtml}${metaHtml}`;
+
+  return `<div class="product-media"><div class="product-media-head"><span class="product-media-title">製品写真</span><button type="button" class="image-toggle-btn" data-image-toggle onclick="toggleProductImages()">写真を隠す</button></div>${content}</div>`;
+}
+
+function renderImageToggleFallback(d) {
+  const img = d?.image || (Array.isArray(d?.images) ? d.images[0] : null);
+  if (!img || showProductImages) return '';
+  return `<button type="button" class="image-toggle-btn" data-image-toggle onclick="toggleProductImages()">写真を表示</button>`;
+}
+
+function renderCard(d) {
+  const isEq = isEqOn && d.eq;
+  const isSub = isSubOn && d.sub;
+  const mode = isSub ? 2 : (isEq ? 1 : 0);
+  
+  const sound = mode === 2 ? d.sub.soundSub : (mode === 1 ? d.eq.soundEq : d.sound);
+  const score = mode === 2 ? d.sub.scoreSub : (mode === 1 ? d.eq.scoreEq : d.score);
+  const grade = mode === 2 ? d.sub.gradeSub : (mode === 1 ? d.eq.gradeEq : d.grade);
+  
+  const accentColor = grade==='S' ? '#F59E0B' : grade==='A' ? '#10B981' : grade==='B' ? '#3B82F6' : '#9CA3AF';
+  
+  const mainCat = getMainCategory(d.category);
+  // 💡 6. 戻り値 desc を使用
+  const { t: curThresholds, desc: curDescriptions, isElec } = getThresholdsAndDesc(mainCat);
+  
+  let compareLabel = 'EQ';
+  if (mode === 2) compareLabel = d.eq ? 'EQ+SW' : '+ SW';
+  
+  const mainHtml = Object.entries(d.metrics || {}).map(([k, v]) => {
+    if (v < 0) return ''; 
+    return `
+    <div class="metric" style="opacity: 1;">
+      <div class="m-lbl">${MAIN_LABELS[k] || k}</div>
+      <div class="m-bar-bg"><div class="m-bar" style="width:${v}%;background:${v>=90?'#10B981':v>=75?'#3B82F6':'#F59E0B'}"></div></div>
+      <div class="m-val" style="width: auto; min-width: 35px;">${v}</div>
+    </div>`;
+  }).join('');
+    
+  const subHtml = RADAR_KEYS.map(k => {
+    const vBase = d.sound[k] !== undefined ? d.sound[k] : -1;
+    let v = sound[k] !== undefined ? sound[k] : -1;
+    // 💡 7. 詳細バー表示でも、EQデータ欠落時は元の数値を引き継ぐ
+    if (mode > 0 && v < 0 && vBase >= 0) v = vBase;
+    
+    const diff = (v >= 0 && vBase >= 0) ? v - vBase : 0;
+    const barColor = v >= curThresholds[k].transparent ? '#10B981' : (v >= curThresholds[k].audible ? '#3B82F6' : '#F59E0B');
+    
+    let displayVal = v;
+    let isNA = false;
+    if (v < 0) { 
+      if ((mainCat === 'スピーカー' || mainCat === 'サブウーファー') && k === 'channelSep') {
+        displayVal = 'アンプ依存';
+      } else if (!isElec && mainCat !== 'サブウーファー' && k === 'outputPower') {
+        displayVal = 'N/A';
+      } else {
+        isNA = true;
+      }
+    }
+    
+    if (isNA) return '';
+    
+    return `
+      <div style="margin-bottom:14px; opacity: ${v < 0 ? 0.5 : 1};">
+        <div style="display:flex;justify-content:space-between;font-size:13px;font-weight:700;">
+          <span>${curThresholds[k].label}</span>
+          <span>${displayVal} ${v>=0 && diff!=0?`<span style="color:${accentColor}">(${diff>0?'+':''}${diff})</span>`:''}</span>
+        </div>
+        ${v >= 0 ? `
+        <div class="bar-track">
+          <div class="bar-fill" style="width:${v}%;background:${barColor};"></div>
+          <div class="threshold-line" style="left:${curThresholds[k].audible}%;background:#F59E0B;opacity:0.6;"></div>
+          <div class="threshold-line" style="left:${curThresholds[k].transparent}%;background:#10B981;opacity:0.6;"></div>
+        </div>
+        ` : ''}
+      </div>`;
+  }).join('');
+  
+  const descHtml = RADAR_KEYS.map(k => {
+    const vBase = d.sound[k] !== undefined ? d.sound[k] : -1;
+    if (vBase < 0) {
+      if ((mainCat === 'スピーカー' || mainCat === 'サブウーファー') && k === 'channelSep') {}
+      else if (!isElec && mainCat !== 'サブウーファー' && k === 'outputPower') {}
+      else return '';
+    }
+    
+    return `
+    <div class="desc-item-wrapper" style="margin-bottom: ${descDetailOpen ? '14px' : '8px'}; font-size: 12.5px; line-height: 1.5; transition: margin-bottom 0.4s cubic-bezier(0.4, 0, 0.2, 1);">
+      <span style="color: var(--color-text-primary); font-weight: 700;">${curThresholds[k].label}</span>
+      <div class="desc-item-box anim-box ${descDetailOpen ? 'is-open' : ''}">
+        <div class="anim-inner">
+          <div style="color: var(--color-text-secondary); margin-top: 2px; padding-bottom: 2px;">${curDescriptions[k]}</div>
+        </div>
+      </div>
+    </div>
+  `}).join('');
+  
+  const legendHtml = `
+    <div style="font-size: 12px; line-height: 1.6; color: var(--color-text-secondary); background: var(--color-background-secondary); padding: 12px; border-radius: 8px; margin-bottom: 16px; text-align: left;">
+      <div style="margin-bottom: 4px;"><span style="color: #10B981; font-weight: 700;">理想水準 (90)</span>：人間には原音との違いが分からない、あるいは理想的な状態。</div>
+      <div><span style="color: #F59E0B; font-weight: 700;">実用水準 (80)</span>：オーディオ機器として十分な性能。一般的なリスニングで問題を感じない及第点。</div>
+    </div>
+  `;
+
+  const tag = getProductTag(d.category);
+  const tagHtml = tag ? `<span style="font-size:12px; margin-left:12px; padding:2px 8px; background:var(--color-background-secondary); border-radius:4px; border:1px solid var(--color-border-tertiary); color:var(--color-text-secondary); font-weight:600; letter-spacing:0.5px;">${tag}</span>` : '';
+  const productImageHtml = renderProductImage(d);
+  const imageToggleFallbackHtml = renderImageToggleFallback(d);
+
+  // 💡 EQ/SWボタンの生成部分をツールチップ対応に進化
+  let eqBtnHtml = '';
+  if (d.eq) {
+    if (d.eq.disabled) {
+      eqBtnHtml = `<div class="tooltip-wrap"><div class="toggle-btn is-disabled"><span class="chk-box"></span> EQ補正</div><span class="tooltip-text">${d.eq.disabled}</span></div>`;
+    } else {
+      eqBtnHtml = `<div class="toggle-btn ${isEqOn?'on-eq':''}" onclick="toggleMode('eq')"><span class="chk-box"></span> EQ補正</div>`;
+    }
+  }
+
+  let subBtnHtml = '';
+  if (d.sub) {
+    if (d.sub.disabled) {
+      subBtnHtml = `<div class="tooltip-wrap"><div class="toggle-btn is-disabled"><span class="chk-box"></span> + SW</div><span class="tooltip-text">${d.sub.disabled}</span></div>`;
+    } else {
+      subBtnHtml = `<div class="toggle-btn ${isSubOn?'on-sub':''}" onclick="toggleMode('sub')"><span class="chk-box"></span> + SW</div>`;
+    }
+  }
+
+  document.getElementById('result').innerHTML = `
+    <div class="card"><div class="prod-header"><div><div class="prod-name" style="display:flex; align-items:center;">${d.name}${tagHtml}</div><div class="prod-sub">${d.category} | ${d.price}</div>${imageToggleFallbackHtml ? `<div class="prod-actions">${imageToggleFallbackHtml}</div>` : ''}</div><div class="grade-block"><div class="grade-letter" style="color:${accentColor}">${grade}</div><div class="grade-score">${score}/100</div></div></div>
+      ${productImageHtml}
+      <div style="display:flex;gap:12px;margin-bottom:1rem;">${eqBtnHtml}${subBtnHtml}</div>
+      
+      <div class="content-row">
+        <div class="col-metrics">
+          <div style="font-size:14px; font-weight:700; margin-bottom:16px;">基本評価</div>
+          <div class="metrics-main">${mainHtml}</div>
+          
+          <div id="box-desc-main" class="anim-box ${(radarOpen || barOpen) ? 'is-open' : ''}">
+            <div class="anim-inner">
+              <div style="margin-top: 40px;">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+                  <div style="font-size:14px; font-weight:700;">音質評価の解説</div>
+                  <div style="font-size:11px; font-weight:600; color:var(--color-text-secondary); cursor:pointer; background:var(--color-background-secondary); padding:4px 10px; border-radius:12px; display:flex; align-items:center; gap:4px;" onclick="toggleAccordion('desc')">
+                    <span id="desc-btn-text">${descDetailOpen ? '説明を隠す' : '説明を表示'}</span>
+                    <span id="icon-desc" class="rot-icon ${descDetailOpen ? 'is-open' : ''}">▼</span>
+                  </div>
+                </div>
+                <div style="background: var(--color-background-secondary); padding: 16px; border-radius: var(--border-radius-md);">
+                  ${descHtml}
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+        <div class="col-sound">
+          <div id="radar-header" class="sound-section-header" style="margin-bottom: ${radarOpen ? '1rem' : '0'}; transition: margin-bottom 0.4s cubic-bezier(0.4, 0, 0.2, 1);" onclick="toggleAccordion('radar')">
+            <span class="sound-section-title">音質詳細分析 <span style="font-size:14px;color:var(--color-text-secondary);font-weight:600;margin-left:8px;">${score}/100</span></span>
+            <span style="font-weight:800;color:var(--color-text-secondary);"><span id="icon-radar" class="rot-icon ${radarOpen ? 'is-open' : ''}">▼</span></span>
+          </div>
+          <div id="box-radar" class="anim-box ${radarOpen ? 'is-open' : ''}">
+            <div class="anim-inner">
+              <div style="padding-top:16px; margin-bottom:1.5rem;">
+                <div class="radar-wrap" style="position: relative; cursor: zoom-in;" onclick="openRadarModal()">
+                  <div style="position: absolute; top: -10px; right: 0; font-size: 11px; color: var(--color-text-secondary); background: var(--color-background-secondary); padding: 4px 8px; border-radius: 4px; border: 1px solid var(--color-border-tertiary); pointer-events: none;">🔍 クリックで拡大</div>
+                  <div id="radar-container"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="bar-header" class="sound-section-header" style="margin-top: ${radarOpen ? '0' : '1rem'}; transition: margin-top 0.4s cubic-bezier(0.4, 0, 0.2, 1);" onclick="toggleAccordion('bar')">
+            <span class="sound-section-title" style="font-weight:700;">項目別詳細スコア</span>
+            <span style="font-weight:800;color:var(--color-text-secondary);"><span id="icon-bar" class="rot-icon ${barOpen ? 'is-open' : ''}">▼</span></span>
+          </div>
+          <div id="box-bar" class="anim-box ${barOpen ? 'is-open' : ''}">
+            <div class="anim-inner">
+              <div style="padding-top:16px;">
+                ${legendHtml}
+                ${subHtml}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="summary">${d.summary}</div>${renderInlineCompatibilityTool(currentKey)}${renderEvidence(d)}${(isEqOn||isSubOn)?`<div class="eq-box">${(isSubOn && d.sub)?`<div class="eq-box-item"><strong>SW設定:</strong> ${d.sub.diff}</div>`:''}${(isEqOn && d.eq)?`<div class="eq-box-item"><strong>EQ設定:</strong> ${d.eq.diff}</div>`:''}</div>`:''}</div>`;
+  
+  setTimeout(() => {
+    drawRadar(d.sound, isSubOn?d.sub.soundSub:d.eq?.soundEq, mode, 'radar-container', curThresholds, isElec, mainCat, compareLabel);
+    populateInlineCompatibilityTool();
+    updateModalContent();
+  }, 50);
+}
+
+function toggleAccordion(type) {
+  if (type === 'radar') {
+    radarOpen = !radarOpen;
+    document.getElementById('box-radar').classList.toggle('is-open');
+    document.getElementById('icon-radar').classList.toggle('is-open');
+    document.getElementById('radar-header').style.marginBottom = radarOpen ? '1rem' : '0';
+    document.getElementById('bar-header').style.marginTop = radarOpen ? '0' : '1rem';
+  } else if (type === 'bar') {
+    barOpen = !barOpen;
+    document.getElementById('box-bar').classList.toggle('is-open');
+    document.getElementById('icon-bar').classList.toggle('is-open');
+  } else if (type === 'desc') {
+    descDetailOpen = !descDetailOpen;
+    document.getElementById('icon-desc').classList.toggle('is-open');
+    document.getElementById('desc-btn-text').innerText = descDetailOpen ? '説明を隠す' : '説明を表示';
+    document.querySelectorAll('.desc-item-box').forEach(el => el.classList.toggle('is-open'));
+    document.querySelectorAll('.desc-item-wrapper').forEach(el => { el.style.marginBottom = descDetailOpen ? '14px' : '8px'; });
+  }
+}
+
+function openRadarModal() {
+  const modal = document.getElementById('radar-modal');
+  modal.style.display = 'flex';
+  setTimeout(() => { modal.style.opacity = '1'; }, 10);
+  updateModalContent();
+}
+
+function closeRadarModal(e) {
+  if (e) e.stopPropagation();
+  const modal = document.getElementById('radar-modal');
+  modal.style.opacity = '0';
+  setTimeout(() => { modal.style.display = 'none'; }, 300);
+}
+
+function updateModalContent() {
+  const modal = document.getElementById('radar-modal');
+  if (modal.style.display !== 'flex') return;
+
+  const d = currentData;
+  if (!d) return;
+
+  const isEq = isEqOn && d.eq, isSub = isSubOn && d.sub;
+  const mode = isSub ? 2 : (isEq ? 1 : 0);
+  
+  const mainCat = getMainCategory(d.category);
+  const { t: curThresholds, isElec } = getThresholdsAndDesc(mainCat);
+
+  let compareLabel = 'EQ';
+  if (mode === 2) compareLabel = d.eq ? 'EQ+SW' : '+ SW';
+
+  drawRadar(d.sound, isSubOn ? d.sub.soundSub : d.eq?.soundEq, mode, 'radar-modal-body', curThresholds, isElec, mainCat, compareLabel);
+  
+  const legendHtmlModal = `
+    <div style="font-size: 12px; line-height: 1.6; color: var(--color-text-secondary); background: var(--color-background-secondary); padding: 12px; border-radius: 8px; margin-top: 16px; text-align: left; cursor: default;" onclick="event.stopPropagation()">
+      <div style="margin-bottom: 4px;"><span style="color: #10B981; font-weight: 700;">理想水準 (90)</span>：人間には原音との違いが分からない、あるいは理想的な状態。</div>
+      <div><span style="color: #F59E0B; font-weight: 700;">実用水準 (80)</span>：オーディオ機器として十分な性能。一般的なリスニングで問題を感じない及第点。</div>
+    </div>
+  `;
+  
+  const modalBody = document.getElementById('radar-modal-body');
+  const existingLegend = modalBody.querySelector('div[style*="font-size: 12px"]');
+  if (existingLegend) existingLegend.remove();
+  
+  modalBody.innerHTML += legendHtmlModal;
+
+  const svg = modalBody.querySelector('svg');
+  if (svg) {
+    svg.style.maxWidth = '100%';
+    svg.style.height = 'auto';
+    svg.style.maxHeight = '70vh';
+  }
+  
+  const togglesContainer = document.getElementById('radar-modal-toggles');
+  togglesContainer.innerHTML = '';
+  
+  // 💡 モーダル（拡大）側もツールチップ対応
+  if (d.eq) {
+    if (d.eq.disabled) {
+      togglesContainer.innerHTML += `<div class="tooltip-wrap" onclick="event.stopPropagation();"><div class="toggle-btn is-disabled"><span class="chk-box"></span> EQ補正</div><span class="tooltip-text">${d.eq.disabled}</span></div>`;
+    } else {
+      togglesContainer.innerHTML += `<div class="toggle-btn ${isEqOn?'on-eq':''}" onclick="event.stopPropagation();toggleMode('eq')"><span class="chk-box"></span> EQ補正</div>`;
+    }
+  }
+  if (d.sub) {
+    if (d.sub.disabled) {
+      togglesContainer.innerHTML += `<div class="tooltip-wrap" onclick="event.stopPropagation();"><div class="toggle-btn is-disabled"><span class="chk-box"></span> + SW</div><span class="tooltip-text">${d.sub.disabled}</span></div>`;
+    } else {
+      togglesContainer.innerHTML += `<div class="toggle-btn ${isSubOn?'on-sub':''}" onclick="event.stopPropagation();toggleMode('sub')"><span class="chk-box"></span> + SW</div>`;
+    }
+  }
+}
+
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeRadarModal(); });
+window.onload = loadDatabase;
+</script>
+</body>
+</html>
