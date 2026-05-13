@@ -69,6 +69,19 @@
     .ai-draft-text { color: var(--color-text-secondary); font-size: 13px; line-height: 1.65; margin-top: 10px; }
     .ai-draft-list { margin-top: 10px; display: grid; gap: 6px; color: var(--color-text-secondary); font-size: 13px; }
     .ai-draft-sources { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .request-card { background: rgba(16, 185, 129, 0.07); border-color: rgba(16, 185, 129, 0.22); }
+    .request-card .ai-research-head { background: rgba(16, 185, 129, 0.08); }
+    .request-card .ai-research-head:hover { background: rgba(16, 185, 129, 0.13); }
+    .request-card .ai-draft-badge { color: #A7F3D0; background: rgba(16, 185, 129, 0.14); border-color: rgba(16, 185, 129, 0.32); }
+    .request-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    @media(min-width:720px) { .request-grid.two { grid-template-columns: 1fr 1fr; } }
+    .request-field { width: 100%; padding: 11px 13px; background: var(--color-background-primary); border: 1px solid var(--color-border-primary); color: var(--color-text-primary); border-radius: var(--border-radius-md); font-size: 14px; }
+    textarea.request-field { min-height: 86px; resize: vertical; font-family: inherit; }
+    .request-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 12px; }
+    .request-preview { margin-top: 14px; background: var(--color-background-primary); border: 1px solid var(--color-border-tertiary); border-radius: var(--border-radius-md); padding: 14px; display: none; }
+    .request-preview.is-open { display: block; }
+    .request-preview pre { white-space: pre-wrap; word-break: break-word; color: var(--color-text-secondary); font-size: 12px; line-height: 1.6; margin-top: 10px; }
+    .request-secondary-btn { background: var(--color-background-secondary); color: var(--color-text-primary); border: 1px solid var(--color-border-tertiary); border-radius: var(--border-radius-md); padding: 10px 14px; font-size: 13px; font-weight: 900; cursor: pointer; }
     .sort-controls { display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin: -10px 0 18px; }
     .sort-label { color: var(--color-text-secondary); font-size: 12px; font-weight: 700; margin-right: 2px; }
     .sort-btn { border: 1px solid var(--color-border-tertiary); background: var(--color-background-primary); color: var(--color-text-secondary); border-radius: 999px; padding: 7px 12px; font-size: 12px; font-weight: 800; cursor: pointer; transition: all 0.2s; }
@@ -217,7 +230,7 @@
       <div class="ai-research-head" onclick="toggleAiResearch()">
         <div>
           <div class="ai-research-title">未登録製品をAIで仮調査</div>
-          <div class="ai-research-sub">利用者本人のAI APIキーで、公式仕様と第三者測定/レビューを探します。正式DBに入れる前の仮評価として表示します。</div>
+          <div class="ai-research-sub">まずは登録済みDBと公開されている根拠リンクを確認してください。見つからない製品だけ、最終手段として利用者本人のAI APIキーで仮調査できます。</div>
         </div>
         <div class="ai-research-toggle">
           <div class="ai-draft-badge">ユーザー持ち込みAI</div>
@@ -243,10 +256,46 @@
             <label class="ai-key-toggle"><input type="checkbox" id="ai-save-key"> このブラウザに保存</label>
           </div>
           <div class="ai-safety-note">
+            <strong>APIキーなしでできること:</strong> 製品名で検索して登録済みデータを確認する、各製品の根拠リンクから公式仕様や測定レビューを読む、必要な製品名をサイト管理者へ追加依頼する、という使い方ならAPIキーは不要です。AI仮調査は、どうしても未登録製品をその場で調べたい場合の最終手段です。
+          </div>
+          <div class="ai-safety-note">
             <strong>安心のための設計:</strong> APIキーは評価リクエスト1回ごとにサーバーへ送られ、サーバー側では保存しません。チェックを入れない限りブラウザにも保存しません。通信先はこのサイトの調査APIと、選択したAI会社のAPIだけです。
           </div>
-          <div id="ai-research-status" class="ai-research-status">あなた自身のAPIキーで仮評価します。サイト運営側のAI費用ではなく、入力したキーのアカウントに課金されます。</div>
+          <div id="ai-research-status" class="ai-research-status">APIキー入力は任意です。未登録製品をその場でAI仮調査したい場合だけ、利用者本人のキーを入力してください。サイト運営側のAI費用ではなく、入力したキーのアカウントに課金されます。</div>
           <div id="ai-research-result"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ai-research-card request-card" aria-label="製品追加依頼">
+      <div class="ai-research-head" onclick="toggleProductRequest()">
+        <div>
+          <div class="ai-research-title">製品追加を依頼</div>
+          <div class="ai-research-sub">APIキーなしで使えます。欲しい製品名と参考URLを入力し、内容を確認してからサイト管理者へ依頼できます。</div>
+        </div>
+        <div class="ai-research-toggle">
+          <div class="ai-draft-badge">APIキー不要</div>
+          <span id="icon-product-request" class="rot-icon">▼</span>
+        </div>
+      </div>
+      <div id="product-request-body" class="ai-research-body">
+        <div class="ai-research-inner">
+          <div class="request-grid two">
+            <input type="text" id="request-product-name" class="request-field" placeholder="製品名 例: Sennheiser HDB 630">
+            <input type="text" id="request-category" class="request-field" placeholder="カテゴリ 例: ワイヤレスヘッドホン">
+          </div>
+          <div class="request-grid" style="margin-top:10px;">
+            <input type="url" id="request-url" class="request-field" placeholder="参考URL 任意: 公式ページ・測定レビューなど">
+            <textarea id="request-note" class="request-field" placeholder="依頼メモ 任意: 知りたい点、用途、比較したい製品など"></textarea>
+          </div>
+          <div class="ai-safety-note">
+            <strong>送信前に確認:</strong> 入力内容はまずこの画面で確認できます。送信ボタンを押すとGitHub Issuesの作成画面を開きます。個人情報やAPIキーは入力しないでください。
+          </div>
+          <div class="request-actions">
+            <button type="button" class="ai-research-btn" onclick="previewProductRequest()">内容を確認</button>
+            <button type="button" class="request-secondary-btn" onclick="copyProductRequest()">依頼文をコピー</button>
+          </div>
+          <div id="product-request-preview" class="request-preview"></div>
         </div>
       </div>
     </section>
@@ -280,23 +329,24 @@ const DATA_URLS = [
 const AI_RESEARCH_ENDPOINT = location.protocol === 'file:' ? 'http://127.0.0.1:8787/api/research' : '/api/research';
 const LOCAL_IMAGE_PROXY = 'http://127.0.0.1:8787/api/image?url=';
 const AI_KEY_STORAGE_PREFIX = 'audioDbUserAiApiKey:';
-let DB = {}, searchIndex = [], isEqOn = false, isSubOn = false, currentData = null, currentKey = null, radarOpen = true, barOpen = true, descDetailOpen = false, matchToolOpen = false, inlineComboOpen = false, aiResearchOpen = true, categorySortMode = 'alpha', showProductImages = true;
+const PRODUCT_REQUEST_ISSUE_URL = 'https://github.com/kougutiankou-web/audio-product-evaluation-db/issues/new';
+let DB = {}, searchIndex = [], isEqOn = false, isSubOn = false, currentData = null, currentKey = null, radarOpen = true, barOpen = true, descDetailOpen = false, matchToolOpen = false, inlineComboOpen = false, aiResearchOpen = true, productRequestOpen = false, categorySortMode = 'alpha', showProductImages = true;
 
 const AI_PROVIDERS = {
   openai: {
     label: 'OpenAI',
     placeholder: 'あなたのOpenAI APIキーを入力（sk-...）',
-    help: 'OpenAI Responses APIのWeb検索を使います。根拠URLつきの仮評価に向いています。'
+    help: '最終手段としてOpenAI Responses APIのWeb検索を使います。キーなしで登録済みDBを見るだけなら不要です。'
   },
   gemini: {
     label: 'Google Gemini',
     placeholder: 'あなたのGemini APIキーを入力',
-    help: 'Gemini APIのGoogle Search groundingを使います。Google検索ベースの根拠確認に向いています。'
+    help: '最終手段としてGemini APIのGoogle Search groundingを使います。キーなしで登録済みDBを見るだけなら不要です。'
   },
   anthropic: {
     label: 'Anthropic Claude',
     placeholder: 'あなたのAnthropic APIキーを入力（sk-ant-...）',
-    help: 'Claude APIのWeb search toolを使います。長めの仕様説明やレビュー要約に向いています。'
+    help: '最終手段としてClaude APIのWeb search toolを使います。キーなしで登録済みDBを見るだけなら不要です。'
   }
 };
 
@@ -580,6 +630,89 @@ function toggleAiResearch(forceOpen = null) {
   const icon = document.getElementById('icon-ai-research');
   if (body) body.classList.toggle('is-open', aiResearchOpen);
   if (icon) icon.classList.toggle('is-open', aiResearchOpen);
+}
+
+function toggleProductRequest(forceOpen = null) {
+  productRequestOpen = forceOpen === null ? !productRequestOpen : !!forceOpen;
+  const body = document.getElementById('product-request-body');
+  const icon = document.getElementById('icon-product-request');
+  if (body) body.classList.toggle('is-open', productRequestOpen);
+  if (icon) icon.classList.toggle('is-open', productRequestOpen);
+}
+
+function getProductRequestBody() {
+  const name = document.getElementById('request-product-name')?.value.trim() || '';
+  const category = document.getElementById('request-category')?.value.trim() || '';
+  const url = document.getElementById('request-url')?.value.trim() || '';
+  const note = document.getElementById('request-note')?.value.trim() || '';
+  const lines = [
+    '## 追加してほしい製品',
+    '',
+    `- 製品名: ${name || '未入力'}`,
+    `- カテゴリ: ${category || '未入力'}`,
+    `- 参考URL: ${url || '未入力'}`,
+    '',
+    '## 知りたいこと・メモ',
+    '',
+    note || '未入力',
+    '',
+    '## 追加時に確認してほしいこと',
+    '',
+    '- 公式仕様',
+    '- 第三者測定または信頼できるレビュー',
+    '- 既存DB内の同カテゴリ製品との点数整合性',
+    '- 画像URL',
+    '',
+    '※個人情報やAPIキーは含めないでください。'
+  ];
+  return { name, category, url, note, body: lines.join('\n') };
+}
+
+function previewProductRequest() {
+  const request = getProductRequestBody();
+  const preview = document.getElementById('product-request-preview');
+  if (!preview) return;
+  if (!request.name) {
+    preview.classList.add('is-open');
+    preview.innerHTML = `<div class="ai-draft-text">製品名を入力してください。</div>`;
+    return;
+  }
+  const title = `製品追加依頼: ${request.name}`;
+  const issueUrl = `${PRODUCT_REQUEST_ISSUE_URL}?title=${encodeURIComponent(title)}&body=${encodeURIComponent(request.body)}`;
+  preview.classList.add('is-open');
+  preview.innerHTML = `
+    <div class="ai-draft-top">
+      <div>
+        <div class="ai-draft-name">${escHtml(title)}</div>
+        <div class="ai-research-sub">内容を確認してから送信してください。GitHubログインが必要な場合があります。</div>
+      </div>
+      <div class="ai-draft-badge">確認中</div>
+    </div>
+    <pre>${escHtml(request.body)}</pre>
+    <div class="request-actions">
+      <a class="ai-research-btn" href="${escHtml(issueUrl)}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">この内容で追加依頼を送る</a>
+      <button type="button" class="request-secondary-btn" onclick="copyProductRequest()">依頼文をコピー</button>
+    </div>
+    <div class="ai-research-status">GitHubを使わない場合は、依頼文をコピーして管理者へ送れます。</div>
+  `;
+}
+
+async function copyProductRequest() {
+  const request = getProductRequestBody();
+  const text = request.body;
+  const preview = document.getElementById('product-request-preview');
+  try {
+    await navigator.clipboard.writeText(text);
+    if (preview) {
+      preview.classList.add('is-open');
+      preview.innerHTML = `<div class="ai-draft-text">依頼文をコピーしました。</div><pre>${escHtml(text)}</pre>`;
+    }
+  } catch (e) {
+    if (preview) {
+      preview.classList.add('is-open');
+      preview.innerHTML = `<div class="ai-draft-text">自動コピーできませんでした。下の依頼文を選択してコピーしてください。</div><pre>${escHtml(text)}</pre>`;
+    }
+  }
 }
 
 function populateCompatibilityTool() {
@@ -983,7 +1116,7 @@ function evaluateSearch(specificKey = null) {
   // 💡 2. 見つからなかった時に親切なエラーメッセージを表示
   if (!found) { 
     const researchQuery = escHtml(JSON.stringify(query));
-    document.getElementById('result').innerHTML = `<div class="card" style="text-align:center; padding: 3rem 1rem; color: var(--color-text-secondary);">「${escHtml(query)}」は見つかりませんでした。<br>別のキーワードで検索するか、AI仮調査を試してください。<br><button type="button" class="ai-research-btn" style="margin-top:16px;" onclick="seedAiResearch(${researchQuery})">この製品をAIで仮調査</button></div>`;
+    document.getElementById('result').innerHTML = `<div class="card" style="text-align:center; padding: 3rem 1rem; color: var(--color-text-secondary);">「${escHtml(query)}」は見つかりませんでした。<br>APIキーなしなら追加依頼、すぐ調べたい場合はAI仮調査を使えます。<br><button type="button" class="ai-research-btn" style="margin-top:16px;" onclick="seedProductRequest(${researchQuery})">この製品を追加依頼</button><button type="button" class="request-secondary-btn" style="margin-top:16px;margin-left:8px;" onclick="seedAiResearch(${researchQuery})">AIで仮調査</button></div>`;
     currentKey = null;
     return; 
   }
@@ -1142,6 +1275,16 @@ function seedAiResearch(query) {
   researchMissingProduct();
 }
 
+function seedProductRequest(query) {
+  const value = query || document.getElementById('inp').value.trim();
+  const input = document.getElementById('request-product-name');
+  if (input) input.value = value;
+  toggleProductRequest(true);
+  previewProductRequest();
+  const preview = document.getElementById('product-request-preview');
+  if (preview) preview.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
 function setAiResearchBusy(isBusy, message = '') {
   const btn = document.getElementById('ai-research-btn');
   const status = document.getElementById('ai-research-status');
@@ -1217,7 +1360,7 @@ async function researchMissingProduct() {
     return;
   }
   if (!userApiKey) {
-    setAiResearchBusy(false, `あなたの${providerLabel} APIキーを入力してください。キーはサーバー側に保存されません。`);
+    setAiResearchBusy(false, `AI仮調査にはあなたの${providerLabel} APIキーが必要です。キー入力に抵抗がある場合は、登録済みDBの検索・根拠リンク確認・管理者への追加依頼を使ってください。`);
     return;
   }
 
