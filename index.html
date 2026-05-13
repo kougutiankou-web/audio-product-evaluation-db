@@ -135,7 +135,8 @@
     .image-toggle-btn:hover { border-color: #3b82f6; color: var(--color-text-primary); }
     .prod-actions { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
     .product-image-link { display: block; color: inherit; text-decoration: none; }
-    .product-image { display: block; width: 100%; height: clamp(180px, 32vw, 320px); object-fit: contain; background: #f8fafc; }
+    .product-image { display: block; width: 100%; height: clamp(180px, 32vw, 320px); object-fit: contain; background: linear-gradient(135deg, #e5e7eb 0%, #f8fafc 50%, #d1d5db 100%); }
+    .product-image-missing { display: flex; align-items: center; justify-content: center; min-height: 180px; padding: 24px; color: var(--color-text-secondary); background: var(--color-background-secondary); font-size: 13px; font-weight: 800; text-align: center; }
     .product-image-meta { display: flex; justify-content: space-between; gap: 12px; padding: 8px 10px; font-size: 11px; color: var(--color-text-secondary); background: var(--color-background-secondary); }
     .product-image-source { color: #93C5FD; font-weight: 700; white-space: nowrap; }
 
@@ -277,8 +278,9 @@ const DATA_URLS = [
   "https://gist.githubusercontent.com/kougutiankou-web/253ab0834b42f06b979a35266a3dc622/raw/audio_db.json"
 ];
 const AI_RESEARCH_ENDPOINT = location.protocol === 'file:' ? 'http://127.0.0.1:8787/api/research' : '/api/research';
+const LOCAL_IMAGE_PROXY = 'http://127.0.0.1:8787/api/image?url=';
 const AI_KEY_STORAGE_PREFIX = 'audioDbUserAiApiKey:';
-let DB = {}, isEqOn = false, isSubOn = false, currentData = null, currentKey = null, radarOpen = true, barOpen = true, descDetailOpen = false, matchToolOpen = false, aiResearchOpen = true, categorySortMode = 'alpha', showProductImages = true;
+let DB = {}, searchIndex = [], isEqOn = false, isSubOn = false, currentData = null, currentKey = null, radarOpen = true, barOpen = true, descDetailOpen = false, matchToolOpen = false, inlineComboOpen = false, aiResearchOpen = true, categorySortMode = 'alpha', showProductImages = true;
 
 const AI_PROVIDERS = {
   openai: {
@@ -310,7 +312,7 @@ const THRESHOLDS = {
   channelSep:   { label: "分離度", transparent: 90, audible: 80, color: '#06B6D4' },
   resolution:   { label: "解像度", transparent: 90, audible: 80, color: '#EC4899' },
   dynamicRange: { label: "ダイナミックレンジ", transparent: 90, audible: 80, color: '#10B981' },
-  timbre:       { label: "音色正確性", transparent: 90, audible: 80, color: '#F97316' },
+  timbre:       { label: "音色特性", transparent: 90, audible: 80, color: '#F97316' },
   micPre:       { label: "ﾏｲｸﾌﾟﾘ/ADC", transparent: 90, audible: 80, color: '#EC4899' },
   outputPower:  { label: "鳴らしやすさ", transparent: 90, audible: 80, color: '#EF4444' },
 };
@@ -325,7 +327,7 @@ const DESCRIPTIONS = {
   channelSep:   "左右の音の混ざりにくさ。各パートの聴き分けやすさ（アンプに強く依存）。",
   resolution:   "息遣いやすれる音など、微細なニュアンスを克明に描き出す能力。",
   dynamicRange: "微小な音から大音量まで、歪みなく表現できる音量の幅や出力の余裕。",
-  timbre:       "楽器やボーカルが持つ、本来の自然な響きや音色（ティンバー）の正確さ。",
+  timbre:       "周波数応答の滑らかさ、共振の少なさ、指向性による音色変化、歪みの出方など、測定・仕様から説明できる音色傾向。主観的な好みやブランド評価は原則含めません。",
   micPre:       "マイクや楽器からの入力（録音）品質やプリアンプの低ノイズ性。（再生専用機はN/A）",
   outputPower:  "十分に鳴らしきるためのハードルの低さ。数値が高いほど、スマホや安価な機器でも手軽に本来の音質を楽しめます。"
 };
@@ -356,13 +358,16 @@ const ELEC_DESCRIPTIONS = {
   channelSep:   "左の音が右に、右の音が左に漏れないか。ここが優れていると各パートが聴き分けやすい。",
   resolution:   "DACチップや回路の質による、息遣いや微細な信号（マイクロディテール）の再現性。",
   dynamicRange: "無音時のノイズフロアの低さと、最大出力時の音量の幅の広さ。",
-  timbre:       "機器独自の「温かい」「冷たい」といった色付け（歪み）のなさ。（基本N/A）",
+  timbre:       "周波数偏差、歪み成分、ノイズ、出力インピーダンス由来の色付けが測定上どれだけ少ないか。再生機器側で差が測定限界以下なら基本N/Aに近い項目です。",
   micPre:       "マイクプリアンプのノイズの少なさ（EIN）や、ADCの変換精度（録音品質）。",
   outputPower:  "鳴らしにくい（低能率な）ヘッドホン等でも、余裕を持って大音量で駆動できる最大出力の高さ。"
 };
 
 const RADAR_KEYS = Object.keys(THRESHOLDS);
+const SCORE_SCALE_MAX = 110;
+const HEARING_LIMIT_SCORE = 100;
 const MAIN_LABELS = { build: '筐体設計', value: 'コスパ', specs: '測定性能', comfort: '装着/設置', features: '機能性' };
+const scorePct = (value) => (Math.max(0, Math.min(SCORE_SCALE_MAX, Number(value) || 0)) / SCORE_SCALE_MAX) * 100;
 
 // 💡 6. 戻り値のキー d を desc に変更して変数の衝突・混乱を防止
 function getThresholdsAndDesc(mainCat) {
@@ -413,6 +418,7 @@ async function loadDatabase() {
     const imageCount = Object.values(DB).filter(item => item.image || item.images).length;
     statusEl.innerHTML = `✅ 同期完了：${Object.keys(DB).length} 機種読み込み（ローカルJS / 画像 ${imageCount}件）`;
     statusEl.className = 'status-box';
+    buildSearchIndex();
     buildCategoryUI();
     return;
   }
@@ -427,6 +433,7 @@ async function loadDatabase() {
       const imageCount = Object.values(DB).filter(item => item.image || item.images).length;
       statusEl.innerHTML = `✅ 同期完了：${Object.keys(DB).length} 機種読み込み（${sourceLabel} / 画像 ${imageCount}件）`;
       statusEl.className = 'status-box';
+      buildSearchIndex();
       buildCategoryUI();
       return;
     } catch (e) {
@@ -500,6 +507,15 @@ function buildCategoryUI() {
   container.innerHTML = html;
   updateSortButtons();
   populateCompatibilityTool();
+}
+
+function buildSearchIndex() {
+  searchIndex = Object.entries(DB).map(([key, product]) => ({
+    key,
+    product,
+    keyText: key.toLowerCase(),
+    nameText: (product.name || '').toLowerCase()
+  }));
 }
 
 function getProductScore(product, mode = categorySortMode) {
@@ -661,15 +677,7 @@ function renderInlineCompatibilityTool(targetKey) {
   if (!target || !isComboTarget(target)) return '';
   const roles = getPartnerRolesForTarget(target);
   if (!roles.length) return '';
-
-  return `
-    <section class="match-tool in-card" aria-label="選択製品の組み合わせ診断">
-      <div class="match-head">
-        <div>
-          <div class="match-title">組み合わせ診断</div>
-          <div class="match-sub">この製品とDAC・アンプ・オーディオIFとの駆動余裕を確認します。</div>
-        </div>
-      </div>
+  const bodyHtml = inlineComboOpen ? `
       <div class="match-body">
         <div class="match-body-inner">
           <div class="match-grid">
@@ -685,8 +693,24 @@ function renderInlineCompatibilityTool(targetKey) {
           </div>
           <div id="inline-combo-result" class="match-result"></div>
         </div>
+      </div>` : '';
+
+  return `
+    <section class="match-tool in-card" aria-label="選択製品の組み合わせ診断">
+      <div class="match-head">
+        <div>
+          <div class="match-title">組み合わせ診断</div>
+          <div class="match-sub">この製品とDAC・アンプ・オーディオIFとの駆動余裕を確認します。</div>
+        </div>
+        <button class="match-toggle" type="button" onclick="toggleInlineCompatibilityTool()">${inlineComboOpen ? '閉じる' : '開く'}</button>
       </div>
+      ${bodyHtml}
     </section>`;
+}
+
+function toggleInlineCompatibilityTool() {
+  inlineComboOpen = !inlineComboOpen;
+  if (currentData) renderCard(currentData);
 }
 
 function populateInlineCompatibilityTool() {
@@ -951,7 +975,10 @@ function setAndEvaluate(key) { document.getElementById('inp').value = DB[key].na
 function evaluateSearch(specificKey = null) {
   const query = specificKey || document.getElementById('inp').value.trim().toLowerCase();
   let found = DB[query];
-  if (!found) { for (const k in DB) { if (k.includes(query) || DB[k].name.toLowerCase().includes(query)) { found = DB[k]; break; } } }
+  if (!found) {
+    const match = searchIndex.find(item => item.keyText.includes(query) || item.nameText.includes(query));
+    if (match) found = match.product;
+  }
   
   // 💡 2. 見つからなかった時に親切なエラーメッセージを表示
   if (!found) { 
@@ -964,7 +991,8 @@ function evaluateSearch(specificKey = null) {
   if (!found.eq) isEqOn = false;
   if (!found.sub) isSubOn = false;
   
-  currentKey = specificKey || Object.keys(DB).find(k => DB[k] === found) || null;
+  currentKey = specificKey || searchIndex.find(item => item.product === found)?.key || null;
+  inlineComboOpen = false;
   currentData = found; renderCard(found);
 }
 
@@ -995,11 +1023,12 @@ function drawRadar(soundBase, soundTarget, mode, cid, tVals, isElec, mainCat, co
 
   const n = activeKeys.length;
   const cx = 320, cy = 180, r = 120, ao = -Math.PI / 2;
-  const pt = (i, v) => [(cx + (v/100)*r * Math.cos((2*Math.PI*i/n)+ao)), (cy + (v/100)*r * Math.sin((2*Math.PI*i/n)+ao))];
+  const pt = (i, v) => [(cx + (Math.max(0, Math.min(SCORE_SCALE_MAX, v))/SCORE_SCALE_MAX)*r * Math.cos((2*Math.PI*i/n)+ao)), (cy + (Math.max(0, Math.min(SCORE_SCALE_MAX, v))/SCORE_SCALE_MAX)*r * Math.sin((2*Math.PI*i/n)+ao))];
   const ptL = (i) => [(cx + (r + 65) * Math.cos((2*Math.PI*i/n)+ao)), (cy + (r + 65) * Math.sin((2*Math.PI*i/n)+ao))];
   
   let svg = `<svg class="radar-svg" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg">`;
-  [25, 50, 75, 100].forEach(p => { svg += `<circle cx="${cx}" cy="${cy}" r="${r*p/100}" fill="none" stroke="var(--color-border-tertiary)" stroke-width="1"/>`; });
+  [25, 50, 75, 100, SCORE_SCALE_MAX].forEach(p => { svg += `<circle cx="${cx}" cy="${cy}" r="${r*p/SCORE_SCALE_MAX}" fill="none" stroke="var(--color-border-tertiary)" stroke-width="${p === SCORE_SCALE_MAX ? '1.5' : '1'}" opacity="${p === SCORE_SCALE_MAX ? '0.9' : '1'}"/>`; });
+  svg += `<polygon points="${activeKeys.map((k, i) => pt(i, HEARING_LIMIT_SCORE).join(',')).join(' ')}" fill="none" stroke="var(--color-text-secondary)" stroke-width="1.5" stroke-dasharray="2,3" opacity="0.9"/>`;
   svg += `<polygon points="${activeKeys.map((k, i) => pt(i, tVals[k].transparent).join(',')).join(' ')}" fill="rgba(16, 185, 129, 0.03)" stroke="#10B981" stroke-width="1.5" stroke-dasharray="4,4"/>`;
   svg += `<polygon points="${activeKeys.map((k, i) => pt(i, tVals[k].audible).join(',')).join(' ')}" fill="none" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="4,4"/>`;
   
@@ -1049,8 +1078,10 @@ function drawRadar(soundBase, soundTarget, mode, cid, tVals, isElec, mainCat, co
   } else {
     svg += `<text x="60" y="${legendY}" font-size="15" fill="#3B82F6" font-weight="800">— 単体</text>`;
   }
-  svg += `<text x="${mode>0?240:150}" y="${legendY}" font-size="15" fill="#10B981" font-weight="600">··· 理想水準(90)</text>`;
-  svg += `<text x="${mode>0?360:270}" y="${legendY}" font-size="15" fill="#F59E0B" font-weight="600">··· 実用水準(80)</text>`;
+  svg += `<text x="${mode>0?240:150}" y="${legendY}" font-size="14" fill="#10B981" font-weight="600">··· 理想(90)</text>`;
+  svg += `<text x="${mode>0?335:245}" y="${legendY}" font-size="14" fill="#F59E0B" font-weight="600">··· 実用(80)</text>`;
+  svg += `<text x="${mode>0?430:340}" y="${legendY}" font-size="14" fill="var(--color-text-secondary)" font-weight="600">··· 聴覚限界(100)</text>`;
+  svg += `<text x="${mode>0?555:475}" y="${legendY}" font-size="14" fill="var(--color-text-secondary)" font-weight="600">○ 測定限界(110)</text>`;
   
   document.getElementById(cid).innerHTML = svg + `</svg>`;
 }
@@ -1251,6 +1282,14 @@ function renderEvidence(d) {
   `;
 }
 
+function resolveImageUrl(url) {
+  const rawUrl = String(url || '');
+  if (!/^https?:\/\//i.test(rawUrl)) return rawUrl;
+  const isLocalView = location.protocol === 'file:' || location.hostname === '127.0.0.1' || location.hostname === 'localhost';
+  if (!isLocalView) return rawUrl;
+  return LOCAL_IMAGE_PROXY + encodeURIComponent(rawUrl);
+}
+
 function renderProductImage(d) {
   if (!showProductImages) return '';
   const img = d.image || (Array.isArray(d.images) ? d.images[0] : null);
@@ -1267,7 +1306,9 @@ function renderProductImage(d) {
   const metaHtml = credit || sourceHtml
     ? `<div class="product-image-meta"><span>${escHtml(credit)}</span>${sourceHtml}</div>`
     : '';
-  const imageHtml = `<img class="product-image" src="${escHtml(url)}" alt="${escHtml(alt)}" loading="lazy" onerror="this.closest('.product-media').style.display='none'">`;
+  const displayUrl = resolveImageUrl(url);
+  const fallbackUrl = displayUrl === url ? '' : ` data-fallback-src="${escHtml(url)}"`;
+  const imageHtml = `<img class="product-image" src="${escHtml(displayUrl)}"${fallbackUrl} alt="${escHtml(alt)}" loading="lazy" onerror="if(this.dataset.fallbackSrc && this.src !== this.dataset.fallbackSrc){this.src=this.dataset.fallbackSrc; delete this.dataset.fallbackSrc;}else{this.outerHTML='<div class=&quot;product-image-missing&quot;>製品写真を読み込めませんでした</div>'}">`;
   const content = sourceUrl
     ? `<a class="product-image-link" href="${escHtml(sourceUrl)}" target="_blank" rel="noopener noreferrer">${imageHtml}${metaHtml}</a>`
     : `${imageHtml}${metaHtml}`;
@@ -1316,7 +1357,7 @@ function renderCard(d) {
     if (mode > 0 && v < 0 && vBase >= 0) v = vBase;
     
     const diff = (v >= 0 && vBase >= 0) ? v - vBase : 0;
-    const barColor = v >= curThresholds[k].transparent ? '#10B981' : (v >= curThresholds[k].audible ? '#3B82F6' : '#F59E0B');
+    const barColor = v >= HEARING_LIMIT_SCORE ? 'var(--color-text-primary)' : (v >= curThresholds[k].transparent ? '#10B981' : (v >= curThresholds[k].audible ? '#3B82F6' : '#F59E0B'));
     
     let displayVal = v;
     let isNA = false;
@@ -1340,9 +1381,10 @@ function renderCard(d) {
         </div>
         ${v >= 0 ? `
         <div class="bar-track">
-          <div class="bar-fill" style="width:${v}%;background:${barColor};"></div>
-          <div class="threshold-line" style="left:${curThresholds[k].audible}%;background:#F59E0B;opacity:0.6;"></div>
-          <div class="threshold-line" style="left:${curThresholds[k].transparent}%;background:#10B981;opacity:0.6;"></div>
+          <div class="bar-fill" style="width:${scorePct(v)}%;background:${barColor};"></div>
+          <div class="threshold-line" style="left:${scorePct(curThresholds[k].audible)}%;background:#F59E0B;opacity:0.6;"></div>
+          <div class="threshold-line" style="left:${scorePct(curThresholds[k].transparent)}%;background:#10B981;opacity:0.6;"></div>
+          <div class="threshold-line" style="left:${scorePct(HEARING_LIMIT_SCORE)}%;background:var(--color-text-secondary);opacity:0.7;"></div>
         </div>
         ` : ''}
       </div>`;
@@ -1369,8 +1411,11 @@ function renderCard(d) {
   
   const legendHtml = `
     <div style="font-size: 12px; line-height: 1.6; color: var(--color-text-secondary); background: var(--color-background-secondary); padding: 12px; border-radius: 8px; margin-bottom: 16px; text-align: left;">
-      <div style="margin-bottom: 4px;"><span style="color: #10B981; font-weight: 700;">理想水準 (90)</span>：人間には原音との違いが分からない、あるいは理想的な状態。</div>
-      <div><span style="color: #F59E0B; font-weight: 700;">実用水準 (80)</span>：オーディオ機器として十分な性能。一般的なリスニングで問題を感じない及第点。</div>
+      <div style="margin-bottom: 4px;"><span style="color: var(--color-text-primary); font-weight: 700;">測定限界 (110)</span>：測定機器や公表データ上でも差がほぼ見えない、または測定誤差に埋もれる領域。</div>
+      <div style="margin-bottom: 4px;"><span style="color: var(--color-text-primary); font-weight: 700;">聴覚限界 (100)</span>：測定差は残っていても、人間の耳では通常条件で差として判別しにくい領域。</div>
+      <div style="margin-bottom: 4px;"><span style="color: #10B981; font-weight: 700;">理想水準 (90)</span>：実用上はかなり優秀だが、条件によっては可聴差が残る領域。</div>
+      <div><span style="color: #F59E0B; font-weight: 700;">実用水準 (80)</span>：普通に使うには十分。注意深く聴くと癖や限界が分かることがあります。</div>
+      <div style="margin-top: 6px;">※100/110はメーカー宣伝やレビュー感想ではなく、測定値・仕様値が閾値を満たす場合だけ付けます。</div>
     </div>
   `;
 
@@ -1387,6 +1432,8 @@ function renderCard(d) {
     } else {
       eqBtnHtml = `<div class="toggle-btn ${isEqOn?'on-eq':''}" onclick="toggleMode('eq')"><span class="chk-box"></span> EQ補正</div>`;
     }
+  } else {
+    eqBtnHtml = `<div class="tooltip-wrap"><div class="toggle-btn is-disabled"><span class="chk-box"></span> EQなし</div><span class="tooltip-text">この製品はEQ補正データが未登録です</span></div>`;
   }
 
   let subBtnHtml = '';
@@ -1405,12 +1452,9 @@ function renderCard(d) {
       
       <div class="content-row">
         <div class="col-metrics">
-          <div style="font-size:14px; font-weight:700; margin-bottom:16px;">基本評価</div>
-          <div class="metrics-main">${mainHtml}</div>
-          
           <div id="box-desc-main" class="anim-box ${(radarOpen || barOpen) ? 'is-open' : ''}">
             <div class="anim-inner">
-              <div style="margin-top: 40px;">
+              <div>
                 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
                   <div style="font-size:14px; font-weight:700;">音質評価の解説</div>
                   <div style="font-size:11px; font-weight:600; color:var(--color-text-secondary); cursor:pointer; background:var(--color-background-secondary); padding:4px 10px; border-radius:12px; display:flex; align-items:center; gap:4px;" onclick="toggleAccordion('desc')">
@@ -1461,7 +1505,7 @@ function renderCard(d) {
   
   setTimeout(() => {
     drawRadar(d.sound, isSubOn?d.sub.soundSub:d.eq?.soundEq, mode, 'radar-container', curThresholds, isElec, mainCat, compareLabel);
-    populateInlineCompatibilityTool();
+    if (inlineComboOpen) populateInlineCompatibilityTool();
     updateModalContent();
   }, 50);
 }
@@ -1520,8 +1564,11 @@ function updateModalContent() {
   
   const legendHtmlModal = `
     <div style="font-size: 12px; line-height: 1.6; color: var(--color-text-secondary); background: var(--color-background-secondary); padding: 12px; border-radius: 8px; margin-top: 16px; text-align: left; cursor: default;" onclick="event.stopPropagation()">
-      <div style="margin-bottom: 4px;"><span style="color: #10B981; font-weight: 700;">理想水準 (90)</span>：人間には原音との違いが分からない、あるいは理想的な状態。</div>
-      <div><span style="color: #F59E0B; font-weight: 700;">実用水準 (80)</span>：オーディオ機器として十分な性能。一般的なリスニングで問題を感じない及第点。</div>
+      <div style="margin-bottom: 4px;"><span style="color: var(--color-text-primary); font-weight: 700;">測定限界 (110)</span>：測定機器や公表データ上でも差がほぼ見えない、または測定誤差に埋もれる領域。</div>
+      <div style="margin-bottom: 4px;"><span style="color: var(--color-text-primary); font-weight: 700;">聴覚限界 (100)</span>：測定差は残っていても、人間の耳では通常条件で差として判別しにくい領域。</div>
+      <div style="margin-bottom: 4px;"><span style="color: #10B981; font-weight: 700;">理想水準 (90)</span>：実用上はかなり優秀だが、条件によっては可聴差が残る領域。</div>
+      <div><span style="color: #F59E0B; font-weight: 700;">実用水準 (80)</span>：普通に使うには十分。注意深く聴くと癖や限界が分かることがあります。</div>
+      <div style="margin-top: 6px;">※100/110はメーカー宣伝やレビュー感想ではなく、測定値・仕様値が閾値を満たす場合だけ付けます。</div>
     </div>
   `;
   
@@ -1548,6 +1595,8 @@ function updateModalContent() {
     } else {
       togglesContainer.innerHTML += `<div class="toggle-btn ${isEqOn?'on-eq':''}" onclick="event.stopPropagation();toggleMode('eq')"><span class="chk-box"></span> EQ補正</div>`;
     }
+  } else {
+    togglesContainer.innerHTML += `<div class="tooltip-wrap" onclick="event.stopPropagation();"><div class="toggle-btn is-disabled"><span class="chk-box"></span> EQなし</div><span class="tooltip-text">この製品はEQ補正データが未登録です</span></div>`;
   }
   if (d.sub) {
     if (d.sub.disabled) {

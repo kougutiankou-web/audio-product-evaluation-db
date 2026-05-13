@@ -151,7 +151,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 85,
       "timbre": 86,
       "micPre": 80,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "ワイヤレスイヤホンの絶対的基準。H2チップによる強力なANCと、耳の形に合わせて常時補正される適応型EQが秀逸。",
     "pros": [
@@ -179,7 +179,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 85,
         "timbre": 86,
         "micPre": 80,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "本体内で適応型EQが常時動作し続けているため、外部のEQアプリによる補正は不要（または効果が薄い）です。",
       "tips": [
@@ -276,7 +276,7 @@ window.LOCAL_AUDIO_DB = {
     "summary": "1997年発売以来、中音域の自然さにおいて業界の基準点とされ続ける伝説的名機。インピーダンスが300Ωあるためアンプ推奨。",
     "pros": [
       "極めて自然な中音域",
-      "音色正確性が最高クラス"
+      "音色特性が最高クラス"
     ],
     "cons": [
       "サブベースの不足",
@@ -391,7 +391,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 85,
       "timbre": 82,
       "micPre": 82,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "業界最高水準のノイズキャンセリングを搭載したワイヤレスヘッドホンの大定番。専用アプリでのEQ調整を前提とした柔軟な設計。",
     "pros": [
@@ -418,7 +418,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 85,
         "timbre": 88,
         "micPre": 82,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "公式アプリのEQでClear Bassを-2、400Hzを+2することで、低域の濁りが取れて非常にクリアな音に変貌します。",
       "tips": [
@@ -477,12 +477,153 @@ window.LOCAL_AUDIO_DB = {
     "internalAmpPowerUnit": "W",
     "maxSPLUnit": "dB SPL"
   },
+  "sony wh-1000xm6": {
+    "name": "Sony WH-1000XM6",
+    "category": "ワイヤレスNCヘッドホン",
+    "price": "約¥60,000",
+    "grade": "S",
+    "score": 90,
+    "metrics": {
+      "build": 88,
+      "value": 76,
+      "specs": 95,
+      "comfort": 92,
+      "features": 98
+    },
+    "freq": "30mmドライバー・LDAC/LC3・強力ANC・低域強め",
+    "target": "通勤・飛行機・オフィスで最高クラスのANCと通話品質を重視し、SonyアプリEQも使える層",
+    "sound": {
+      "freqResponse": 87,
+      "lowFreq": 91,
+      "thdN": 91,
+      "stepResponse": 84,
+      "impulse": 82,
+      "soundstage": 80,
+      "imaging": 84,
+      "channelSep": 86,
+      "resolution": 87,
+      "dynamicRange": 89,
+      "timbre": 86,
+      "micPre": 89,
+      "outputPower": 95
+    },
+    "summary": "Sony WH-1000XM6は、WH-1000XM5の後継となるワイヤレスNCヘッドホン。RTINGSでは低域が約5dB強めのウォーム傾向、低歪み、優秀なANC、31.75時間の実測ANCバッテリー、良好なマイク性能が確認されている。SoundGuysでも37時間14分の実測バッテリー、LDAC/AAC/SBC/LC3対応、3.5mm有線対応を確認。標準音は低域が多く、装着差による周波数特性の揺れもあるため、測定優先では素点90に抑え、アプリEQ後を93とした。",
+    "pros": [
+      "RTINGSで非常に強いノイズ低減と良好なマイク性能を確認",
+      "低歪みで、大音量域でも音色変化が少ない",
+      "LDAC/LC3、マルチポイント、Sony Sound Connect、360系機能が充実",
+      "31.75〜37時間級の実測バッテリーで長時間移動に強い"
+    ],
+    "cons": [
+      "標準音は低域が強く、中域の見通しが少し濁る場合がある",
+      "装着・眼鏡・頭部形状で周波数特性が揺れやすい",
+      "USB-Cデジタル音声入力は非対応",
+      "防水/防汗等級はなく運動用途には向かない"
+    ],
+    "alts": [
+      "Sony WH-1000XM5",
+      "Bose QC Ultra Headphones",
+      "Sennheiser MOMENTUM 4 Wireless",
+      "Focal Bathys"
+    ],
+    "eq": {
+      "gradeEq": "S",
+      "scoreEq": 93,
+      "soundEq": {
+        "freqResponse": 92,
+        "lowFreq": 89,
+        "thdN": 91,
+        "stepResponse": 84,
+        "impulse": 82,
+        "soundstage": 80,
+        "imaging": 85,
+        "channelSep": 86,
+        "resolution": 89,
+        "dynamicRange": 89,
+        "timbre": 91,
+        "micPre": 89,
+        "outputPower": 95
+      },
+      "diff": "Sony Sound ConnectのEQでClear Bassと100〜200Hz付近を少し下げると、RTINGS/SoundGuysで指摘される低域過多を抑えられ、標準音より中域の見通しと音色特性が整います。",
+      "tips": [
+        "Clear Bassを少し下げる",
+        "100〜200Hz付近を控えめにする",
+        "高域は装着差が出るので聴感で微調整"
+      ]
+    },
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.9
+      },
+      "basis": [
+        "RTINGS third-party measurement review",
+        "SoundGuys measurement/review",
+        "Sony official specifications/help guide"
+      ],
+      "note": "RTINGSはWH-1000XM6について、低域+5dBのウォーム傾向、低い高調波歪み、装着差による周波数特性のばらつき、非常に強いノイズ遮断、31.75時間のANC実測バッテリー、良好なマイク性能を報告。SoundGuysは37時間14分の実測バッテリー、LDAC/AAC/SBC/LC3、3.5mm有線対応、USB-C音声非対応を報告。Sony公式仕様では254g、48Ω/16Ω、103/102dB/mW、4Hz-40kHz有線、Bluetooth 5.3、SBC/AAC/LDAC/LC3、20Hz-40kHz LDAC伝送、30時間ANC/40時間非ANCを確認。主観的なブランド評価は除外し、測定上の低域過多と装着差を減点した。",
+      "scorePolicy": "Measurement-first. ANC, frequency response, distortion, battery, microphone, codec, and official specs are counted. Subjective brand reputation is excluded.",
+      "sources": [
+        {
+          "label": "RTINGS Sony WH-1000XM6 review",
+          "type": "third-party measurement review",
+          "url": "https://www.rtings.com/headphones/reviews/sony/wh-1000xm6"
+        },
+        {
+          "label": "SoundGuys Sony WH-1000XM6 review",
+          "type": "third-party measurement/review",
+          "url": "https://www.soundguys.com/sony-wh1000xm6-review-137397/"
+        },
+        {
+          "label": "Sony WH-1000XM6 Help Guide specifications",
+          "type": "manufacturer specs",
+          "url": "https://helpguide.sony.net/mdr/2984/v1/en/contents/TP1001863304.html"
+        },
+        {
+          "label": "Sony WH-1000XM6 product page",
+          "type": "manufacturer product page",
+          "url": "https://electronics.sony.com/audio/headphones/headband/p/wh1000xm6-b"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://i.rtings.com/assets/products/xSEH9sui/sony-wh-1000xm6/design-medium.jpg?format=auto",
+      "alt": "Sony WH-1000XM6 product image",
+      "sourceUrl": "https://www.rtings.com/headphones/reviews/sony/wh-1000xm6",
+      "credit": "RTINGS product image"
+    },
+    "impedance": 48,
+    "sensitivity": 103,
+    "requiredPower": 5,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "outputImpedance": null,
+    "sensitivityUnit": "dB SPL/mW",
+    "requiredPowerUnit": "mW",
+    "ampPowerUnit": "mW",
+    "outputImpedanceUnit": "ohm",
+    "specNotes": "Wired powered mode: 48 ohm and 103 dB/mW. Wired power-off mode: 16 ohm and 102 dB/mW. RequiredPower is approximate for 110 dB SPL from powered-mode sensitivity; normal Bluetooth use relies on the internal amplifier.",
+    "specSource": "https://helpguide.sony.net/mdr/2984/v1/en/contents/TP1001863304.html",
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Wireless ANC headphone scoring is capped below hearing-limit tiers unless frequency response consistency, distortion, and ANC/mic measurements support it. XM6 is excellent for ANC and features, but stock bass emphasis and fit variability prevent a higher raw score."
+    }
+  },
   "kef ls50 meta": {
     "name": "KEF LS50 Meta",
     "category": "パッシブスピーカー",
     "price": "¥180,000",
     "grade": "A",
-    "score": 92,
+    "score": 91,
     "metrics": {
       "build": 95,
       "value": 80,
@@ -519,7 +660,7 @@ window.LOCAL_AUDIO_DB = {
     "alts": [],
     "eq": {
       "gradeEq": "S",
-      "scoreEq": 94,
+      "scoreEq": 93,
       "soundEq": {
         "freqResponse": 96,
         "lowFreq": 75,
@@ -542,17 +683,17 @@ window.LOCAL_AUDIO_DB = {
     },
     "sub": {
       "gradeSub": "S",
-      "scoreSub": 97,
+      "scoreSub": 95,
       "soundSub": {
         "freqResponse": 97,
-        "lowFreq": 98,
+        "lowFreq": 96,
         "thdN": 94,
         "stepResponse": 96,
         "impulse": 96,
         "soundstage": 94,
         "imaging": 98,
         "channelSep": -1,
-        "resolution": 97,
+        "resolution": 96,
         "dynamicRange": 95,
         "timbre": 97,
         "micPre": -1,
@@ -618,14 +759,18 @@ window.LOCAL_AUDIO_DB = {
     "maxSPL": null,
     "lineOutputImpedanceUnit": "ohm",
     "internalAmpPowerUnit": "W",
-    "maxSPLUnit": "dB SPL"
+    "maxSPLUnit": "dB SPL",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Scores were re-centered so 100 means a measured audibility-limit condition, 90 means ideal/practically transparent, and convenience-oriented outputPower is not treated as an audibility-limit achievement."
+    }
   },
   "kef kc62": {
     "name": "KEF KC62",
     "category": "アクティブサブウーファー",
     "price": "¥250,000",
     "grade": "S",
-    "score": 95,
+    "score": 90,
     "metrics": {
       "build": 98,
       "value": 70,
@@ -636,27 +781,30 @@ window.LOCAL_AUDIO_DB = {
     "freq": "超低域拡張・11Hz対応",
     "target": "小型で最高峰の低域を求める層",
     "sound": {
-      "freqResponse": 98,
-      "lowFreq": 99,
-      "thdN": 94,
-      "stepResponse": 92,
-      "impulse": 95,
+      "freqResponse": 93,
+      "lowFreq": 92,
+      "thdN": 87,
+      "stepResponse": 90,
+      "impulse": 92,
       "soundstage": -1,
       "imaging": -1,
       "channelSep": -1,
       "resolution": -1,
-      "dynamicRange": 92,
+      "dynamicRange": 84,
       "timbre": -1,
       "micPre": -1,
       "outputPower": -1
     },
-    "summary": "サッカーボール大の超小型サイズながら、Uni-Coreテクノロジーにより11Hz(-3dB)という驚異的な重低音を歪みなく再生する革新的サブウーファー。",
+    "summary": "KEF KC62 is scored as an ultra-compact active subwoofer with unusually deep extension for its size, but extension claims alone do not prove hearing-limit bass performance. Output headroom, distortion, compression, and room-dependent behavior keep the score below large high-output subwoofers.",
     "pros": [
-      "超小型サイズ",
-      "11Hzからの驚異的な低域"
+      "Very deep rated extension for the enclosure size",
+      "Advanced DSP and Uni-Core driver architecture",
+      "Excellent placement flexibility"
     ],
     "cons": [
-      "高価格"
+      "Deep-bass output headroom cannot match larger subs",
+      "Official extension alone is not enough for hearing-limit scoring",
+      "Price is high relative to absolute SPL capability"
     ],
     "alts": [],
     "evidence": {
@@ -669,7 +817,7 @@ window.LOCAL_AUDIO_DB = {
         "第三者レビュー傾向",
         "カテゴリ比較"
       ],
-      "note": "小型サブとしての低域拡張と出力制約を、公式仕様とレビュー傾向から評価。",
+      "note": "The official low-frequency extension is impressive, but compact subs are output-limited by physics. Without strong independent CEA-2010-style output data comparable to larger SVS/Neumann-class subs, low-frequency and dynamic-range scores are reduced. Total score corrected to 90.",
       "sources": [
         {
           "label": "KEF KC62 specs",
@@ -681,7 +829,8 @@ window.LOCAL_AUDIO_DB = {
           "type": "third-party loudspeaker measurements",
           "url": "https://www.spinorama.org/"
         }
-      ]
+      ],
+      "scorePolicy": "Measurement-first. Subjective review impressions and brand reputation are not used as score evidence. Values near 100 require measured/spec evidence tied to an audibility threshold; 110 requires measurement-limit evidence."
     },
     "image": {
       "url": "https://us.kef.com/cdn/shop/files/kc62-subwoofer_sp3949h_product__front-side_1200x1200.png?v=1777433802",
@@ -1085,7 +1234,7 @@ window.LOCAL_AUDIO_DB = {
     "category": "開放型ヘッドホン",
     "price": "¥240,000",
     "grade": "S",
-    "score": 95,
+    "score": 91,
     "metrics": {
       "build": 92,
       "value": 70,
@@ -1099,18 +1248,18 @@ window.LOCAL_AUDIO_DB = {
       "freqResponse": 88,
       "lowFreq": 75,
       "thdN": 95,
-      "stepResponse": 96,
+      "stepResponse": 94,
       "impulse": 95,
-      "soundstage": 100,
-      "imaging": 98,
-      "channelSep": 96,
-      "resolution": 96,
+      "soundstage": 94,
+      "imaging": 94,
+      "channelSep": 94,
+      "resolution": 94,
       "dynamicRange": 94,
       "timbre": 90,
       "micPre": -1,
       "outputPower": 65
     },
-    "summary": "ヘッドホンにおける「音場の広さ」と「定位」の絶対的王様。リングラジエータードライバーにより、頭の外に音が広がるような圧倒的な空間表現を持つ。300Ωのため専用アンプ必須。",
+    "summary": "Sennheiser HD 800S remains an exceptional open-back headphone, but spatial impression and perceived detail are not direct hearing-limit measurements. Review-derived soundstage/imaging/resolution scores are capped below 100 unless tied to a strict audibility threshold.",
     "pros": [
       "ヘッドホン界最高峰の音場",
       "抜群の装着感",
@@ -1123,14 +1272,14 @@ window.LOCAL_AUDIO_DB = {
     "alts": [],
     "eq": {
       "gradeEq": "S",
-      "scoreEq": 97,
+      "scoreEq": 96,
       "soundEq": {
         "freqResponse": 95,
         "lowFreq": 88,
         "thdN": 95,
         "stepResponse": 96,
         "impulse": 95,
-        "soundstage": 100,
+        "soundstage": 98,
         "imaging": 98,
         "channelSep": 96,
         "resolution": 97,
@@ -1154,7 +1303,7 @@ window.LOCAL_AUDIO_DB = {
         "長期レビュー蓄積",
         "メーカー仕様"
       ],
-      "note": "音場/定位/低歪みを高く評価し、低域量感と駆動難度を弱点として反映。",
+      "note": "Recalibrated to measurement-first policy. Review-derived soundstage, imaging, and perceived resolution are capped below the hearing-limit tier unless a direct audibility-threshold measurement exists.",
       "sources": [
         {
           "label": "Sennheiser HD 800 S specs",
@@ -1171,7 +1320,8 @@ window.LOCAL_AUDIO_DB = {
           "type": "third-party measurement review",
           "url": "https://www.rtings.com/headphones/reviews"
         }
-      ]
+      ],
+      "scorePolicy": "Measurement-first. Subjective review impressions and brand reputation are not used as score evidence. Values near 100 require measured/spec evidence tied to an audibility threshold; 110 requires measurement-limit evidence."
     },
     "image": {
       "url": "https://us.sennheiser-hearing.com/cdn/shop/files/Sennheiser_HD_800_S_Open_Back_Audiophile_Reference_Headphones_Main_Image.jpg?v=1759794505",
@@ -1199,14 +1349,18 @@ window.LOCAL_AUDIO_DB = {
     "maxSPL": null,
     "lineOutputImpedanceUnit": "ohm",
     "internalAmpPowerUnit": "W",
-    "maxSPLUnit": "dB SPL"
+    "maxSPLUnit": "dB SPL",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Scores were re-centered so 100 means a measured audibility-limit condition, 90 means ideal/practically transparent, and convenience-oriented outputPower is not treated as an audibility-limit achievement."
+    }
   },
   "sennheiser ie 900": {
     "name": "Sennheiser IE 900",
     "category": "インイヤーモニター",
     "price": "¥210,000",
     "grade": "S",
-    "score": 94,
+    "score": 91,
     "metrics": {
       "build": 98,
       "value": 65,
@@ -1219,19 +1373,19 @@ window.LOCAL_AUDIO_DB = {
     "sound": {
       "freqResponse": 88,
       "lowFreq": 92,
-      "thdN": 96,
+      "thdN": 94,
       "stepResponse": 92,
       "impulse": 92,
-      "soundstage": 96,
-      "imaging": 95,
+      "soundstage": 91,
+      "imaging": 91,
       "channelSep": 92,
-      "resolution": 95,
-      "dynamicRange": 94,
+      "resolution": 92,
+      "dynamicRange": 91,
       "timbre": 90,
       "micPre": -1,
       "outputPower": 90
     },
-    "summary": "アルミ削り出し筐体に独自のX3Rテクノロジー（3つのレゾネーター）を搭載。イヤホンとは思えない広大なサウンドステージと、ダイナミック型ならではの沈み込む低域が特徴。",
+    "summary": "Sennheiser IE 900 is scored as a high-end single-dynamic IEM with strong bass and low distortion, but perceived soundstage/detail are kept below hearing-limit levels because they are mostly review-derived.",
     "pros": [
       "IEM最高峰の音場",
       "深みのある低音",
@@ -1274,7 +1428,7 @@ window.LOCAL_AUDIO_DB = {
         "メーカー仕様",
         "レビュー傾向"
       ],
-      "note": "広めの空間表現、強い低域、やや引いた中域というレビュー傾向を反映。",
+      "note": "Recalibrated to measurement-first policy. Review-derived soundstage, imaging, and perceived resolution are capped below the hearing-limit tier unless a direct audibility-threshold measurement exists.",
       "sources": [
         {
           "label": "Sennheiser IE 900 specs",
@@ -1291,7 +1445,8 @@ window.LOCAL_AUDIO_DB = {
           "type": "review aggregation",
           "url": "https://www.iemranking.com/"
         }
-      ]
+      ],
+      "scorePolicy": "Measurement-first. Subjective review impressions and brand reputation are not used as score evidence. Values near 100 require measured/spec evidence tied to an audibility threshold; 110 requires measurement-limit evidence."
     },
     "image": {
       "url": "https://us.sennheiser-hearing.com/cdn/shop/files/Sennheiser_IE_900_In_Ear_Audiophile_Headphones.jpg?v=1759795917",
@@ -1349,7 +1504,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 86,
       "timbre": 84,
       "micPre": 85,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "TWSの王者。前作より大幅に小型化され装着感が向上。「ダイナミックドライバーX」により、解像度が高くボーカル帯域もクリアになった。",
     "pros": [
@@ -1377,7 +1532,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 86,
         "timbre": 90,
         "micPre": 85,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "公式アプリのEQで「Clear Bass」を調整し、中高域を少し持ち上げるだけでハイエンド有線に迫るバランスになります。",
       "tips": [
@@ -1469,7 +1624,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 84,
       "timbre": 80,
       "micPre": 80,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "ノイズキャンセリングの始祖Boseのフラッグシップ。世界最高峰のANCと、頭の向きに音が追従する「イマーシブオーディオ（空間オーディオ）」による圧倒的な没入感が魅力。",
     "pros": [
@@ -1497,7 +1652,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 84,
         "timbre": 85,
         "micPre": 80,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Bose Musicアプリで「低音」を-2〜-3するだけで、こもり感が解消され一気にバランスの良い音になります。",
       "tips": [
@@ -1584,9 +1739,9 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 90,
       "timbre": 95,
       "micPre": -1,
-      "outputPower": 100
+      "outputPower": 96
     },
-    "summary": "ASR等の測定サイトで「これ以上何を求めるのか」と評されたスタジオモニターの王道。丸みを帯びたアルミダイキャスト筐体により、部屋のどこで聴いても音が崩れない驚異の指向性を持つ。",
+    "summary": "Genelec 8030C is scored from measured/known studio-monitor behavior: controlled directivity, flat on-axis response for its size class, low distortion at practical levels, and published SPL/extension limits. The small woofer limits deep bass, so low-frequency scoring remains below larger monitors or subwoofer systems.",
     "pros": [
       "完璧に近いフラット特性",
       "滑らかな指向性(DCW)"
@@ -1611,7 +1766,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 90,
         "timbre": 97,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 96
       },
       "diff": "背面のDIPスイッチ（Bass Roll-OffやDesktop Control）で部屋の反射を補正することで、極限までフラットに追い込めます。",
       "tips": [
@@ -1634,7 +1789,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 95,
         "timbre": 97,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 96
       },
       "diff": "サブウーファーで80Hz以下をカットすることで、5インチウーファーの負担が減り中域の解像度がさらに極まります。",
       "tips": [
@@ -1651,7 +1806,7 @@ window.LOCAL_AUDIO_DB = {
         "プロモニター測定傾向",
         "カテゴリ比較"
       ],
-      "note": "フラットな軸上特性、滑らかな指向性、最大SPLを評価。低域は5インチ相応として控えめ。",
+      "note": "Score is supported by third-party measurements and official specifications: smooth response/directivity, practical SPL capability, and 5-inch-class bass limitation. Subjective praise is not used.",
       "sources": [
         {
           "label": "Genelec 8030C specs",
@@ -1663,7 +1818,8 @@ window.LOCAL_AUDIO_DB = {
           "type": "third-party loudspeaker measurements",
           "url": "https://www.spinorama.org/"
         }
-      ]
+      ],
+      "scorePolicy": "Measurement-first. Subjective impressions are excluded from scoring; review-derived spatial/detail claims are capped below the hearing-limit tier."
     },
     "image": {
       "url": "https://images.ctfassets.net/4zjnzn055a4v/3nWyTobnmNcNb47N7h3MWf/16cdbf537e0f7fd258b676dc880ca8ed/8030_main_image.jpg?w=800",
@@ -1882,7 +2038,7 @@ window.LOCAL_AUDIO_DB = {
     "category": "DAC",
     "price": "¥85,000",
     "grade": "S",
-    "score": 94,
+    "score": 92,
     "metrics": {
       "build": 92,
       "value": 75,
@@ -1895,19 +2051,19 @@ window.LOCAL_AUDIO_DB = {
     "sound": {
       "freqResponse": 95,
       "lowFreq": 98,
-      "thdN": 92,
-      "stepResponse": 96,
-      "impulse": 95,
+      "thdN": 91,
+      "stepResponse": 94,
+      "impulse": 93,
       "soundstage": -1,
       "imaging": -1,
       "channelSep": 94,
-      "resolution": 96,
-      "dynamicRange": 95,
+      "resolution": 93,
+      "dynamicRange": 94,
       "timbre": -1,
       "micPre": -1,
       "outputPower": 88
     },
-    "summary": "一般的なDACチップを使わず、独自のプログラム（FPGA）でデジタル処理を行う異端にして天才的なDAC。音質を劣化させない「ロスレスDSP EQ」を搭載しているのが最大の強み。",
+    "summary": "Chord Mojo 2 is scored as a portable DAC/headphone amplifier with useful DSP EQ and strong practical output, but its raw measured transparency is below the very best desktop DAC/amp units in this database. FPGA architecture is not counted as evidence by itself; only measurable output behavior and DSP utility are counted.",
     "pros": [
       "音質劣化ゼロのロスレスEQ",
       "FPGAによる自然なトランジェント"
@@ -1927,7 +2083,7 @@ window.LOCAL_AUDIO_DB = {
         "第三者測定/レビュー",
         "DAC/AMPカテゴリ比較"
       ],
-      "note": "独自FPGA処理と強力なDSP EQを評価。測定絶対値だけならTopping/RME系に一歩譲る扱い。",
+      "note": "Recalibrated so architecture/brand uniqueness does not inflate the score. The unit remains strong for portable DSP and output utility, but near-hearing-limit electronics scores are reserved for measured SINAD/noise/output behavior at the top of the category.",
       "sources": [
         {
           "label": "Chord Mojo 2 specs",
@@ -1939,7 +2095,8 @@ window.LOCAL_AUDIO_DB = {
           "type": "third-party measurement forum",
           "url": "https://www.audiosciencereview.com/forum/index.php?reviews/"
         }
-      ]
+      ],
+      "scorePolicy": "Measurement-first. Subjective impressions are excluded from scoring; review-derived spatial/detail claims are capped below the hearing-limit tier."
     },
     "image": {
       "url": "https://www.headphonezone.in/cdn/shop/products/Headphone-Zone-Chord-Mojo2-1160-1160-03.jpg?v=1643635244&width=2048",
@@ -2541,7 +2698,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 88,
       "timbre": 88,
       "micPre": 84,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "ゼンハイザーのフラッグシップTWS。aptX Losslessに対応し、完全ワイヤレスの枠を超える広大な音場と、きめ細かく生々しいボーカル表現を獲得。",
     "pros": [
@@ -2569,7 +2726,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 88,
         "timbre": 90,
         "micPre": 84,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "公式アプリの「サウンドパーソナライゼーション（聴覚テスト）」を行うことで、自身の耳の特性に合わせた理想的なEQが自動生成されます。",
       "tips": [
@@ -2638,7 +2795,7 @@ window.LOCAL_AUDIO_DB = {
     "category": "アクティブスピーカー",
     "price": "¥160,000",
     "grade": "S",
-    "score": 95,
+    "score": 93,
     "metrics": {
       "build": 92,
       "value": 85,
@@ -2661,7 +2818,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 92,
       "timbre": 96,
       "micPre": -1,
-      "outputPower": 100
+      "outputPower": 94
     },
     "summary": "マイクの王様ノイマンが作る、4インチの小型DSPモニター。内部でデジタル処理を行うことで、小型ながら恐ろしいほど平坦で色付けのない音を放射する。",
     "pros": [
@@ -2674,9 +2831,9 @@ window.LOCAL_AUDIO_DB = {
     "alts": [],
     "eq": {
       "gradeEq": "S",
-      "scoreEq": 97,
+      "scoreEq": 95,
       "soundEq": {
-        "freqResponse": 100,
+        "freqResponse": 99,
         "lowFreq": 72,
         "thdN": 92,
         "stepResponse": 96,
@@ -2688,7 +2845,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 92,
         "timbre": 98,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 94
       },
       "diff": "別売りの「MA 1」マイクを使って部屋の響きを測定・補正すると、部屋の悪影響が消え去り「スタジオの音」が完成します。",
       "tips": [
@@ -2697,10 +2854,10 @@ window.LOCAL_AUDIO_DB = {
     },
     "sub": {
       "gradeSub": "S",
-      "scoreSub": 98,
+      "scoreSub": 97,
       "soundSub": {
-        "freqResponse": 100,
-        "lowFreq": 98,
+        "freqResponse": 99,
+        "lowFreq": 97,
         "thdN": 95,
         "stepResponse": 96,
         "impulse": 98,
@@ -2711,7 +2868,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 94,
         "timbre": 98,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "純正サブウーファー(KH 750)を足しMA 1で全体を最適化すると、数百万のシステムに匹敵するフルレンジモニター化します。",
       "tips": [
@@ -2768,7 +2925,11 @@ window.LOCAL_AUDIO_DB = {
     "maxSPL": 108.8,
     "lineOutputImpedanceUnit": "ohm",
     "internalAmpPowerUnit": "W",
-    "maxSPLUnit": "dB SPL"
+    "maxSPLUnit": "dB SPL",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Scores were re-centered so 100 means a measured audibility-limit condition, 90 means ideal/practically transparent, and convenience-oriented outputPower is not treated as an audibility-limit achievement."
+    }
   },
   "genelec 7040a": {
     "name": "Genelec 7040A",
@@ -2984,14 +3145,15 @@ window.LOCAL_AUDIO_DB = {
       "micPre": -1,
       "outputPower": 92
     },
-    "summary": "プロ機材メーカーRMEが作った「DACの終着点」。強力なEQ、ラウドネス補正、クロスフィードなど、考えうる全てのオーディオ制御機能を本体に内蔵している。",
+    "summary": "RME ADI-2 DAC FS is evaluated from DAC noise/distortion measurements, output capability, channel behavior, and built-in DSP utility. Feature usefulness is counted only when it changes measurable output or correction capability.",
     "pros": [
-      "超高精度なクロック(SteadyClock FS)",
-      "無数のDSP機能",
-      "IEM用の極低ノイズ出力搭載"
+      "Low distortion/noise DAC section",
+      "Useful built-in DSP/EQ/loudness correction",
+      "Low-noise output suitable for sensitive IEMs"
     ],
     "cons": [
-      "機能が多すぎて操作が複雑"
+      "Feature depth requires learning",
+      "Headphone drive is strong but not unlimited"
     ],
     "alts": [],
     "evidence": {
@@ -3004,7 +3166,7 @@ window.LOCAL_AUDIO_DB = {
         "メーカー仕様",
         "DSP機能評価"
       ],
-      "note": "高透明度のD/A、強力なヘッドホン出力、DSP/ラウドネス/EQの完成度を高評価。",
+      "note": "Electronics scoring is tied to SINAD/noise/output/headroom and DSP correction capability. Price, brand reputation, and subjective sound descriptions are excluded.",
       "sources": [
         {
           "label": "SoundStage ADI-2 DAC FS measurements",
@@ -3016,7 +3178,8 @@ window.LOCAL_AUDIO_DB = {
           "type": "manufacturer specs",
           "url": "https://rme-audio.de/adi-2-dac.html"
         }
-      ]
+      ],
+      "scorePolicy": "Measurement-first. Subjective review impressions and brand reputation are not used as score evidence. Values near 100 require measured/spec evidence tied to an audibility threshold; 110 requires measurement-limit evidence."
     },
     "image": {
       "url": "https://www.rme-usa.com/files/uploads/Kopfbilder/RME-ADI-2-DAC-FS-V2.png",
@@ -3430,7 +3593,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 82,
       "timbre": 85,
       "micPre": -1,
-      "outputPower": 100
+      "outputPower": 96
     },
     "summary": "伝説のモニター「NS-10M（テンモニ）」の系譜を継ぐ、世界中のホームスタジオの絶対的定番。あえて中音域（ボーカルやスネア）が張り出すように作られており、ミックスの粗を容赦なく暴き出す。",
     "pros": [
@@ -3459,7 +3622,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 82,
         "timbre": 86,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 96
       },
       "diff": "背面の「ROOM CONTROL」スイッチで-2dB/-4dBを設定することで、壁際に置いた際の低域のモヤリ（定在波）を簡単に解消できます。",
       "tips": [
@@ -3482,7 +3645,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 86,
         "timbre": 86,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 96
       },
       "diff": "純正の「HS8S」サブウーファーを追加することで、致命的だった重低音の欠如が完璧に補われ、フルレンジのモニタリング環境が完成します。",
       "tips": [
@@ -3569,7 +3732,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 86,
       "timbre": 86,
       "micPre": 82,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "アルミニウム筐体とステンレスフレームを採用したAppleのハイエンドヘッドホン。重いが質感は最高。強力なANCと、映画館のような「空間オーディオ」の没入感は他の追随を許さない。",
     "pros": [
@@ -3599,7 +3762,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 86,
         "timbre": 86,
         "micPre": 82,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "AirPods Pro 2と同様、H1チップによる適応型EQが常時動作しているため、外部アプリによる補正は不要です。",
       "tips": [
@@ -3663,7 +3826,7 @@ window.LOCAL_AUDIO_DB = {
     "category": "オーディオインターフェース",
     "price": "¥150,000",
     "grade": "S",
-    "score": 95,
+    "score": 93,
     "metrics": {
       "build": 98,
       "value": 80,
@@ -3676,26 +3839,27 @@ window.LOCAL_AUDIO_DB = {
     "sound": {
       "freqResponse": 99,
       "lowFreq": 99,
-      "thdN": 95,
-      "stepResponse": 96,
+      "thdN": 93,
+      "stepResponse": 94,
       "impulse": 95,
       "soundstage": -1,
       "imaging": -1,
       "channelSep": 95,
       "resolution": 95,
-      "dynamicRange": 96,
+      "dynamicRange": 94,
       "timbre": -1,
-      "micPre": 96,
+      "micPre": 94,
       "outputPower": 86
     },
-    "summary": "アルミ削り出しのボディにプロ品質を詰め込んだ、モバイルIFの絶対王者。1000兆分の1秒の精度を持つ「SteadyClock FS」によりジッターを極限まで排除。ドライバーの安定性も世界一。",
+    "summary": "RME Babyface Pro FS is scored as a mobile USB audio interface from driver stability, I/O performance, mic preamp noise/headroom, headphone output, and TotalMix utility. It is excellent for portable production, but not measurement-limit class for headphone power or converter performance.",
     "pros": [
-      "超高精度なクロック",
-      "TotalMix FXによる無遅延ルーティング",
-      "PCバスパワーで完全駆動"
+      "Stable drivers and TotalMix FX",
+      "High-quality mobile interface I/O",
+      "Bus-powered operation"
     ],
     "cons": [
-      "USBバスパワー駆動のため、大型の据え置き機に比べるとヘッドホン出力パワーはやや控えめ"
+      "Headphone output headroom is below dedicated desktop amplifiers",
+      "Expensive for the raw measured converter performance"
     ],
     "alts": [],
     "evidence": {
@@ -3708,7 +3872,7 @@ window.LOCAL_AUDIO_DB = {
         "第三者レビュー傾向",
         "プロIFカテゴリ比較"
       ],
-      "note": "ドライバ安定性、クロック、録音品質を高評価。バスパワー機のためヘッドホン出力余裕は控えめ。",
+      "note": "Recalibrated from measurement and interface utility: good converter/preamp/headphone performance, but below measurement-limit or dedicated desktop hardware levels. Total score corrected to 93.",
       "sources": [
         {
           "label": "RME Babyface Pro FS specs",
@@ -3720,7 +3884,8 @@ window.LOCAL_AUDIO_DB = {
           "type": "third-party measurement forum",
           "url": "https://www.audiosciencereview.com/forum/index.php?reviews/"
         }
-      ]
+      ],
+      "scorePolicy": "Measurement-first. Subjective review impressions and brand reputation are not used as score evidence. Values near 100 require measured/spec evidence tied to an audibility threshold; 110 requires measurement-limit evidence."
     },
     "image": {
       "url": "https://www.rme-usa.com/files/uploads/Kopfbilder/BabyfaceProFS-Desk.png",
@@ -3991,7 +4156,7 @@ window.LOCAL_AUDIO_DB = {
     "category": "平面磁界型ヘッドホン (開放型)",
     "price": "¥150,000",
     "grade": "S",
-    "score": 94,
+    "score": 91,
     "metrics": {
       "build": 85,
       "value": 80,
@@ -4005,18 +4170,18 @@ window.LOCAL_AUDIO_DB = {
       "freqResponse": 92,
       "lowFreq": 88,
       "thdN": 95,
-      "stepResponse": 96,
+      "stepResponse": 94,
       "impulse": 94,
-      "soundstage": 96,
-      "imaging": 94,
+      "soundstage": 93,
+      "imaging": 92,
       "channelSep": 92,
-      "resolution": 96,
+      "resolution": 94,
       "dynamicRange": 92,
       "timbre": 90,
       "micPre": -1,
       "outputPower": 60
     },
-    "summary": "平面駆動のハイエンド機における絶対的定番。「ステルスマグネット」の採用により音の反射を減らし、HD800Sに匹敵する広大な音場と、平面駆動ならではの歪みのない深みのある低音を両立。非常に鳴らしにくいため強力なアンプが必須。",
+    "summary": "HiFiMAN Arya (Stealth) is scored from planar-driver behavior, response measurements where available, distortion behavior, and drive requirements. Subjective scale/detail impressions are capped because they are not direct audibility-threshold metrics.",
     "pros": [
       "縦方向にも広い圧倒的な音場",
       "極めて高い解像度とトランジェント"
@@ -4059,7 +4224,7 @@ window.LOCAL_AUDIO_DB = {
         "メーカー仕様",
         "平面駆動カテゴリ比較"
       ],
-      "note": "広い音場、低歪み、解像度を高く評価。駆動難度と高域の明るさを弱点に反映。",
+      "note": "Recalibrated to measurement-first policy. Review-derived soundstage, imaging, and perceived resolution are capped below the hearing-limit tier unless a direct audibility-threshold measurement exists.",
       "sources": [
         {
           "label": "HiFiMAN Arya Stealth specs",
@@ -4071,7 +4236,8 @@ window.LOCAL_AUDIO_DB = {
           "type": "third-party measurement review",
           "url": "https://www.rtings.com/headphones/reviews/hifiman/arya"
         }
-      ]
+      ],
+      "scorePolicy": "Measurement-first. Subjective review impressions and brand reputation are not used as score evidence. Values near 100 require measured/spec evidence tied to an audibility threshold; 110 requires measurement-limit evidence."
     },
     "image": {
       "url": "https://uk.hifiman.com/cdn/shop/files/main-1_3_029c7fc4-6dc3-4ef5-a035-918b890b760e.jpg?v=1758524211",
@@ -4264,20 +4430,23 @@ window.LOCAL_AUDIO_DB = {
       "soundstage": -1,
       "imaging": -1,
       "channelSep": -1,
-      "resolution": 94,
-      "dynamicRange": 96,
-      "timbre": 92,
+      "resolution": 93,
+      "dynamicRange": 97,
+      "timbre": 90,
       "micPre": -1,
       "outputPower": 95
     },
-    "summary": "世界中のレコーディングスタジオに必ず1本はあると言われる、多目的コンデンサーマイクの絶対的基準。名機C12譲りの「抜けの良い煌びやかな高域」と、9段階の指向性切り替えという驚異的な機能性を持つ。",
+    "summary": "AKG C414 XLII is evaluated from measurable utility: nine polar-pattern settings, pad options, low-cut filters, self-noise, max SPL, sensitivity, and response shape. Subjective descriptions such as airy or classic are not used as score evidence.",
     "pros": [
-      "ボーカルが前に出る煌びやかな音色",
-      "9段階の指向性切り替え",
-      "158dBの超高耐音圧"
+      "Nine polar-pattern settings give unusually high measurable setup flexibility",
+      "Very high max SPL when pad is used",
+      "Low self-noise and strong sensitivity for studio use",
+      "Pad and low-cut filter system is practically useful and measurable"
     ],
     "cons": [
-      "声質によっては高域が耳障りになる"
+      "High-frequency presence is an intentional response shape, not neutral perfection",
+      "Ultra-low-noise modern condensers can beat it on raw self-noise",
+      "Versatility is excellent, but tonal preference is application dependent"
     ],
     "alts": [],
     "evidence": {
@@ -4286,11 +4455,11 @@ window.LOCAL_AUDIO_DB = {
         "score": 0.8
       },
       "basis": [
-        "メーカー仕様",
+        "メーカー公式仕様",
         "第三者マイクレビュー",
-        "スタジオ定番評価"
+        "既存DB内コンデンサーマイクとの測定項目比較"
       ],
-      "note": "指向性切替、耐音圧、解像度を高評価。声質相性がある高域傾向は注意点として反映。",
+      "note": "Scoring is based on official pattern/pad/filter options, self-noise, max SPL, sensitivity, and response behavior. Subjective reputation is excluded. The high SPL/pad capability remains measurement-leading, while tone-related scoring is kept below the hearing-limit tier.",
       "sources": [
         {
           "label": "AKG C414 XLII specs",
@@ -4307,7 +4476,8 @@ window.LOCAL_AUDIO_DB = {
           "type": "third-party microphone comparison",
           "url": "https://app.audiotestkitchen.com/"
         }
-      ]
+      ],
+      "scorePolicy": "Measurement-first. Subjective review impressions and brand reputation are not used as score evidence. Values near 100 require measured/spec evidence tied to an audibility threshold; 110 requires measurement-limit evidence."
     },
     "image": {
       "url": "https://tw.akg.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa8b3b39a/AKG_c414_xlII.png",
@@ -4365,17 +4535,17 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 98,
       "timbre": -1,
       "micPre": -1,
-      "outputPower": 100
+      "outputPower": 98
     },
-    "summary": "フルディスクリート構成のアンプ回路を採用したハイエンド・ヘッドホンアンプ。最大9800mW（約10W）という常軌を逸した駆動力を持ちながら、ノイズフロアは測定限界レベルというモンスター機。",
+    "summary": "Topping A90 Discrete is evaluated from headphone-amplifier measurements: output power, output impedance, noise, distortion, channel behavior, and gain/volume control. Subjective transparency claims are excluded.",
     "pros": [
-      "世の中のほぼ全てのヘッドホンを完全駆動",
-      "極めて低い出力インピーダンス",
-      "リレー式ボリュームによる正確な音量調整"
+      "Very high headphone output power",
+      "Low output impedance",
+      "Precise relay volume control"
     ],
     "cons": [
-      "DACは別途必要",
-      "発熱がややある"
+      "Requires a separate DAC",
+      "Heat depends on load and gain"
     ],
     "alts": [],
     "evidence": {
@@ -4388,7 +4558,7 @@ window.LOCAL_AUDIO_DB = {
         "メーカー仕様",
         "ヘッドホンアンプ比較"
       ],
-      "note": "低ノイズ、低出力インピーダンス、非常に高い出力を重視して最高級駆動力として評価。",
+      "note": "Scoring is based on measurable amplifier behavior: power, noise, distortion, output impedance, and channel separation. Subjective sound descriptions are excluded.",
       "sources": [
         {
           "label": "TOPPING A90 Discrete specs",
@@ -4405,7 +4575,8 @@ window.LOCAL_AUDIO_DB = {
           "type": "third-party measurement forum",
           "url": "https://www.audiosciencereview.com/forum/index.php?reviews/"
         }
-      ]
+      ],
+      "scorePolicy": "Measurement-first. Subjective review impressions and brand reputation are not used as score evidence. Values near 100 require measured/spec evidence tied to an audibility threshold; 110 requires measurement-limit evidence."
     },
     "image": {
       "url": "https://www.topping-oremeca.jp/cdn/shop/files/A90-Discrete-2.jpg?v=1718126064",
@@ -4474,7 +4645,7 @@ window.LOCAL_AUDIO_DB = {
     "cons": [
       "眼鏡や装着状態で低域が変わりやすい",
       "高域が刺さる場合がある",
-      "価格に対して純粋な音色正確性は競合が強い"
+      "価格に対して純粋な音色特性は競合が強い"
     ],
     "alts": [],
     "eq": {
@@ -4563,7 +4734,7 @@ window.LOCAL_AUDIO_DB = {
     "category": "アクティブスピーカー",
     "price": "¥240,000",
     "grade": "S",
-    "score": 96,
+    "score": 94,
     "metrics": {
       "build": 94,
       "value": 82,
@@ -4586,7 +4757,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 94,
       "timbre": 97,
       "micPre": -1,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "KH 120の第2世代モデル。DSP制御、リニア位相補正、MA 1自動ルーム補正対応により、小型2ウェイとしては非常に高い再現精度を持つ。5.25インチ級として低域は十分伸びるが、超低域や大音量の余裕はサブウーファー追加でさらに完成度が上がる。",
     "pros": [
@@ -4602,9 +4773,9 @@ window.LOCAL_AUDIO_DB = {
     "alts": [],
     "eq": {
       "gradeEq": "S",
-      "scoreEq": 98,
+      "scoreEq": 96,
       "soundEq": {
-        "freqResponse": 100,
+        "freqResponse": 99,
         "lowFreq": 86,
         "thdN": 94,
         "stepResponse": 97,
@@ -4614,9 +4785,9 @@ window.LOCAL_AUDIO_DB = {
         "channelSep": -1,
         "resolution": 96,
         "dynamicRange": 94,
-        "timbre": 99,
+        "timbre": 98,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "MA 1で設置環境とリスニング位置を補正すると、100Hz以下の部屋由来の乱れと中低域の濁りが大きく減り、ほぼ基準器として使える精度になります。",
       "tips": [
@@ -4626,21 +4797,21 @@ window.LOCAL_AUDIO_DB = {
     },
     "sub": {
       "gradeSub": "S",
-      "scoreSub": 99,
+      "scoreSub": 98,
       "soundSub": {
-        "freqResponse": 100,
+        "freqResponse": 99,
         "lowFreq": 98,
         "thdN": 96,
         "stepResponse": 98,
         "impulse": 98,
         "soundstage": 96,
-        "imaging": 99,
+        "imaging": 98,
         "channelSep": -1,
         "resolution": 97,
         "dynamicRange": 98,
-        "timbre": 99,
+        "timbre": 98,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 96
       },
       "diff": "KH 750 DSPなどと組み合わせて低域をベースマネジメントすると、KH 120 II本体の低域負担が減り、超低域拡張と中域の余裕がさらに高まります。",
       "tips": [
@@ -4703,7 +4874,11 @@ window.LOCAL_AUDIO_DB = {
     "maxSPL": 116.8,
     "lineOutputImpedanceUnit": "ohm",
     "internalAmpPowerUnit": "W",
-    "maxSPLUnit": "dB SPL"
+    "maxSPLUnit": "dB SPL",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Scores were re-centered so 100 means a measured audibility-limit condition, 90 means ideal/practically transparent, and convenience-oriented outputPower is not treated as an audibility-limit achievement."
+    }
   },
   "sennheiser hd 490 pro": {
     "name": "Sennheiser HD 490 PRO",
@@ -4856,7 +5031,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 88,
       "timbre": 88,
       "micPre": -1,
-      "outputPower": 100
+      "outputPower": 96
     },
     "summary": "低価格帯スタジオモニターの代表格。6.5インチウーファーにより47Hz付近まで実用的に伸び、DIPスイッチによる設置補正も備える。Spinorama/Erin測定では価格を考えると優秀だが、周波数偏差や歪みはNeumann/Genelec級とは差があるため、最高精度よりコスパ重視の基準機。",
     "pros": [
@@ -4886,7 +5061,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 88,
         "timbre": 91,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 96
       },
       "diff": "SpinoramaのAutoEQや背面DIPスイッチで低中域の山谷を整えると、価格帯を超えたニュートラルなモニターになります。",
       "tips": [
@@ -4910,7 +5085,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 92,
         "timbre": 91,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 96
       },
       "diff": "サブウーファーを追加して低域を分担すると、LP-6 V2本体の低域負担が減り、低域拡張と中域の明瞭さが大きく改善します。",
       "tips": [
@@ -5005,7 +5180,7 @@ window.LOCAL_AUDIO_DB = {
       "micPre": -1,
       "outputPower": 70
     },
-    "summary": "長年使われている開放型スタジオヘッドホンの定番。頑丈な作り、広めの音場、低歪み、価格の安さが魅力だが、DT 990らしい強い高域ピークは人を選ぶ。250ΩモデルはオーディオIFやヘッドホンアンプ推奨で、素の音色正確性ではHD 560SやHD 490 PROに譲る。",
+    "summary": "長年使われている開放型スタジオヘッドホンの定番。頑丈な作り、広めの音場、低歪み、価格の安さが魅力だが、DT 990らしい強い高域ピークは人を選ぶ。250ΩモデルはオーディオIFやヘッドホンアンプ推奨で、素の音色特性ではHD 560SやHD 490 PROに譲る。",
     "pros": [
       "堅牢で長く使える",
       "価格に対して音場が広い",
@@ -5051,7 +5226,7 @@ window.LOCAL_AUDIO_DB = {
         "メーカー公式仕様",
         "既存開放型ヘッドホンとの相対比較"
       ],
-      "note": "RTINGSは低歪み、周波数特性の一貫性、明るい音調を評価しつつ、開放型ゆえの遮音/漏れと低域ロールオフを指摘。SoundGuysも50-300Hzと2kHz-20kHzの強調、とくに高域過多とEQ推奨を示している。DT 770 PROより音場は広いが、音色正確性はHD 560S/HD 490 PROより低めとして採点した。",
+      "note": "RTINGSは低歪み、周波数特性の一貫性、明るい音調を評価しつつ、開放型ゆえの遮音/漏れと低域ロールオフを指摘。SoundGuysも50-300Hzと2kHz-20kHzの強調、とくに高域過多とEQ推奨を示している。DT 770 PROより音場は広いが、音色特性はHD 560S/HD 490 PROより低めとして採点した。",
       "sources": [
         {
           "label": "RTINGS DT 990 PRO review",
@@ -5174,7 +5349,7 @@ window.LOCAL_AUDIO_DB = {
         "メーカー公式仕様",
         "HD 600/HD 560S/HD 800Sとの相対比較"
       ],
-      "note": "RTINGSは中域精度、低歪み、快適性を高く評価しつつ、開放型由来の低域不足と音場の限界を指摘。公式仕様は300Ω、103dB/1V、THD <0.05%、10Hz-41kHz。HD 600よりややウォームで滑らか、HD 560Sより低域/高域の現代的なフラットさは弱いが音色正確性は最高級として採点した。",
+      "note": "RTINGSは中域精度、低歪み、快適性を高く評価しつつ、開放型由来の低域不足と音場の限界を指摘。公式仕様は300Ω、103dB/1V、THD <0.05%、10Hz-41kHz。HD 600よりややウォームで滑らか、HD 560Sより低域/高域の現代的なフラットさは弱いが音色特性は最高級として採点した。",
       "sources": [
         {
           "label": "RTINGS HD 650 review",
@@ -5374,7 +5549,7 @@ window.LOCAL_AUDIO_DB = {
       "micPre": -1,
       "outputPower": 98
     },
-    "summary": "Harmanターゲットにかなり近い密閉型ヘッドホンとして有名な定番機。RTINGSとSoundGuysの測定でも周波数バランスは高く評価されており、価格に対する音色正確性は非常に優秀。一方で密閉型としての遮音は弱く、装着/シールの一貫性、ステレオミスマッチ、低域の群遅延には弱点がある。",
+    "summary": "Harmanターゲットにかなり近い密閉型ヘッドホンとして有名な定番機。RTINGSとSoundGuysの測定でも周波数バランスは高く評価されており、価格に対する音色特性は非常に優秀。一方で密閉型としての遮音は弱く、装着/シールの一貫性、ステレオミスマッチ、低域の群遅延には弱点がある。",
     "pros": [
       "密閉型として非常に自然な周波数バランス",
       "価格に対する音質が高い",
@@ -5420,7 +5595,7 @@ window.LOCAL_AUDIO_DB = {
         "メーカー公式仕様",
         "既存密閉型ヘッドホンとの相対比較"
       ],
-      "note": "RTINGSはターゲット準拠度の高い低域/中域/高域と低歪みを評価しつつ、シール一貫性、L/R差、低域群遅延、遮音性を弱点としている。SoundGuysも優秀な周波数特性と快適性を評価。ATH-M50xやDT 770 PROより音色正確性は上、音場/堅牢性/遮音は控えめとして採点した。",
+      "note": "RTINGSはターゲット準拠度の高い低域/中域/高域と低歪みを評価しつつ、シール一貫性、L/R差、低域群遅延、遮音性を弱点としている。SoundGuysも優秀な周波数特性と快適性を評価。ATH-M50xやDT 770 PROより音色特性は上、音場/堅牢性/遮音は控えめとして採点した。",
       "sources": [
         {
           "label": "RTINGS AKG K371 review",
@@ -5544,7 +5719,7 @@ window.LOCAL_AUDIO_DB = {
         "メーカー公式仕様",
         "既存密閉型ヘッドホンとの相対比較"
       ],
-      "note": "RTINGSは優秀な装着一貫性とステレオマッチングを評価しつつ、低域不足と非常に強い高域を指摘。SoundGuysも150-400Hzの不足と2.5-5kHzの強調を示す。業務用チェック機としての価値は高いが、純粋な音色正確性はAKG K371よりかなり下、ATH-M50xよりも癖が強いとして採点した。",
+      "note": "RTINGSは優秀な装着一貫性とステレオマッチングを評価しつつ、低域不足と非常に強い高域を指摘。SoundGuysも150-400Hzの不足と2.5-5kHzの強調を示す。業務用チェック機としての価値は高いが、純粋な音色特性はAKG K371よりかなり下、ATH-M50xよりも癖が強いとして採点した。",
       "sources": [
         {
           "label": "RTINGS MDR-7506 review",
@@ -6405,7 +6580,7 @@ window.LOCAL_AUDIO_DB = {
         "第三者レビュー/測定レビュー",
         "既存密閉型ヘッドホンとの相対比較"
       ],
-      "note": "公式仕様は50Ω、102dB/mW、216g、5Hz-80kHz。SoundGuysは耐久性、着脱式ケーブル、快適性を評価しつつ、奇妙な周波数特性を弱点としている。Wiredは7506より広帯域で遮音性/快適性が向上したと評価。RTINGS未掲載のため信頼度はmediumに留め、K371より音色正確性は下、MDR-7506より実用性/快適性は上として採点した。",
+      "note": "公式仕様は50Ω、102dB/mW、216g、5Hz-80kHz。SoundGuysは耐久性、着脱式ケーブル、快適性を評価しつつ、奇妙な周波数特性を弱点としている。Wiredは7506より広帯域で遮音性/快適性が向上したと評価。RTINGS未掲載のため信頼度はmediumに留め、K371より音色特性は下、MDR-7506より実用性/快適性は上として採点した。",
       "sources": [
         {
           "label": "Sony MDR-M1 official specs",
@@ -6528,7 +6703,7 @@ window.LOCAL_AUDIO_DB = {
         "メーカー/仕様情報",
         "既存密閉型ヘッドホンとの相対比較"
       ],
-      "note": "SoundGuysは強めの低域、1〜3kHz補正の難しさ、4〜9kHzの強調を指摘しつつ、作りと音の楽しさを評価。Soundphile Reviewもウォームでミッドベースが強く、分析的ではなく楽しい方向とする。K371より音色正確性は下、MDR-M1より所有感/楽しさは上、制作モニターとしては控えめとして採点した。",
+      "note": "SoundGuysは強めの低域、1〜3kHz補正の難しさ、4〜9kHzの強調を指摘しつつ、作りと音の楽しさを評価。Soundphile Reviewもウォームでミッドベースが強く、分析的ではなく楽しい方向とする。K371より音色特性は下、MDR-M1より所有感/楽しさは上、制作モニターとしては控えめとして採点した。",
       "sources": [
         {
           "label": "SoundGuys Meze 99 Classics review",
@@ -6949,7 +7124,7 @@ window.LOCAL_AUDIO_DB = {
     "category": "開放型ヘッドホン",
     "price": "¥180,000",
     "grade": "S",
-    "score": 94,
+    "score": 90,
     "metrics": {
       "build": 96,
       "value": 76,
@@ -6962,19 +7137,19 @@ window.LOCAL_AUDIO_DB = {
     "sound": {
       "freqResponse": 91,
       "lowFreq": 82,
-      "thdN": 95,
-      "stepResponse": 95,
-      "impulse": 95,
+      "thdN": 93,
+      "stepResponse": 93,
+      "impulse": 92,
       "soundstage": 90,
-      "imaging": 94,
+      "imaging": 91,
       "channelSep": 92,
-      "resolution": 95,
-      "dynamicRange": 95,
-      "timbre": 94,
+      "resolution": 92,
+      "dynamicRange": 91,
+      "timbre": 90,
       "micPre": -1,
       "outputPower": 90
     },
-    "summary": "Focal Clear Mgの前世代にあたる高級開放型ヘッドホン。RTINGSのClear Mg評価やSoundGuys/Tom’s Guideの旧Clearレビューでは、非常に優れたビルド、快適性、明瞭で広い音、低歪みが一貫して評価されている。Clear Mgよりやや明るく開放的な方向で、HD 800Sほどの広大な音場ではないが、駆動しやすさと音の密度のバランスが優秀。",
+    "summary": "Focal Clear is treated as a high-performing open-back headphone, but current evidence is mostly review/measurement-derived rather than a direct audibility-threshold data set. Build quality and subjective density are not score evidence. Spatial/detail scores are capped below the hearing-limit tier.",
     "pros": [
       "明瞭でバランスの良い高級サウンド",
       "非常に高いビルド品質",
@@ -7020,7 +7195,7 @@ window.LOCAL_AUDIO_DB = {
         "メーカー公式仕様",
         "Clear Mg/既存ハイエンド開放型との相対比較"
       ],
-      "note": "旧Clear単体の現行RTINGSページは見つからないため信頼度はmedium。SoundGuysは優れた音、快適性、3種類のケーブルを評価し、Tom’s Guideも低歪みと高い再現性を評価。Focal公式は55Ω、104dB SPL/1mW、5Hz-28kHz、450gを示す。Clear Mgよりやや明るく開放的、HD 800Sより音場は下、駆動しやすさと総合バランスは高いとして採点した。",
+      "note": "Previous score relied too much on review-derived technical impressions and build quality. Recalibrated to 90 with response/distortion/drive behavior counted, while subjective density and soundstage language are excluded.",
       "sources": [
         {
           "label": "SoundGuys Focal Clear review",
@@ -7037,7 +7212,8 @@ window.LOCAL_AUDIO_DB = {
           "type": "third-party review",
           "url": "https://www.tomsguide.com/reviews/focal-clear-headphones"
         }
-      ]
+      ],
+      "scorePolicy": "Measurement-first. Subjective impressions are excluded from scoring; review-derived spatial/detail claims are capped below the hearing-limit tier."
     },
     "image": {
       "url": "https://dam.focal-naim.com/m/3f9cbd22e9391f4/original/Clear_34_Cable-jpg.jpg",
@@ -7218,7 +7394,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 86,
       "timbre": 80,
       "micPre": 82,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Boseのフラッグシップ完全ワイヤレスイヤホン。RTINGS/SoundGuysともにANC性能はトップクラスとしており、低域ノイズを大幅に抑える能力は非常に高い。一方でデフォルトの音は低域と高域が強めで、ニュートラル志向ではAirPods Pro 2やSony WF-1000XM5に好みが分かれる。音質だけでなく騒音下の快適性を含めて評価したい製品。",
     "pros": [
@@ -7248,7 +7424,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 86,
         "timbre": 88,
         "micPre": 82,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Bose Musicアプリで低域を少し下げ、高域の鋭さを整えると、ANC性能を保ったままかなり聴きやすいバランスになります。",
       "tips": [
@@ -7266,7 +7442,7 @@ window.LOCAL_AUDIO_DB = {
         "メーカー公式仕様",
         "既存TWSとの相対比較"
       ],
-      "note": "RTINGSは業界トップ級のANC、快適性、CustomTune/Immersive Audioなどの機能を評価。SoundGuysも低域400Hz以下を最大34dB級、高域1kHz以上を最大39dB級抑えるANCを測定しつつ、低域/高域過多の音を指摘。AirPods Pro 2よりAndroid/ANC重視、Sony WF-1000XM5よりANC重視、音色正確性はやや下として採点した。",
+      "note": "RTINGSは業界トップ級のANC、快適性、CustomTune/Immersive Audioなどの機能を評価。SoundGuysも低域400Hz以下を最大34dB級、高域1kHz以上を最大39dB級抑えるANCを測定しつつ、低域/高域過多の音を指摘。AirPods Pro 2よりAndroid/ANC重視、Sony WF-1000XM5よりANC重視、音色特性はやや下として採点した。",
       "sources": [
         {
           "label": "RTINGS Bose QC Ultra Earbuds review",
@@ -7341,7 +7517,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 86,
       "timbre": 84,
       "micPre": 78,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Samsungの小型高性能TWS。RTINGSでは暖かく低域強めながら中域は正確で、左右マッチング、周波数一貫性、ANCが非常に優秀とされる。SoundGuysやWiredでも音質と装着感は高評価。ただしマイクの騒音下性能、バッテリー、マルチポイント非対応、Samsung端末限定機能が弱点。",
     "pros": [
@@ -7371,7 +7547,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 86,
         "timbre": 90,
         "micPre": 78,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "低域を少し抑え、Trebleの鋭さを好みに合わせると、Samsungらしい解像感を保ったままかなりバランス良くなります。",
       "tips": [
@@ -7389,7 +7565,7 @@ window.LOCAL_AUDIO_DB = {
         "メーカー公式仕様",
         "既存TWSとの相対比較"
       ],
-      "note": "RTINGSは優秀なANC、周波数一貫性、低域/中域、左右マッチング、低歪みを評価し、低域過多、Trebleの制御不足、マイクの騒音分離、マルチポイント非対応を弱点としている。SoundGuys/Wiredも音質と装着性を評価。AirPods Pro 2よりSamsung/Android向け、Bose QC Ultra Earbudsより音色正確性は上、ANCは下として採点した。",
+      "note": "RTINGSは優秀なANC、周波数一貫性、低域/中域、左右マッチング、低歪みを評価し、低域過多、Trebleの制御不足、マイクの騒音分離、マルチポイント非対応を弱点としている。SoundGuys/Wiredも音質と装着性を評価。AirPods Pro 2よりSamsung/Android向け、Bose QC Ultra Earbudsより音色特性は上、ANCは下として採点した。",
       "sources": [
         {
           "label": "RTINGS Galaxy Buds2 Pro review",
@@ -7464,7 +7640,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 88,
       "timbre": 86,
       "micPre": 84,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Galaxy Buds2 Proの後継にあたるSamsungのフラッグシップTWS。RTINGSでは低域/中域のバランス、非常に優秀なANC、広めのパッシブ音場、アプリ機能を評価されている。SoundGuysでもANCはBuds2 Proから大きく改善。SSC UHQなどSamsung端末向け機能が強力な一方、360 Audioや高音質コーデックはSamsung環境に依存する。",
     "pros": [
@@ -7494,7 +7670,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 88,
         "timbre": 91,
         "micPre": 84,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Samsung Wearableアプリで高域の鋭さや低域量感を好みに合わせると、Buds2 Proよりさらに万能なTWSになります。",
       "tips": [
@@ -7512,7 +7688,7 @@ window.LOCAL_AUDIO_DB = {
         "メーカー公式仕様",
         "既存TWSとの相対比較"
       ],
-      "note": "RTINGSはNeutral Sound 7.6、優秀なANC、低域/中域、アプリ機能、パッシブ音場を評価し、Samsung端末依存の機能や音の好み差を指摘。SoundGuysはBuds2 ProよりANCが大きく改善し、優秀なマイク/通話性能も評価。Buds2 Proより機能/ANC/解像を上、AirPods Pro 2よりSamsung特化、Bose QC Ultra Earbudsより音色正確性を上として採点した。",
+      "note": "RTINGSはNeutral Sound 7.6、優秀なANC、低域/中域、アプリ機能、パッシブ音場を評価し、Samsung端末依存の機能や音の好み差を指摘。SoundGuysはBuds2 ProよりANCが大きく改善し、優秀なマイク/通話性能も評価。Buds2 Proより機能/ANC/解像を上、AirPods Pro 2よりSamsung特化、Bose QC Ultra Earbudsより音色特性を上として採点した。",
       "sources": [
         {
           "label": "RTINGS Galaxy Buds3 Pro review",
@@ -7587,7 +7763,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 84,
       "timbre": 82,
       "micPre": 80,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "WF-1000XM系より小型軽量なSonyのANC完全ワイヤレス。RTINGSでは快適で安定した装着、IPX4、アプリEQ、LDAC、ANCを評価。SoundGuysではANCが優秀で、2kHzまでは概ねターゲットに近い一方、高域が控えめでTreble Boost EQが有効とされる。WF-1000XM5ほどの音質/ANCではないが、軽さと価格のバランスが良い。",
     "pros": [
@@ -7617,7 +7793,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 84,
         "timbre": 88,
         "micPre": 80,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Sony Headphones ConnectのTreble Boost系プリセットや手動EQで高域を補うと、こもり感が減ってかなり聴きやすくなります。",
       "tips": [
@@ -7710,7 +7886,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 86,
       "timbre": 84,
       "micPre": 84,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "JabraのフラッグシップTWS。RTINGSではバランスの良い音、非常に優秀なノイズアイソレーション、IP57、安定した装着、マルチポイント、Dolby Atmos対応を評価。SoundGuysでは機能性と快適性は高いが、デフォルトの周波数特性と価格を弱点としている。音質最優先より、仕事・移動・運動を1台でこなす万能性重視の製品。",
     "pros": [
@@ -7740,7 +7916,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 86,
         "timbre": 89,
         "micPre": 84,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Jabra Sound+のEQで高域の鋭さと低中域の厚みを整えると、快適性と機能性を保ったままより自然な音になります。",
       "tips": [
@@ -7833,7 +8009,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 86,
       "timbre": 86,
       "micPre": 82,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Nothingの2024年版フラッグシップTWS。RTINGSではアプリ機能、IP54/IP55、快適性、EQ、ANCを評価され、SoundGuysではMDAQS 4.9という非常に高い音質評価、LDAC/LHDC対応、低歪み、優秀なアプリを評価。ANCはBose/Sony/Samsung最上位ほどではなく、ANCオン/オフで音が変わる点は注意。",
     "pros": [
@@ -7863,7 +8039,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 86,
         "timbre": 91,
         "micPre": 82,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Nothing XアプリのAdvanced EQで低域の盛り上がりと5.5kHz付近の強調を整えると、価格帯を超えたかなり完成度の高い音になります。",
       "tips": [
@@ -7957,7 +8133,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 84,
       "timbre": 80,
       "micPre": 78,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Apple H1チップを搭載したスポーツ向けBeats TWS。RTINGSでは安定したウィングチップ、IPX4、Spatial Audio、iOS連携、ANCを評価。一方で音は低域と高域が強いV字寄りで、アプリにEQがなく調整しにくい。AirPods Pro 2ほどの総合完成度ではないが、運動時の安定性とApple連携を重視するなら今でも強い。",
     "pros": [
@@ -7988,7 +8164,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 84,
         "timbre": 80,
         "micPre": 78,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Beatsアプリには本格EQがないため、音質調整よりもフィット確認とイヤーピース選びが重要です。",
       "tips": [
@@ -8081,7 +8257,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 84,
       "timbre": 78,
       "micPre": 78,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Googleの第2世代フラッグシップTWS。小型軽量化、Tensor A1、Silent Seal 2.0、Conversation Detection、長いバッテリー、Pixel連携が強み。RTINGSではANCと快適性は高く評価される一方、群遅延と位相問題で低域が緩く、ボーカルや定位が不自然になりやすいとされ、音質スコアは機能の強さより控えめにした。",
     "pros": [
@@ -8111,7 +8287,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 84,
         "timbre": 85,
         "micPre": 78,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "5バンドEQで高域の閉塞感を少し補うと聴きやすくなりますが、群遅延/位相の弱点はEQだけでは完全には直りません。",
       "tips": [
@@ -8204,7 +8380,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 82,
       "timbre": 78,
       "micPre": 72,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Sennheiserの中価格帯TWS。Bluetooth 5.3、aptX、ANC、ワイヤレス充電、Smart Controlアプリなど機能は充実しているが、SoundGuysでは価格に対して音質とマイクが伸び悩むと評価されている。Tom’s GuideはANCや接続性を評価する一方、低域の不安定さ、タッチ操作、快適性を弱点としており、MTW4やNothing Earと比べると優先度は低い。",
     "pros": [
@@ -8234,7 +8410,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 82,
         "timbre": 86,
         "micPre": 72,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Smart ControlのPop EQや5バンドEQで500Hz/3kHz付近の不足と低域の強さを整えると、かなり聴きやすくなります。",
       "tips": [
@@ -8327,7 +8503,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 88,
       "timbre": 90,
       "micPre": 82,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Technicsの高級TWS。RTINGSでは音響再現精度が高く、暖色寄りながら中高域はバランス良好、左右マッチングと低歪みも優秀と評価。LDAC、3台マルチポイント、IPX4、快適な装着、強いノイズアイソレーションが魅力。一方でLDAC使用時のバッテリー低下と高遅延、マイクの騒音処理は弱点。",
     "pros": [
@@ -8357,7 +8533,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 88,
         "timbre": 93,
         "micPre": 82,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "アプリEQで低域の厚みを少し整えると、暖色寄りの良さを残したままよりニュートラルなTWSになります。",
       "tips": [
@@ -8451,7 +8627,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 86,
       "timbre": 84,
       "micPre": 84,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "JBLの多機能フラッグシップTWS。SoundGuysではMDAQSが高く、Studio EQ時の聴感評価が非常に良好で、ANCも強力。スマートケースはタッチ操作だけでなくUSB-C/3.5mm入力の送信機としても使えるため、機能性は現行TWSでも最上位級。一方で標準音はやや低域寄りで、筐体とケースが大きく価格も高いため、素の音質だけでS級にするよりEQ前提のA上位として評価。",
     "pros": [
@@ -8481,7 +8657,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 86,
         "timbre": 91,
         "micPre": 84,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "JBL Headphonesアプリの10バンドEQまたはStudioプリセットで低域の厚みを少し整理すると、測定/聴感のバランスがかなり整います。機能性を保ったまま音質評価がS下位まで上がるタイプです。",
       "tips": [
@@ -8575,7 +8751,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 86,
       "timbre": 74,
       "micPre": 82,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Sonyの重低音特化ワイヤレスNCヘッドホン。RTINGSではANCの遮音性能、快適性、低歪み、マイクのノイズ処理を評価しつつ、標準音は低域過多で声の明瞭度を弱める傾向が指摘されている。SoundGuysも同様に低音が過剰と評価しており、素の音質はWH-1000XM5より明確に下げるべき。ただしLDAC、マルチポイント、長時間バッテリー、有線入力、強いANCを備え、価格を考えると実用性は高い。EQで低域を整理すればB上位からA下位に近づく。",
     "pros": [
@@ -8605,7 +8781,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 86,
         "timbre": 84,
         "micPre": 82,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Sony Headphones ConnectのEQで低域をかなり抑えると、過剰な迫力が整理されてボーカルの見通しが改善します。ULT 1/2は音質評価目的では基本オフ推奨です。",
       "tips": [
@@ -8699,7 +8875,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 84,
       "timbre": 82,
       "micPre": 80,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Beats Studio Buds +は、Apple/Android両対応の扱いやすさ、良好なANC、長めのバッテリー、軽い装着感が強みの中価格TWS。RTINGSではノイズ遮断と快適性を評価しつつ、やや高域寄りでボーカルや楽器がきつく聴こえる場合があり、本格EQがない点を弱点としている。SoundGuysでもANCと電池持ちは良好だが、EQなし・ワイヤレス充電なし・マルチポイントなしを減点。音質だけで上位TWSに並べるより、実用性込みのB上位として扱うのが妥当。",
     "pros": [
@@ -8730,7 +8906,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 84,
         "timbre": 82,
         "micPre": 80,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Beatsアプリに本格EQがないため、DB上ではEQ補正によるスコア上昇はなし。フィット確認とイヤーピース選びで低域とANCの安定性を確保するのが重要です。",
       "tips": [
@@ -8824,7 +9000,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 86,
       "timbre": 82,
       "micPre": 76,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Soundcore Liberty 4 NCは、価格を大きく超えた機能量が強みのANC完全ワイヤレス。RTINGSでは強いANC、軽さ、快適性、LDAC、グラフィックEQ、長いバッテリーを評価しつつ、標準音は低域が強くミックスを濁しやすいと指摘している。Consumer ReportsもANCと音質を評価しながら、標準音は非常にベースが強く、粒立ちや高域の粗さがあるとする。素の音は上位TWSに届かないが、アプリEQが優秀なので、補正込みなら同価格帯ではかなり強い。",
     "pros": [
@@ -8854,7 +9030,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 86,
         "timbre": 89,
         "micPre": 76,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "SoundcoreアプリのEQで低域を数dB抑え、必要に応じて6kHz付近の刺激感も整えると、価格帯を超えたバランスになります。LDAC使用時はマルチポイントとの排他に注意。",
       "tips": [
@@ -8948,7 +9124,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 87,
       "timbre": 89,
       "micPre": 86,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Bowers & Wilkinsのフラッグシップ完全ワイヤレス。SoundGuysではMDAQS Overall 4.9、Timbre 4.9、Immersiveness 4.8と非常に高く、ANCや接続性も高評価。12mmカーボンコーンドライバー、aptX Lossless、ケースのUSB-C/3.5mm再送信機能など、音質志向の仕様は現行TWSでも最上位級。一方で標準音は低域がやや強く、アプリEQは5バンドで細かさに限界がある。価格が非常に高く、電池持ちも突出しないため、総合点はA上位、EQ後はS下位とした。",
     "pros": [
@@ -8978,7 +9154,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 87,
         "timbre": 93,
         "micPre": 86,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Bowers & Wilkins Musicアプリの5バンドEQで低域を少し抑えると、解像度と質感の良さを残したまま、よりニュートラルな高級TWSらしい鳴り方になります。",
       "tips": [
@@ -9072,7 +9248,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 84,
       "timbre": 82,
       "micPre": 80,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Denon PerL Proは、Masimo/DenonのAdaptive Acoustic Technologyによる個人最適化とaptX Losslessを売りにした高機能TWS。RTINGSではaptX Lossless、快適性、マルチポイント、個人最適化EQを評価しつつ、標準音は細部がやや曇るとする。SoundGuysは2025年更新後もMDAQSが低く、音質と価格にかなり厳しい評価をしている。一方で公式仕様上の機能量は非常に豊富で、耳に合って個人最適化がうまく働く場合は大きく化ける。評価のブレを考慮し、素点はA下位、個人最適化後も上位TWS級には届くがSまでは届かない扱いにした。",
     "pros": [
@@ -9102,7 +9278,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 84,
         "timbre": 88,
         "micPre": 80,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "AATの個人最適化プロファイルを作成し、Immersion Modeの低域量を控えめにすると、標準音よりかなり聴きやすくなります。ファームウェア更新後に再測定するのが重要です。",
       "tips": [
@@ -9196,7 +9372,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 86,
       "timbre": 86,
       "micPre": 84,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "JBL Live Beam 3は、スマートケース、LDAC/LC3、マルチポイント、ワイヤレス充電、長時間バッテリーを備えた多機能TWS。SoundGuysではFeature 9.7、Comfort 8.8、MDAQS Overall 4.9/Timbre 5.0と高く、音質・機能の総合力が強い。一方で標準音は低域と高域が強い消費者向けチューニングで、Distortionの評価は高くない。Tour Pro 3ほど送信機能は強くないが、価格と使い勝手を含めるとかなり優秀なAクラス機として評価。",
     "pros": [
@@ -9226,7 +9402,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 86,
         "timbre": 90,
         "micPre": 84,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "JBL HeadphonesアプリのStudio EQを起点に低域を少し抑えると、迫力を残したまま中域の見通しが改善します。LDAC使用時は電池持ちとのバランスを見て使い分けるのが良いです。",
       "tips": [
@@ -9320,7 +9496,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 86,
       "timbre": 88,
       "micPre": 76,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "EarFun Air Pro 4は、1万円台ながらLDAC/aptX Adaptive系、Bluetooth 5.4、マルチポイント、ANC、詳細EQ、ワイヤレス充電を備える高コスパTWS。SoundGuysでは価格帯離れした音質と機能量が評価され、MDAQS Overall 4.8、Timbre 4.9、Distortion 4.0とかなり優秀。ANCは高級機には届かないが実用的で、装着感も良好。一方でANCのオン/オフで音が変わり、騒音下のマイクは弱い。総合的にはSoundcore Liberty 4 NCと並ぶ低価格ANC TWSの強豪としてA評価が妥当。",
     "pros": [
@@ -9350,7 +9526,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 86,
         "timbre": 91,
         "micPre": 76,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "EarFun AudioアプリのカスタムEQで低域を少し整理し、8kHz周辺を好みに合わせて補うと、価格を考えるとかなり完成度の高いバランスになります。",
       "tips": [
@@ -9444,7 +9620,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 86,
       "timbre": 88,
       "micPre": 84,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "OnePlus Buds Pro 3は、11mm+6mmのデュアルドライバー、LHDC 5.0、最大50dB ANC、3マイク+骨伝導VPU、マルチポイント、ワイヤレス充電を備えた高機能TWS。Tom’s GuideやTechRadar、Android Centralでは音質とANC、機能量が高く評価され、特に前モデルからの音質改善が大きいとされる。一方でLHDCや一部機能はOnePlus端末寄りで、バッテリーは高級機として突出しない。測定系レビューが少ないため信頼度は少し抑えるが、総合力はA上位相当。",
     "pros": [
@@ -9474,7 +9650,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 86,
         "timbre": 91,
         "micPre": 84,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Sound Master EQやDynaudioプリセットを起点に、低域を少しだけ抑えると中域の見通しがさらに良くなります。OnePlus端末ではHi-Res/LHDC系の設定も確認すると良いです。",
       "tips": [
@@ -9568,7 +9744,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 88,
       "timbre": 90,
       "micPre": 80,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Cambridge Audio Melomania M100は、aptX Lossless、Class A/Bアンプ構成、長時間バッテリー、ANCを備えた音質重視TWS。SoundGuysではMDAQS Overall 4.6、Timbre 4.9と高く、自然で長時間聴きやすい音が評価されている。Tom’s GuideやTechRadarも音質、快適性、ANCを高く評価。一方で高域にやや刺激が出る場合があり、Distortionの測定評価は最上位級ほど高くない。機能の派手さより音楽を聴く道具として強いA上位機。",
     "pros": [
@@ -9598,7 +9774,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 88,
         "timbre": 92,
         "micPre": 80,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Melomania ConnectのカスタムEQで3kHz〜6kHzの刺激感を少し抑えると、自然な音色を保ったまま聴きやすさが上がります。ANCオフ時は低域が増えるため、EQは使うANC設定ごとに合わせるのが良いです。",
       "tips": [
@@ -9692,7 +9868,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 90,
       "timbre": 90,
       "micPre": 84,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Technics EAH-AZ100は、AZ80の完成度をさらに上げたTechnicsの旗艦TWS。RTINGSでは非常に良い音響再現性、低歪み、優れた左右一致、トップ級ANC、12時間超の実測バッテリーを評価し、AZ80よりANC・電池・機能面が改善したとする。SoundGuysもANC、LDAC、フィット、ワイヤレス充電、機能性を高評価。標準音は低域寄りの暖色傾向で、曲によって中域が少し厚くなりすぎるため完全ニュートラルではないが、歪みの少なさと総合性能は現行TWS最上位級。EQで低域を少し整えるとS上位寄りになる。",
     "pros": [
@@ -9722,7 +9898,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 90,
         "timbre": 94,
         "micPre": 84,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Technics Audio ConnectのEQで低域の厚みを少し抑えると、中域の見通しが改善し、磁性流体ドライバーの低歪みと解像感がより出ます。LDAC利用時は電池消費とのバランスを見て使い分けるのが良いです。",
       "tips": [
@@ -9816,7 +9992,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 84,
       "timbre": 80,
       "micPre": 78,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Sennheiser MOMENTUM Sportは、Polar連携の心拍/体温センサーを内蔵したスポーツ特化TWS。RTINGSでは非常に安定した装着、広いコーデック対応、マルチポイント、十分なANC、アプリEQを評価し、SoundGuysも心拍/体温センサー、安定装着、機能性を高く評価している。一方で標準音は低域と低中域が厚く、ボーカルの細部が少し曇りやすい。価格は高く、電池持ちは6時間台で、マイクは騒音下や風に弱い。スポーツ用としては独自価値が高いが、純粋な音質TWSとしてはMOMENTUM True Wireless 4より下に置くのが妥当。",
     "pros": [
@@ -9846,7 +10022,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 84,
         "timbre": 87,
         "micPre": 78,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Smart Controlアプリの5バンドEQで低域と低中域を少し抑えると、運動向けの迫力を残したままボーカルの見通しが改善します。Bass Boostは音質評価目的では基本オフ推奨です。",
       "tips": [
@@ -9940,7 +10116,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 86,
       "timbre": 85,
       "micPre": 84,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Nothing Ear (a)は、低価格ながらLDAC、ANC、マルチポイント、軽い装着感、良好なマイクを備えた高コスパTWS。SoundGuysではValue 9.0、Comfort 8.5、Feature 8.5、MDAQS Overall 4.7/Timbre 4.8と、価格を考えるとかなり優秀な測定評価。標準音はサブベースが多めで、200〜500Hzがやや薄く、8kHz以上の落ち込みもあるため、上位のNothing Ear (2024)ほど細かな音作りはできない。とはいえ大きな弱点が少なく、1万円台の万能機としてA評価が妥当。",
     "pros": [
@@ -9970,7 +10146,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 86,
         "timbre": 88,
         "micPre": 84,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Nothing Xアプリの3バンドEQとBass Enhanceで低域量を控えめにすると、標準音より中域の見通しが良くなります。ただし上位Nothing EarのAdvanced EQほど細かい補正はできません。",
       "tips": [
@@ -10064,7 +10240,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 86,
       "timbre": 87,
       "micPre": 80,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Sony WF-C710Nは、WF-C700Nの後継となるミドル帯ANC完全ワイヤレス。SoundGuysではANC 8.5、MDAQS Overall 4.8/Timbre 4.9と高く、価格に対して音質とノイズキャンセルが強い。RTINGSも暖色寄りながら概ね満足できる音、低歪み、快適な装着、9時間級バッテリー、良好な中高域ノイズ低減を評価している。一方でLDAC/aptX非対応、低域ノイズ遮断の弱さ、接続の遅さや不安定さ、10kHz付近の落ち込みによる細部感の弱さは減点。LinkBuds Sより新しいが、総合音質・機能では同格から少し下のA下位に置く。",
     "pros": [
@@ -10094,7 +10270,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 86,
         "timbre": 90,
         "micPre": 80,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Sony Sound ConnectのEQで低域を少し抑え、必要に応じて高域を軽く補うと、標準音より見通しが良くなります。Bass Boostプリセットは音質評価目的では低域が強すぎる場合があります。",
       "tips": [
@@ -10188,7 +10364,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 88,
       "timbre": 88,
       "micPre": 78,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Sennheiser MOMENTUM 4 Wirelessは、音質と電池持ちを強く重視したワイヤレスNCヘッドホン。RTINGSでは非常に良い音響再現性、滑らかな周波数特性、低歪み、優れた左右一致、62時間級の実測バッテリーを評価。SoundGuysも音質と56時間超のANCオン実測バッテリーを長所としている。ANCは十分強いが、Sony WH-1000XM5やBose QC Ultraほど低域ノイズに強くはなく、マイクの騒音処理も平凡。標準音は低域がやや多いが、アプリEQで整えやすく、音質重視のANCヘッドホンとしては既存DB内でも上位に置ける。",
     "pros": [
@@ -10218,7 +10394,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 88,
         "timbre": 92,
         "micPre": 78,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Smart Controlアプリの5バンドEQで低域を少し抑えると、低歪みで滑らかな中高域がより前に出ます。長髪やメガネで密閉が崩れる場合は、低域量が変わるため装着状態に合わせてEQを作るのが良いです。",
       "tips": [
@@ -10284,6 +10460,149 @@ window.LOCAL_AUDIO_DB = {
     "internalAmpPowerUnit": "W",
     "maxSPLUnit": "dB SPL"
   },
+  "sennheiser hdb 630": {
+    "name": "Sennheiser HDB 630",
+    "category": "ワイヤレスNCヘッドホン",
+    "price": "約¥75,000",
+    "grade": "S",
+    "score": 91,
+    "metrics": {
+      "build": 88,
+      "value": 78,
+      "specs": 96,
+      "comfort": 88,
+      "features": 97
+    },
+    "freq": "42mmドライバー・BTD 700付属・aptX Adaptive/HD・USB-C 24bit/96kHz・PEQ",
+    "target": "ANC最強よりも、ワイヤレスで測定上バランスの良い音と細かいPEQ調整を重視する層",
+    "sound": {
+      "freqResponse": 92,
+      "lowFreq": 90,
+      "thdN": 93,
+      "stepResponse": 85,
+      "impulse": 83,
+      "soundstage": 82,
+      "imaging": 89,
+      "channelSep": 86,
+      "resolution": 90,
+      "dynamicRange": 89,
+      "timbre": 92,
+      "micPre": 84,
+      "outputPower": 95
+    },
+    "summary": "Sennheiser HDB 630は、BTD 700 USB-C Bluetoothドングルを同梱し、aptX Adaptive/HD、USB-C 24bit/96kHz、3.5mm有線、パラメトリックEQ、クロスフィード、ANCを備えた音質重視のワイヤレスNCヘッドホン。RTINGSでは低域+2dB、高域-1dBのBalanced傾向、低歪み、左右マッチング、54時間級の実測バッテリーを評価。一方で、周波数特性の装着再現性が悪く、低域ANCはSony WH-1000XM6ほど強くないため、測定優先では素点91、PEQ後93に置いた。",
+    "pros": [
+      "RTINGSでBalanced傾向、低歪み、優れた左右マッチングを確認",
+      "BTD 700同梱でaptX Adaptiveを使いやすい",
+      "USB-C/アナログ入力で24bit/96kHzまで対応",
+      "Smart Control PlusのパラメトリックEQとクロスフィードが強力",
+      "54〜60時間級の長時間バッテリー"
+    ],
+    "cons": [
+      "装着位置、頭部形状、眼鏡で周波数特性が変わりやすい",
+      "低域ノイズのANCはSony/Bose最上位ほど強くない",
+      "マイクは騒音分離は良いが声がやや薄くなる",
+      "311gで軽量機ではなく、防水等級もない",
+      "有線でも電源オンが必要"
+    ],
+    "alts": [
+      "Sennheiser MOMENTUM 4 Wireless",
+      "Sony WH-1000XM6",
+      "Focal Bathys",
+      "Bowers & Wilkins Px8 S2"
+    ],
+    "eq": {
+      "gradeEq": "S",
+      "scoreEq": 93,
+      "soundEq": {
+        "freqResponse": 94,
+        "lowFreq": 90,
+        "thdN": 93,
+        "stepResponse": 85,
+        "impulse": 83,
+        "soundstage": 82,
+        "imaging": 90,
+        "channelSep": 86,
+        "resolution": 91,
+        "dynamicRange": 89,
+        "timbre": 94,
+        "micPre": 84,
+        "outputPower": 95
+      },
+      "diff": "標準でもかなり整っていますが、Smart Control PlusのパラメトリックEQで装着時の低域量や上部中域を微調整すると、装着差によるばらつきを抑えやすくなります。",
+      "tips": [
+        "装着ごとの低域量を確認してPEQで補正",
+        "声が近すぎる場合は2〜4kHzをわずかに調整",
+        "Crossfeedは古い左右分離の強い録音だけ控えめに使う"
+      ]
+    },
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.9
+      },
+      "basis": [
+        "RTINGS third-party measurement review",
+        "Sennheiser official specifications",
+        "What Hi-Fi / TechRadar review context"
+      ],
+      "note": "RTINGSはHDB 630について、低域+2dB、高域-1dBのBalanced傾向、低歪み、優れた左右マッチング、強いANC、54時間級の実測バッテリー、騒音下で声を分離しやすいマイクを評価。一方で、低域ANCの弱さ、声が薄くなるマイク、薄めのヘッドバンド中央パッド、悪い周波数特性一貫性を弱点としている。Sennheiser公式仕様では311g、42mmドライバー、Bluetooth 5.2、aptX Adaptive/HD/aptX/AAC/SBC、USB-C/BTD 700/アナログで最大24bit/96kHz、6Hz-40kHz条件付き、480Ω active、105dB SPL、THD <0.2%、最大60時間を確認。主観的な「オーディオファイル」表現は点数根拠から外し、測定上のバランスと装着再現性を重視した。",
+      "scorePolicy": "Measurement-first. Frequency response, distortion, driver matching, ANC, microphone, battery, codec/USB capability, and official specs are counted. Subjective audiophile claims are excluded.",
+      "sources": [
+        {
+          "label": "RTINGS Sennheiser HDB 630 review",
+          "type": "third-party measurement review",
+          "url": "https://www.rtings.com/headphones/reviews/sennheiser/hdb-630"
+        },
+        {
+          "label": "Sennheiser HDB 630 official specs",
+          "type": "manufacturer specs",
+          "url": "https://us.sennheiser-hearing.com/products/hdb-630"
+        },
+        {
+          "label": "What Hi-Fi HDB 630 review context",
+          "type": "review",
+          "url": "https://www.whathifi.com/best-buys/headphones/best-headphones"
+        },
+        {
+          "label": "TechRadar HDB 630 review",
+          "type": "review",
+          "url": "https://www.techradar.com/audio/wireless-headphones/sennheiser-hdb-630-review"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://i.rtings.com/assets/products/PlTSeOy0/sennheiser-hdb-630/design-medium.jpg?format=auto",
+      "alt": "Sennheiser HDB 630 product image",
+      "sourceUrl": "https://www.rtings.com/headphones/reviews/sennheiser/hdb-630",
+      "credit": "RTINGS product image"
+    },
+    "impedance": 480,
+    "sensitivity": 105,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "outputImpedance": null,
+    "sensitivityUnit": "dB SPL / 0 dBFS",
+    "requiredPowerUnit": "mW",
+    "ampPowerUnit": "mW",
+    "outputImpedanceUnit": "ohm",
+    "specNotes": "Official impedance is active 480 ohm and SPL is specified as 105 dB at 1 kHz / 0 dBFS, so external amplifier power matching is not meaningful. Wired analog/USB operation still requires the headphone to be powered on.",
+    "specSource": "https://us.sennheiser-hearing.com/products/hdb-630",
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": 105,
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Wireless ANC headphone scores are capped below hearing-limit tiers unless response consistency and distortion measurements support them. HDB 630 has strong tonal balance and low distortion, but poor frequency response consistency limits raw scoring."
+    }
+  },
   "bowers wilkins px7 s2e": {
     "name": "Bowers & Wilkins Px7 S2e",
     "category": "ワイヤレスNCヘッドホン",
@@ -10312,7 +10631,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 86,
       "timbre": 90,
       "micPre": 82,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Bowers & Wilkins Px7 S2eは、Px7 S2をベースにDSPを改良した音質重視のワイヤレスNCヘッドホン。SoundGuysではMDAQS Overall 4.8、Timbre 4.9、Immersiveness 4.7と高く、音色の自然さと空間表現を評価。Trusted Reviewsも前モデルより広く明瞭な音場、安定したANC、通話品質、快適性を高く評価している。一方でANCはSony/Bose最上位ほど強くなく、アプリEQは基本的に低音/高音の簡易調整に留まる。音質と作りを優先するA上位機だが、総合機能ではMOMENTUM 4やWH-1000XM系より少し控えめ。",
     "pros": [
@@ -10342,7 +10661,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 86,
         "timbre": 92,
         "micPre": 82,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Bowers & Wilkins MusicアプリのBass/Treble調整で低域を少し抑えると、広い音場と自然な中域がより出ます。ただし5バンド以上の本格EQではないため、補正幅はSennheiserやSonyより限られます。",
       "tips": [
@@ -10436,7 +10755,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 90,
       "timbre": 92,
       "micPre": 80,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Focal Bathysは、FocalのHi-Fi系ドライバー技術を持ち込んだ高級ワイヤレスNCヘッドホン。RTINGSではバランスの良い低中域、優れた左右一致、低歪み、安定した周波数特性、良好なANCを評価しており、USB-DACモードでは24bit/192kHzまで対応する。TechHiveなどのレビューでも、ANCより音質を主役にした製品として高く評価されている。一方で価格は非常に高く、350gと重めで、ANCはSony/Bose最上位の利便性には届かない。ワイヤレスNCヘッドホンとしては音質特化のS下位、EQ/USB-DAC運用ではさらに強い。",
     "pros": [
@@ -10466,7 +10785,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 90,
         "timbre": 95,
         "micPre": 80,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Focal & NaimアプリのEQで高域のピーク/ディップを好みに合わせ、低域をわずかに整理すると、標準でも高い音質がさらに整います。自宅ではUSB-DACモードを使うとBluetooth圧縮の影響を避けられます。",
       "tips": [
@@ -10560,7 +10879,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 88,
       "timbre": 88,
       "micPre": 82,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Bowers & Wilkins Px8は、Nappaレザーとアルミ素材、40mm Carbon Coneドライバーを採用した高級ワイヤレスNCヘッドホン。RTINGSでは非常に低い歪み、快適でプレミアムな作り、30時間超の電池、実用的なANC、aptX Adaptiveを評価している。SoundGuysも快適性、質感、ANC、接続性を評価。一方で標準音は低域が強めで暖色寄り、装着による音のばらつきがあり、ANCはSony/Boseの最上位ほど低域ノイズに強くない。Px7 S2eより質感とドライバー性能は上だが、価格が高くEQ自由度も限定的なので、Focal Bathysより少し下のA上位とした。",
     "pros": [
@@ -10590,7 +10909,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 88,
         "timbre": 92,
         "micPre": 82,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Bowers & Wilkins MusicアプリのEQで低域を少し下げると、Carbon Coneドライバーの低歪みと中高域の質感がより見えます。ただし本格的な多バンドEQではないため、補正幅は限定的です。",
       "tips": [
@@ -10684,7 +11003,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 88,
       "timbre": 84,
       "micPre": 72,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Shure AONIC 50 Gen 2は、LDAC、aptX Adaptive/HD、USB-DAC最大32bit/384kHz、パラメトリックEQを備えた音質重視のワイヤレスNCヘッドホン。RTINGSではUSB-DAC、強力なアプリEQ、34時間超の実測バッテリー、快適で高級感ある作りを評価している。Tom’s GuideやTechRadarも音質、快適性、接続性、EQ、USB-C音声を高く評価。一方で標準音は低域と高域が強いドンシャリ傾向で、ANCは低域ノイズに弱く、マイク品質はかなり厳しい。音質調整前提なら強いが、日常用ANCヘッドホンとしてはSony/Bose/Sennheiserに劣るためA中位とした。",
     "pros": [
@@ -10714,7 +11033,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 88,
         "timbre": 91,
         "micPre": 72,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "ShurePlus PLAYのパラメトリックEQで低域の過剰な厚みと高域の刺激を整えると、音質重視ヘッドホンらしい見通しの良いバランスになります。USB-DAC利用時は高解像度再生の恩恵が大きい一方、アプリ設定の反映状態を確認してください。",
       "tips": [
@@ -10808,7 +11127,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 88,
       "timbre": 84,
       "micPre": 80,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Sonos Aceは、Sonos初のワイヤレスNCヘッドホンで、TV Audio SwapやDolby Atmos/ヘッドトラッキングなどホームシアター連携を強く打ち出したモデル。RTINGSでは非常に良い音響再現性、優れた左右一致、低歪み、卓越したノイズアイソレーション、快適性を評価。SoundGuysも装着感と機能性を評価しつつ、低域と高域の強調により長時間の音楽鑑賞では疲れやすいと指摘している。ANCと映画用途は強いが、音楽向けの純粋なバランスやEQ自由度ではSennheiser/Focal/B&W上位に譲るため、A中位として採点。",
     "pros": [
@@ -10838,7 +11157,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 88,
         "timbre": 89,
         "micPre": 80,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "SonosアプリのBass/Treble調整で低域と高域を少し抑えると、映画向けの迫力を残しながら音楽でも聴きやすくなります。本格的な多バンドEQではないため、補正幅は限定的です。",
       "tips": [
@@ -10932,7 +11251,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 88,
       "timbre": 91,
       "micPre": 84,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Mark Levinson No. 5909は、Harman傘下の高級ブランドらしく、Harmanターゲットに近い整ったチューニングと高級素材を組み合わせたワイヤレスNCヘッドホン。RTINGSでは周波数特性の整い方、低歪み、左右一致、強いANC、騒音下でも声を分離しやすいマイクを評価している。LDACとaptX Adaptiveを両方備え、USB-C/アナログ有線も使えるため接続面も強い。一方で価格は非常に高く、ANCオン時のノイズフロア、携帯性、アプリEQの簡素さ、Focal Bathysより低いコスパは明確な弱点。音質はワイヤレスANC上位だが、総合ではBathysより少し下のS下位に置く。",
     "pros": [
@@ -10962,7 +11281,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 88,
         "timbre": 94,
         "micPre": 84,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Mark Levinson HeadphonesアプリのBass Contourを使い、低域が多い場合はAttenuated寄りにすると、Harman寄りの整った中域と低歪みの良さがより出ます。細かい多バンドEQではないため、大きな補正より微調整向きです。",
       "tips": [
@@ -11056,7 +11375,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 88,
       "timbre": 89,
       "micPre": 80,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "DALI IO-12は、SMC磁気回路を使った50mmドライバー、レザー/アルミの高級な作り、USB-C/3.5mm有線、aptX Adaptiveを備える大型Hi-Fi系ワイヤレスNCヘッドホン。RTINGSでは非常に快適で高品質な作り、低歪み、暖色寄りだが良好な音、35時間級バッテリー、豊富な有線/無線接続を評価。TechRadarやTrusted Reviewsも音の広がり、細部、長い電池、質感を高く評価している。一方でANCはSony/Bose/Focalほど強くなく、ケースも本体も大きく、アプリや細かなEQがない。音質は高いが現代的な万能ANCヘッドホンとしては機能が少ないため、A上位に留める。",
     "pros": [
@@ -11086,7 +11405,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 88,
         "timbre": 91,
         "micPre": 80,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "本体のSound ModeをHi-Fi基準にし、低域の迫力が欲しい時だけBassモードを使うのが無難です。細かなアプリEQはないため、外部プレイヤー側EQを使う場合は低域を少し整理すると見通しが良くなります。",
       "tips": [
@@ -11180,7 +11499,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 84,
       "timbre": 80,
       "micPre": 76,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Bose QuietComfort Headphonesは、QC45系の快適な装着感と強いANCを継承した定番ワイヤレスNCヘッドホン。RTINGSでは卓越したノイズアイソレーション、快適で軽量な設計、26時間超の実測バッテリー、有線/無線対応、マルチポイント、アプリEQを評価している。SoundGuysもANCと装着感を高く評価する一方、標準音はサブベースがかなり強く、中域が埋もれやすいと指摘。QC Ultraほどの空間オーディオや上位感はないが、旅行・通勤用としては非常に強い。音質はEQ前提でA下位に置く。",
     "pros": [
@@ -11210,7 +11529,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 84,
         "timbre": 86,
         "micPre": 76,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Bose Musicアプリの3バンドEQでBassを下げると、過剰なサブベースが整理され、声や楽器の見通しが改善します。Trebleは曲によって少し下げると高域の違和感も減ります。",
       "tips": [
@@ -11304,7 +11623,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 82,
       "timbre": 78,
       "micPre": 76,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Sony WH-CH720Nは、低価格ながらANC、マルチポイント、SonyアプリEQ、DSEE、長時間バッテリーを備えた軽量ワイヤレスNCヘッドホン。RTINGSでは38時間超の実測バッテリー、快適性、マルチポイント、EQ、低い音漏れを評価する一方、ANCは低域ノイズに弱く、音は暖色寄りで高域が不安定、携帯性も折りたたみ不可で弱いと指摘している。SoundGuysも価格に対して機能と電池持ちは良いが、作りはプラスチック感が強く、ANCは上位機に及ばないと評価。音質・ANCは上位Sony/Boseとは明確に差があるためB上位、EQ後にA下位とした。",
     "pros": [
@@ -11334,7 +11653,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 82,
         "timbre": 85,
         "micPre": 76,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Sony Sound Connectの5バンドEQで低域を少し抑え、高域の刺さりを控えめに整えると、標準音よりかなり聴きやすくなります。Clear Bassは上げすぎない方が中域の見通しが保てます。",
       "tips": [
@@ -11428,7 +11747,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 84,
       "timbre": 84,
       "micPre": 78,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Marshall Monitor III ANCは、ANCオン70時間/オフ100時間という非常に長いバッテリーと、折りたたみ可能な堅牢デザインを主武器にしたワイヤレスNCヘッドホン。SoundGuysでは有線/無線対応、十分なANC、非常に長い電池、携帯ケースを評価。TechRadarやTom’s Guideも音質、快適性、コンパクトなケース、70時間級バッテリーを高く評価している。一方でANCはSony/Bose最上位ほど深くなく、標準音はMarshallらしいウォームで勢いのある方向。音質・ANCの絶対値より、電池と携帯性込みの実用Aクラスとして採点。",
     "pros": [
@@ -11458,7 +11777,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 84,
         "timbre": 88,
         "micPre": 78,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Marshall BluetoothアプリのEQで低域の厚みを少し整え、Soundstage機能を好みに合わせると、標準音より見通しと広がりが改善します。Bass Boostは曲によって低域が多くなりすぎるため控えめ推奨です。",
       "tips": [
@@ -11552,7 +11871,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 90,
       "timbre": 89,
       "micPre": 82,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Edifier STAX SPIRIT S5は、平面磁界ドライバー、Snapdragon Sound、aptX Lossless/Adaptive/HD、LDAC、LHDC、80時間級バッテリーを備えた音質特化ワイヤレスヘッドホン。TechRadarやWiredでは、細部の描写、広い音場、ダイナミクス、豊富なコーデック、ビルドを高く評価。headphonecheckも精密で詳細な音とUSB-C/3.5mm有線、EQ対応を評価している。一方でANCと外音取り込みがなく、347g級で、ラムスキン素材や高域の硬さは好みが分かれる。通勤用ANCではなく、静かな環境で高音質ワイヤレスを楽しむA上位機として採点。",
     "pros": [
@@ -11582,7 +11901,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 90,
         "timbre": 92,
         "micPre": 82,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "EDIFIER ConneXアプリのEQで高域の硬さを少し抑え、低域を好みに合わせて微調整すると、平面磁界型の解像度を保ったまま聴きやすくなります。屋外ノイズ対策ではなく、静かな環境での音質重視運用が向いています。",
       "tips": [
@@ -11676,7 +11995,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 86,
       "timbre": 88,
       "micPre": 82,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Cambridge Audio Melomania P100は、Class A/Bアンプ、40mm三層ドライバー、aptX Lossless/Adaptive、60時間ANC/100時間非ANCのバッテリーを備えた高コスパANCヘッドホン。Tom’s GuideやTechRadarでは音質、コーデック、長大な電池、ビルド、実用的なANCが高く評価されている。Trusted Reviewsも広く明瞭な音場、良好な通話品質、堅実なANCを評価。一方で重めで操作系に少し癖があり、ANCや外音取り込みはSony/Bose最上位ほど洗練されていない。価格を考えるとかなり強いA上位機だが、測定系データが少ないためSにはしない。",
     "pros": [
@@ -11706,7 +12025,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 86,
         "timbre": 91,
         "micPre": 82,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Melomania Connectの7バンドEQで低域と高域を少し整えると、P100の明瞭で広い音場を保ったまま、より自然なバランスになります。音量が控えめに感じる場合は再生側のゲインも確認してください。",
       "tips": [
@@ -11800,7 +12119,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 84,
       "timbre": 84,
       "micPre": 76,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Sennheiser ACCENTUM Plus Wirelessは、MOMENTUM 4より下位ながら、aptX Adaptive、マルチポイント、USB-C/3.5mm有線、タッチ操作、長時間バッテリー、アプリEQを備えた中価格ANCヘッドホン。RTINGSでは低歪み、滑らかな中高域、長い電池、接続の幅広さを評価しつつ、低域が強く、ANCはクラス最高ではなく、快適性とマイクは平凡とする。SoundGuysも価格に対する総合力は高いが、ANCとマイクは弱めと評価。MOMENTUM 4より音質/ANC/快適性は下げるが、価格を考えればA下位に届く。",
     "pros": [
@@ -11830,7 +12149,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 84,
         "timbre": 89,
         "micPre": 76,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "Smart ControlアプリのEQで低域を少し抑え、5〜6kHz付近の刺激感を好みに合わせると、標準音より整ったバランスになります。Bass Boostは低域が増えすぎるため、音質評価目的では控えめ推奨です。",
       "tips": [
@@ -11901,7 +12220,7 @@ window.LOCAL_AUDIO_DB = {
     "category": "パッシブスピーカー",
     "price": "¥330,000",
     "grade": "S",
-    "score": 94,
+    "score": 93,
     "metrics": {
       "build": 96,
       "value": 86,
@@ -11940,7 +12259,7 @@ window.LOCAL_AUDIO_DB = {
     "alts": [],
     "eq": {
       "gradeEq": "S",
-      "scoreEq": 96,
+      "scoreEq": 95,
       "soundEq": {
         "freqResponse": 98,
         "lowFreq": 87,
@@ -11965,10 +12284,10 @@ window.LOCAL_AUDIO_DB = {
     },
     "sub": {
       "gradeSub": "S",
-      "scoreSub": 98,
+      "scoreSub": 97,
       "soundSub": {
-        "freqResponse": 99,
-        "lowFreq": 98,
+        "freqResponse": 98,
+        "lowFreq": 97,
         "thdN": 95,
         "stepResponse": 96,
         "impulse": 96,
@@ -11977,7 +12296,7 @@ window.LOCAL_AUDIO_DB = {
         "channelSep": -1,
         "resolution": 97,
         "dynamicRange": 97,
-        "timbre": 98,
+        "timbre": 97,
         "micPre": -1,
         "outputPower": 90
       },
@@ -12043,7 +12362,11 @@ window.LOCAL_AUDIO_DB = {
     "maxSPL": null,
     "lineOutputImpedanceUnit": "ohm",
     "internalAmpPowerUnit": "W",
-    "maxSPLUnit": "dB SPL"
+    "maxSPLUnit": "dB SPL",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Scores were re-centered so 100 means a measured audibility-limit condition, 90 means ideal/practically transparent, and convenience-oriented outputPower is not treated as an audibility-limit achievement."
+    }
   },
   "elac debut reference dbr62": {
     "name": "ELAC Debut Reference DBR62",
@@ -13320,7 +13643,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 94,
         "timbre": 91,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 96
       },
       "diff": "サブウーファー併用で80Hz以下を分担すると、308P MkII本体のリミッター/低域歪み負担が減り、超低域と大音量余裕がさらに伸びます。",
       "tips": [
@@ -13391,7 +13714,7 @@ window.LOCAL_AUDIO_DB = {
     "category": "アクティブスピーカー",
     "price": "¥420,000",
     "grade": "S",
-    "score": 97,
+    "score": 96,
     "metrics": {
       "build": 95,
       "value": 80,
@@ -13414,7 +13737,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 97,
       "timbre": 98,
       "micPre": -1,
-      "outputPower": 100
+      "outputPower": 96
     },
     "summary": "Neumann KH 150は、6.5インチウーファーとDSP制御を備えた2ウェイ・アクティブモニター。公式仕様では39Hz〜21kHz(±3dB)、リニア位相補正、MA 1自動補正、強力な145W+100Wアンプを備え、KH 120 IIより低域拡張と最大音量の余裕が明確に大きい。ASRの測定レビューでも周波数特性、指向性、歪み、EQ適性が非常に高く評価される。価格は高いが、測定上は小〜中規模スタジオ用2ウェイの基準器に近い完成度。",
     "pros": [
@@ -13436,21 +13759,21 @@ window.LOCAL_AUDIO_DB = {
     ],
     "eq": {
       "gradeEq": "S",
-      "scoreEq": 99,
+      "scoreEq": 98,
       "soundEq": {
-        "freqResponse": 100,
+        "freqResponse": 99,
         "lowFreq": 92,
         "thdN": 96,
         "stepResponse": 98,
         "impulse": 99,
         "soundstage": 96,
-        "imaging": 100,
+        "imaging": 99,
         "channelSep": -1,
         "resolution": 98,
         "dynamicRange": 97,
-        "timbre": 100,
+        "timbre": 99,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 96
       },
       "diff": "MA 1でリスニング位置と低域モードを補正すると、KH 150本体の極めて平坦な素性をほぼそのまま部屋で使える状態に近づけられます。",
       "tips": [
@@ -13461,21 +13784,21 @@ window.LOCAL_AUDIO_DB = {
     },
     "sub": {
       "gradeSub": "S",
-      "scoreSub": 100,
+      "scoreSub": 98,
       "soundSub": {
-        "freqResponse": 100,
-        "lowFreq": 99,
+        "freqResponse": 99,
+        "lowFreq": 98,
         "thdN": 98,
         "stepResponse": 99,
         "impulse": 99,
         "soundstage": 97,
-        "imaging": 100,
+        "imaging": 99,
         "channelSep": -1,
         "resolution": 99,
-        "dynamicRange": 100,
-        "timbre": 100,
+        "dynamicRange": 98,
+        "timbre": 99,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 97
       },
       "diff": "KH 750 DSPなどで低域を分担しMA 1で統合すると、超低域拡張、低域歪み、最大音量余裕がさらに改善し、非常に完成度の高いフルレンジ基準システムになります。",
       "tips": [
@@ -13539,14 +13862,18 @@ window.LOCAL_AUDIO_DB = {
     "maxSPL": 118.7,
     "lineOutputImpedanceUnit": "ohm",
     "internalAmpPowerUnit": "W",
-    "maxSPLUnit": "dB SPL"
+    "maxSPLUnit": "dB SPL",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Scores were re-centered so 100 means a measured audibility-limit condition, 90 means ideal/practically transparent, and convenience-oriented outputPower is not treated as an audibility-limit achievement."
+    }
   },
   "genelec 8341a": {
     "name": "Genelec 8341A",
     "category": "アクティブスピーカー",
     "price": "¥760,000",
     "grade": "S",
-    "score": 97,
+    "score": 96,
     "metrics": {
       "build": 97,
       "value": 74,
@@ -13561,15 +13888,15 @@ window.LOCAL_AUDIO_DB = {
       "lowFreq": 91,
       "thdN": 96,
       "stepResponse": 98,
-      "impulse": 100,
+      "impulse": 99,
       "soundstage": 98,
-      "imaging": 100,
+      "imaging": 99,
       "channelSep": -1,
       "resolution": 98,
       "dynamicRange": 96,
       "timbre": 98,
       "micPre": -1,
-      "outputPower": 100
+      "outputPower": 96
     },
     "summary": "Genelec 8341Aは、The Onesシリーズの同軸3ウェイSAMモニター。公式仕様では45Hz〜20kHz(±1.5dB)、38Hz(-6dB)、短期最大110dB、250W+150W+150Wアンプ、GLM補正、同軸MDCドライバーを備える。ASRの測定レビューでも極めて滑らかな指向性と点音源的な定位が評価され、リスニング位置の自由度と音像精度は同価格帯でもトップクラス。一方で価格は非常に高く、超低域や大音量の余裕は8341A単体よりサブ併用や上位8351B/8361Aが有利。",
     "pros": [
@@ -13592,21 +13919,21 @@ window.LOCAL_AUDIO_DB = {
     ],
     "eq": {
       "gradeEq": "S",
-      "scoreEq": 99,
+      "scoreEq": 98,
       "soundEq": {
-        "freqResponse": 100,
+        "freqResponse": 99,
         "lowFreq": 92,
         "thdN": 96,
         "stepResponse": 99,
-        "impulse": 100,
+        "impulse": 99,
         "soundstage": 99,
-        "imaging": 100,
+        "imaging": 99,
         "channelSep": -1,
         "resolution": 99,
         "dynamicRange": 96,
-        "timbre": 100,
+        "timbre": 99,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 96
       },
       "diff": "GLMでリスニング位置と部屋の低域ピークを補正すると、同軸点音源の定位を保ったまま周波数バランスが非常に高い精度で整います。",
       "tips": [
@@ -13617,21 +13944,21 @@ window.LOCAL_AUDIO_DB = {
     },
     "sub": {
       "gradeSub": "S",
-      "scoreSub": 100,
+      "scoreSub": 98,
       "soundSub": {
-        "freqResponse": 100,
+        "freqResponse": 99,
         "lowFreq": 99,
         "thdN": 98,
         "stepResponse": 99,
-        "impulse": 100,
-        "soundstage": 100,
-        "imaging": 100,
+        "impulse": 99,
+        "soundstage": 99,
+        "imaging": 99,
         "channelSep": -1,
         "resolution": 99,
-        "dynamicRange": 100,
-        "timbre": 100,
+        "dynamicRange": 98,
+        "timbre": 99,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 97
       },
       "diff": "GenelecサブをGLMで統合すると、8341A本体の低域負担が減り、超低域、最大音量、低域歪みが改善。点音源的な定位を保ったままフルレンジ基準システムに近づきます。",
       "tips": [
@@ -13695,14 +14022,18 @@ window.LOCAL_AUDIO_DB = {
     "maxSPL": 110,
     "lineOutputImpedanceUnit": "ohm",
     "internalAmpPowerUnit": "W",
-    "maxSPLUnit": "dB SPL"
+    "maxSPLUnit": "dB SPL",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Scores were re-centered so 100 means a measured audibility-limit condition, 90 means ideal/practically transparent, and convenience-oriented outputPower is not treated as an audibility-limit achievement."
+    }
   },
   "genelec 8351b": {
     "name": "Genelec 8351B",
     "category": "アクティブスピーカー",
     "price": "¥900,000",
     "grade": "S",
-    "score": 98,
+    "score": 97,
     "metrics": {
       "build": 98,
       "value": 70,
@@ -13717,15 +14048,15 @@ window.LOCAL_AUDIO_DB = {
       "lowFreq": 95,
       "thdN": 97,
       "stepResponse": 98,
-      "impulse": 100,
+      "impulse": 99,
       "soundstage": 98,
-      "imaging": 100,
+      "imaging": 99,
       "channelSep": -1,
       "resolution": 99,
       "dynamicRange": 98,
       "timbre": 98,
       "micPre": -1,
-      "outputPower": 100
+      "outputPower": 97
     },
     "summary": "Genelec 8351Bは、The Onesシリーズの上位同軸3ウェイSAMモニター。公式仕様では38Hz〜20kHz(±1.5dB)、32Hz(-6dB)、短期最大113dB、250W+150W+150Wアンプ、GLM補正、MDC同軸ドライバーを備える。Spinorama/ASR由来のKlippel NFSデータでも低域拡張、滑らかな指向性、サブ併用時の高い予測スコアが確認できる。8341Aより大きく高価だが、低域と最大音量の余裕が増え、近〜中距離のメインモニターとしてさらに万能。",
     "pros": [
@@ -13748,21 +14079,21 @@ window.LOCAL_AUDIO_DB = {
     ],
     "eq": {
       "gradeEq": "S",
-      "scoreEq": 100,
+      "scoreEq": 98,
       "soundEq": {
-        "freqResponse": 100,
+        "freqResponse": 99,
         "lowFreq": 96,
         "thdN": 97,
         "stepResponse": 99,
-        "impulse": 100,
+        "impulse": 99,
         "soundstage": 99,
-        "imaging": 100,
+        "imaging": 99,
         "channelSep": -1,
-        "resolution": 100,
+        "resolution": 99,
         "dynamicRange": 98,
-        "timbre": 100,
+        "timbre": 99,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 97
       },
       "diff": "GLMで設置環境を補正すると、同軸点音源の定位と広いスイートスポットを保ちながら、低域モードと中低域の濁りを高精度に整えられます。",
       "tips": [
@@ -13773,21 +14104,21 @@ window.LOCAL_AUDIO_DB = {
     },
     "sub": {
       "gradeSub": "S",
-      "scoreSub": 100,
+      "scoreSub": 99,
       "soundSub": {
-        "freqResponse": 100,
-        "lowFreq": 100,
+        "freqResponse": 99,
+        "lowFreq": 99,
         "thdN": 99,
         "stepResponse": 99,
-        "impulse": 100,
-        "soundstage": 100,
-        "imaging": 100,
+        "impulse": 99,
+        "soundstage": 99,
+        "imaging": 99,
         "channelSep": -1,
-        "resolution": 100,
-        "dynamicRange": 100,
-        "timbre": 100,
+        "resolution": 99,
+        "dynamicRange": 99,
+        "timbre": 99,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 98
       },
       "diff": "GenelecサブをGLMで統合すると、32Hz以下の超低域と大音量時の余裕がさらに改善し、8351B本体の中低域負担も下がります。",
       "tips": [
@@ -13851,14 +14182,18 @@ window.LOCAL_AUDIO_DB = {
     "maxSPL": 113,
     "lineOutputImpedanceUnit": "ohm",
     "internalAmpPowerUnit": "W",
-    "maxSPLUnit": "dB SPL"
+    "maxSPLUnit": "dB SPL",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Scores were re-centered so 100 means a measured audibility-limit condition, 90 means ideal/practically transparent, and convenience-oriented outputPower is not treated as an audibility-limit achievement."
+    }
   },
   "genelec 8361a": {
     "name": "Genelec 8361A",
     "category": "アクティブスピーカー",
     "price": "¥1,350,000",
     "grade": "S",
-    "score": 99,
+    "score": 98,
     "metrics": {
       "build": 99,
       "value": 64,
@@ -13873,15 +14208,15 @@ window.LOCAL_AUDIO_DB = {
       "lowFreq": 97,
       "thdN": 98,
       "stepResponse": 98,
-      "impulse": 100,
+      "impulse": 99,
       "soundstage": 99,
-      "imaging": 100,
+      "imaging": 99,
       "channelSep": -1,
-      "resolution": 100,
-      "dynamicRange": 100,
+      "resolution": 99,
+      "dynamicRange": 99,
       "timbre": 98,
       "micPre": -1,
-      "outputPower": 100
+      "outputPower": 97
     },
     "summary": "Genelec 8361Aは、The Onesシリーズのフラグシップ同軸3ウェイSAMモニター。公式仕様では36Hz〜20kHz(±1.5dB)、30Hz(-6dB)、短期最大118dB、長期109dB、700W+150W+150Wアンプ、GLM補正を備える。SpinoramaのASR/Klippel NFSデータでも30Hz級の低域、良好な指向性、EQ/サブ併用時の高い予測スコアが確認できる。8351Bより低域と最大音量の余裕が大きく、単体でもほぼフルレンジ級。ただし非常に高価で重く、一般的なデスクトップ用途には過剰。",
     "pros": [
@@ -13903,21 +14238,21 @@ window.LOCAL_AUDIO_DB = {
     ],
     "eq": {
       "gradeEq": "S",
-      "scoreEq": 100,
+      "scoreEq": 99,
       "soundEq": {
-        "freqResponse": 100,
+        "freqResponse": 99,
         "lowFreq": 98,
         "thdN": 98,
         "stepResponse": 99,
-        "impulse": 100,
-        "soundstage": 100,
-        "imaging": 100,
+        "impulse": 99,
+        "soundstage": 99,
+        "imaging": 99,
         "channelSep": -1,
-        "resolution": 100,
-        "dynamicRange": 100,
-        "timbre": 100,
+        "resolution": 99,
+        "dynamicRange": 99,
+        "timbre": 99,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 97
       },
       "diff": "GLMで低域モードとリスニング位置を補正すると、8361Aの圧倒的なヘッドルームを保ったまま、周波数バランスと定位がほぼ基準器レベルに整います。",
       "tips": [
@@ -13928,21 +14263,21 @@ window.LOCAL_AUDIO_DB = {
     },
     "sub": {
       "gradeSub": "S",
-      "scoreSub": 100,
+      "scoreSub": 99,
       "soundSub": {
-        "freqResponse": 100,
-        "lowFreq": 100,
-        "thdN": 100,
+        "freqResponse": 99,
+        "lowFreq": 99,
+        "thdN": 99,
         "stepResponse": 99,
-        "impulse": 100,
-        "soundstage": 100,
-        "imaging": 100,
+        "impulse": 99,
+        "soundstage": 99,
+        "imaging": 99,
         "channelSep": -1,
-        "resolution": 100,
-        "dynamicRange": 100,
-        "timbre": 100,
+        "resolution": 99,
+        "dynamicRange": 99,
+        "timbre": 99,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 98
       },
       "diff": "大型GenelecサブやW371系と統合すると、20Hz級の超低域と大音量時の歪み余裕がさらに改善します。ただし通常の音楽制作では8361A単体でも十分以上です。",
       "tips": [
@@ -14006,14 +14341,18 @@ window.LOCAL_AUDIO_DB = {
     "maxSPL": 118,
     "lineOutputImpedanceUnit": "ohm",
     "internalAmpPowerUnit": "W",
-    "maxSPLUnit": "dB SPL"
+    "maxSPLUnit": "dB SPL",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Scores were re-centered so 100 means a measured audibility-limit condition, 90 means ideal/practically transparent, and convenience-oriented outputPower is not treated as an audibility-limit achievement."
+    }
   },
   "neumann kh 310 a": {
     "name": "Neumann KH 310 A",
     "category": "アクティブスピーカー",
     "price": "¥650,000",
     "grade": "S",
-    "score": 96,
+    "score": 95,
     "metrics": {
       "build": 96,
       "value": 73,
@@ -14036,7 +14375,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 96,
       "timbre": 97,
       "micPre": -1,
-      "outputPower": 100
+      "outputPower": 95
     },
     "summary": "Neumann KH 310 Aは、8.25インチウーファー、3インチミッド、1インチツイーターを備えた密閉型3ウェイ・アクティブモニター。公式仕様では34Hz〜21kHz(±3dB)、36Hz〜20kHz(±2dB)、100Hz〜10kHzで±1.1dBのリニアリティ、最大116.3dB SPL(半空間/3% THD)、50〜100Hzの低域SPL 106.8dBを示す。Spinorama/ASR測定でも非常に高い平坦性と低域拡張が確認できる。KH 150のような内蔵DSP/MA 1補正はないが、密閉3ウェイの低歪みと時間応答、翻訳性の高さは今でも基準級。",
     "pros": [
@@ -14059,7 +14398,7 @@ window.LOCAL_AUDIO_DB = {
     ],
     "eq": {
       "gradeEq": "S",
-      "scoreEq": 98,
+      "scoreEq": 97,
       "soundEq": {
         "freqResponse": 99,
         "lowFreq": 95,
@@ -14073,7 +14412,7 @@ window.LOCAL_AUDIO_DB = {
         "dynamicRange": 96,
         "timbre": 99,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 95
       },
       "diff": "外部DSPやルームEQで低域モードと設置由来の中低域を補正すると、KH 310 A本体の高いリニアリティと低歪みを部屋の中でも活かしやすくなります。",
       "tips": [
@@ -14084,10 +14423,10 @@ window.LOCAL_AUDIO_DB = {
     },
     "sub": {
       "gradeSub": "S",
-      "scoreSub": 99,
+      "scoreSub": 98,
       "soundSub": {
-        "freqResponse": 100,
-        "lowFreq": 99,
+        "freqResponse": 99,
+        "lowFreq": 98,
         "thdN": 98,
         "stepResponse": 98,
         "impulse": 97,
@@ -14095,10 +14434,10 @@ window.LOCAL_AUDIO_DB = {
         "imaging": 98,
         "channelSep": -1,
         "resolution": 99,
-        "dynamicRange": 99,
+        "dynamicRange": 98,
         "timbre": 99,
         "micPre": -1,
-        "outputPower": 100
+        "outputPower": 96
       },
       "diff": "高品質なサブを70〜80Hz前後で統合すると、KH 310 Aの低域負担がさらに下がり、30Hz以下の超低域と大音量時の余裕が改善します。",
       "tips": [
@@ -14162,7 +14501,11 @@ window.LOCAL_AUDIO_DB = {
     "maxSPL": 116.3,
     "lineOutputImpedanceUnit": "ohm",
     "internalAmpPowerUnit": "W",
-    "maxSPLUnit": "dB SPL"
+    "maxSPLUnit": "dB SPL",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Scores were re-centered so 100 means a measured audibility-limit condition, 90 means ideal/practically transparent, and convenience-oriented outputPower is not treated as an audibility-limit achievement."
+    }
   },
   "topping pa5 ii": {
     "impedance": null,
@@ -14254,10 +14597,10 @@ window.LOCAL_AUDIO_DB = {
       ]
     },
     "image": {
-      "url": "https://www.manuals.ca/thumbs/products/l/2115841-topping-pa5-ii.webp",
-      "alt": "Topping PA5 II power amplifier",
-      "sourceUrl": "https://www.manuals.ca/topping/pa5-ii/manual",
-      "credit": "Manuals.ca product image"
+      "url": "https://www.topping.store/cdn/shop/files/PA5II-05.jpg?v=1746590861&width=1200",
+      "alt": "TOPPING PA5 II power amplifier",
+      "sourceUrl": "https://www.topping.store/products/topping-pa5-ii-fully-balanced-power-amplifier",
+      "credit": "TOPPING official product image"
     }
   },
   "fosi audio v3 mono": {
@@ -14496,7 +14839,7 @@ window.LOCAL_AUDIO_DB = {
       "dynamicRange": 99,
       "timbre": -1,
       "micPre": -1,
-      "outputPower": 100
+      "outputPower": 98
     },
     "summary": "Purifi 1ET9040BAを使った高出力モノブロック。375W/8Ω、750W/4Ω級で、低能率スピーカーや大音量再生でも圧倒的なヘッドルームを確保できる。",
     "pros": [
@@ -14665,7 +15008,7 @@ window.LOCAL_AUDIO_DB = {
     "category": "インイヤーモニター",
     "price": "約¥150,000",
     "grade": "S",
-    "score": 95,
+    "score": 92,
     "metrics": {
       "build": 90,
       "value": 78,
@@ -14676,21 +15019,21 @@ window.LOCAL_AUDIO_DB = {
     "freq": "サブベース重視・ニュートラル中域",
     "target": "ハイエンドIEMで低域・中域・解像度を高水準に揃えたい層",
     "sound": {
-      "freqResponse": 95,
-      "lowFreq": 96,
-      "thdN": 95,
-      "stepResponse": 95,
-      "impulse": 94,
-      "soundstage": 91,
-      "imaging": 94,
+      "freqResponse": 94,
+      "lowFreq": 95,
+      "thdN": 93,
+      "stepResponse": 93,
+      "impulse": 92,
+      "soundstage": 89,
+      "imaging": 91,
       "channelSep": 92,
-      "resolution": 96,
-      "dynamicRange": 92,
-      "timbre": 91,
+      "resolution": 92,
+      "dynamicRange": 90,
+      "timbre": 90,
       "micPre": -1,
       "outputPower": -1
     },
-    "summary": "Monarch系の第3世代フラッグシップ級IEM。強いサブベース、フラット寄りの中域、EST高域の空気感を合わせた完成度が高く、価格帯の基準機として扱いやすい。",
+    "summary": "THIEAUDIO Monarch MKIII is scored as a strong high-end IEM with favorable response tuning and technical performance, but perceived air, resolution, and stage are not direct hearing-limit measurements. Those fields are capped unless backed by strict audibility-threshold data.",
     "pros": [
       "非常に高い解像度",
       "深いサブベース",
@@ -14714,7 +15057,7 @@ window.LOCAL_AUDIO_DB = {
         "第三者レビュー",
         "IEMカテゴリ比較"
       ],
-      "note": "公式20Ω/99dB仕様とRTINGS/TechPowerUp等のレビュー傾向から、DB内IEM上位の総合性能として評価。",
+      "note": "Official impedance/sensitivity plus third-party measurements/reviews support a high IEM score, but review-derived air/resolution/stage claims do not justify 95+ or hearing-limit-adjacent values. Total score corrected to 92.",
       "sources": [
         {
           "label": "THIEAUDIO Monarch MKIII specs",
@@ -14731,7 +15074,8 @@ window.LOCAL_AUDIO_DB = {
           "type": "third-party review",
           "url": "https://www.techpowerup.com/review/thieaudio-monarch-mkiii-in-ear-monitors/"
         }
-      ]
+      ],
+      "scorePolicy": "Measurement-first. Subjective impressions are excluded from scoring; review-derived spatial/detail claims are capped below the hearing-limit tier."
     },
     "image": {
       "url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/files/mm3-triangle-content-2-min.jpg?v=1687888908",
@@ -14830,10 +15174,10 @@ window.LOCAL_AUDIO_DB = {
       ]
     },
     "image": {
-      "url": "https://www.westoneaudio.eu/cdn/shop/files/Etymotic_ER4XR_in-ear_monitors_-1_compact.jpg?v=1752073177",
-      "alt": "Etymotic ER4XR IEM",
+      "url": "https://cdn.shopify.com/s/files/1/0602/1713/1140/files/Etymotic_ER4XR_in-ear_monitors_-1.jpg?v=1752073177",
+      "alt": "Etymotic ER4XR in-ear monitor",
       "sourceUrl": "https://www.westoneaudio.eu/products/er4xr",
-      "credit": "Westone Audio product image"
+      "credit": "Westone Audio / Etymotic product image"
     }
   },
   "7hz timeless": {
@@ -14926,7 +15270,7 @@ window.LOCAL_AUDIO_DB = {
       ]
     },
     "image": {
-      "url": "https://www.linsoul.com/cdn/shop/products/7HZTimeless-2_3d709844-2bea-4125-938e-61febf3e320f.jpg?v=1635258287&width=1946",
+      "url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/products/7HZTimeless-2_3d709844-2bea-4125-938e-61febf3e320f.jpg?v=1635258287",
       "alt": "7Hz Timeless IEM",
       "sourceUrl": "https://www.linsoul.com/products/7hz-timeless",
       "credit": "Linsoul product image"
@@ -14958,7 +15302,7 @@ window.LOCAL_AUDIO_DB = {
     "category": "インイヤーモニター",
     "price": "約¥99,000",
     "grade": "S",
-    "score": 94,
+    "score": 91,
     "metrics": {
       "build": 92,
       "value": 82,
@@ -14969,21 +15313,21 @@ window.LOCAL_AUDIO_DB = {
     "freq": "U字寄り・深い低域と明瞭な高域",
     "target": "小型で装着性の良い高級シングルDD IEMを求めるユーザー",
     "sound": {
-      "freqResponse": 92,
-      "lowFreq": 94,
-      "thdN": 94,
-      "stepResponse": 94,
-      "impulse": 92,
-      "soundstage": 88,
-      "imaging": 92,
+      "freqResponse": 91,
+      "lowFreq": 93,
+      "thdN": 93,
+      "stepResponse": 93,
+      "impulse": 91,
+      "soundstage": 87,
+      "imaging": 90,
       "channelSep": 89,
-      "resolution": 94,
-      "dynamicRange": 90,
-      "timbre": 91,
+      "resolution": 91,
+      "dynamicRange": 89,
+      "timbre": 90,
       "micPre": -1,
       "outputPower": -1
     },
-    "summary": "7mm TrueResponseドライバーを使った高級有線IEM。IE 900ほど分析寄りに振り切らず、低域の迫力、明瞭さ、自然な一体感のバランスが非常に良い。高域は録音やイヤーピースで刺激的に感じる場合があるが、総合的な完成度はかなり高い。",
+    "summary": "Sennheiser IE 600 is scored from official impedance/sensitivity/THD information and third-party frequency-response impressions. Subjective claims about naturalness, impact, or cohesion are excluded from the numerical score.",
     "pros": [
       "小型で装着性が高い",
       "低歪みで解像度が高い",
@@ -15009,7 +15353,7 @@ window.LOCAL_AUDIO_DB = {
         "複数の第三者レビュー",
         "既存DB内のIE 900/IER-M9との相対比較"
       ],
-      "note": "公式の18Ω/118dB at 1Vrms、THD <0.06%を基準に、Headfonics等のレビュー傾向を反映。IE 900より少し低く、IER-M9付近の総合力として採点。",
+      "note": "Recalibrated because the earlier 94 leaned too much on review impressions. Official 18 ohm / 118 dB at 1 Vrms / THD spec and third-party response behavior support a strong score, but not a near-ideal or hearing-limit score.",
       "sources": [
         {
           "label": "Sennheiser IE 600 specs",
@@ -15026,7 +15370,8 @@ window.LOCAL_AUDIO_DB = {
           "type": "third-party review",
           "url": "https://www.soundguys.com/sennheiser-ie-600-review-87998/"
         }
-      ]
+      ],
+      "scorePolicy": "Measurement-first. Subjective impressions are excluded from scoring; review-derived spatial/detail claims are capped below the hearing-limit tier."
     },
     "image": {
       "url": "https://jp.sennheiser-hearing.com/cdn/shop/files/ie600.webp?v=1756301066",
@@ -15782,7 +16127,7 @@ window.LOCAL_AUDIO_DB = {
     "category": "インイヤーモニター",
     "price": "約¥220,000",
     "grade": "S",
-    "score": 94,
+    "score": 91,
     "metrics": {
       "build": 95,
       "value": 76,
@@ -15794,20 +16139,20 @@ window.LOCAL_AUDIO_DB = {
     "target": "装着性よりも最高峰の空間表現と低域品質を重視するユーザー",
     "sound": {
       "freqResponse": 91,
-      "lowFreq": 97,
+      "lowFreq": 94,
       "thdN": 94,
       "stepResponse": 93,
       "impulse": 92,
-      "soundstage": 95,
-      "imaging": 94,
+      "soundstage": 91,
+      "imaging": 90,
       "channelSep": 90,
-      "resolution": 95,
-      "dynamicRange": 92,
-      "timbre": 91,
+      "resolution": 92,
+      "dynamicRange": 90,
+      "timbre": 89,
       "micPre": -1,
       "outputPower": -1
     },
-    "summary": "ソニーSignature Seriesのフラッグシップ有線IEM。深く質の高い低域、広い音場、非常に高い解像感が魅力。筐体が大きく重いため装着性は人を選ぶが、ハマる耳ならトップ級の表現力を持つ。",
+    "summary": "Sony IER-Z1R has excellent bass extension and premium construction, but fit dependence and review-derived spatial/detail claims prevent near-hearing-limit scoring.",
     "pros": [
       "低域の質と伸びが非常に高い",
       "IEMとしては音場が広い",
@@ -15833,7 +16178,7 @@ window.LOCAL_AUDIO_DB = {
         "第三者レビュー",
         "既存DB内ハイエンドIEMとの相対比較"
       ],
-      "note": "公式40Ω/103dB/mW、3Hz-100kHz仕様とHeadfonics等の広い音場・低域評価を反映。装着性は大きく減点。",
+      "note": "Recalibrated to measurement-first policy. Review-derived soundstage, imaging, and perceived resolution are capped below the hearing-limit tier unless a direct audibility-threshold measurement exists.",
       "sources": [
         {
           "label": "Sony IER-Z1R specs",
@@ -15850,7 +16195,8 @@ window.LOCAL_AUDIO_DB = {
           "type": "third-party review",
           "url": "https://headfonics.com/sony-ier-z1r-review/"
         }
-      ]
+      ],
+      "scorePolicy": "Measurement-first. Subjective review impressions and brand reputation are not used as score evidence. Values near 100 require measured/spec evidence tied to an audibility threshold; 110 requires measurement-limit evidence."
     },
     "image": {
       "url": "https://www.sony.jp/products/picture/IER-Z1R_01.jpg",
@@ -16194,7 +16540,7 @@ window.LOCAL_AUDIO_DB = {
     "category": "インイヤーモニター",
     "price": "約¥330,000",
     "grade": "S",
-    "score": 95,
+    "score": 92,
     "metrics": {
       "build": 94,
       "value": 74,
@@ -16207,19 +16553,19 @@ window.LOCAL_AUDIO_DB = {
     "sound": {
       "freqResponse": 94,
       "lowFreq": 92,
-      "thdN": 96,
-      "stepResponse": 96,
-      "impulse": 95,
+      "thdN": 94,
+      "stepResponse": 94,
+      "impulse": 93,
       "soundstage": 93,
-      "imaging": 96,
+      "imaging": 92,
       "channelSep": 91,
-      "resolution": 96,
+      "resolution": 93,
       "dynamicRange": 91,
-      "timbre": 94,
+      "timbre": 92,
       "micPre": -1,
       "outputPower": -1
     },
-    "summary": "12BA構成にtia、apex、LIDを組み合わせた64 Audioの代表的な上位IEM。BA型としては低域の力感が強く、解像度、レイヤリング、定位の安定感はトップクラス。価格は非常に高いが、ハイエンドIEMの基準として価値がある。",
+    "summary": "64 Audio U12t is a very strong multi-BA IEM, but review-derived technicalities are not treated as hearing-limit evidence. Frequency response, distortion tendency, fit sensitivity, and source interaction carry the score.",
     "pros": [
       "解像度とレイヤリングがトップ級",
       "LIDによりソース相性が安定しやすい",
@@ -16246,7 +16592,7 @@ window.LOCAL_AUDIO_DB = {
         "Headphones.com/Crinacle系評価傾向",
         "既存DB内ハイエンドIEM比較"
       ],
-      "note": "公式12.6Ω/108dB/mW、LID/apex/tia構成を反映。Monarch MKIIIと同格帯、IER-Z1Rより装着・ソース相性面を高く評価。",
+      "note": "Recalibrated to measurement-first policy. Review-derived soundstage, imaging, and perceived resolution are capped below the hearing-limit tier unless a direct audibility-threshold measurement exists.",
       "sources": [
         {
           "label": "64 Audio U12t specs",
@@ -16263,7 +16609,8 @@ window.LOCAL_AUDIO_DB = {
           "type": "third-party retailer/review context",
           "url": "https://headphones.com/products/64-audio-u12t-universal-fit-earphone"
         }
-      ]
+      ],
+      "scorePolicy": "Measurement-first. Subjective review impressions and brand reputation are not used as score evidence. Values near 100 require measured/spec evidence tied to an audibility threshold; 110 requires measurement-limit evidence."
     },
     "image": {
       "url": "https://www.64audio.com/cdn/shop/files/U12t_Universal_In-Ear_Monitors_UIEM_64_Audio_1200x1200.jpg?v=1738949980",
@@ -17580,9 +17927,9 @@ window.LOCAL_AUDIO_DB = {
       ]
     },
     "image": {
-      "url": "https://audient.com/wp-content/uploads/2024/11/Meet-EVO4.svg",
+      "url": "https://audient.com/wp-content/uploads/2024/11/DSC03644-1.jpg",
       "alt": "Audient EVO 4 audio interface",
-      "sourceUrl": "https://audient.com/products/audio-interfaces/evo-4/overview/",
+      "sourceUrl": "https://audient.com/products/audio-interfaces/evo-4/",
       "credit": "Audient official product image"
     }
   },
@@ -19443,6 +19790,2076 @@ window.LOCAL_AUDIO_DB = {
       "alt": "Shure MVX2U digital audio interface",
       "sourceUrl": "https://www.shure.com/en-US/products/accessories/mvx2u_xlr_usb_interface",
       "credit": "Shure official product image"
+    }
+  },
+  "adam audio t7v": {
+    "name": "ADAM Audio T7V",
+    "category": "アクティブスピーカー",
+    "price": "約¥75,000",
+    "grade": "A",
+    "score": 90,
+    "metrics": {
+      "build": 83,
+      "value": 93,
+      "specs": 88,
+      "comfort": 78,
+      "features": 82
+    },
+    "freq": "U-ART/HPSウェーブガイド搭載・7インチ近距離モニター",
+    "target": "低予算でも広いスイートスポット、明瞭な高域、T5Vより深い低域と音量余裕を求めるDTM/制作層",
+    "sound": {
+      "freqResponse": 88,
+      "lowFreq": 88,
+      "thdN": 86,
+      "stepResponse": 86,
+      "impulse": 88,
+      "soundstage": 89,
+      "imaging": 90,
+      "channelSep": -1,
+      "resolution": 89,
+      "dynamicRange": 88,
+      "timbre": 88,
+      "micPre": -1,
+      "outputPower": 97
+    },
+    "summary": "ADAM Audio T7Vは、7インチウーファーとU-ARTツイーター/HPSウェーブガイドを組み合わせた低価格帯の定番アクティブモニター。公式仕様では39Hz〜25kHz(-6dB)、最大SPL 110dB/ペア、50W+20Wアンプ、HF/LFシェルフを備える。T5Vより低域と音量余裕があり、JBL 308P MkIIやKali LP-6 V2と並ぶ高コスパ帯。高域の明瞭さと広いスイートスポットが強みだが、リアポートと明るめの音調は設置と部屋の影響を受けやすい。",
+    "pros": [
+      "T5Vより深い低域と最大音圧の余裕",
+      "U-ARTツイーターによる明瞭で伸びる高域",
+      "HPSウェーブガイドでスイートスポットが広い"
+    ],
+    "cons": [
+      "リアポートのため壁際設置では低域管理が必要",
+      "高域が明るく感じる環境がある",
+      "Neumann/Kali IN系ほどの測定上の滑らかさや点音源性はない"
+    ],
+    "alts": [
+      "ADAM Audio T5V",
+      "Kali Audio LP-6 V2",
+      "JBL 308P MkII"
+    ],
+    "eq": {
+      "gradeEq": "A",
+      "scoreEq": 92,
+      "soundEq": {
+        "freqResponse": 92,
+        "lowFreq": 88,
+        "thdN": 86,
+        "stepResponse": 86,
+        "impulse": 88,
+        "soundstage": 90,
+        "imaging": 91,
+        "channelSep": -1,
+        "resolution": 90,
+        "dynamicRange": 88,
+        "timbre": 91,
+        "micPre": -1,
+        "outputPower": 97
+      },
+      "diff": "背面HF/LFシェルフとルームEQで、壁際の低域膨らみや高域の明るさを整えると、T7Vの広いスイートスポットと解像感を保ったままフラット寄りにできます。",
+      "tips": [
+        "壁から距離を取り、リアポートの低域を測定で確認する",
+        "高域が強い場合はHF Shelfを-2dBにする",
+        "100Hz前後の部屋鳴りは軽くカットする"
+      ]
+    },
+    "sub": {
+      "gradeSub": "S",
+      "scoreSub": 94,
+      "soundSub": {
+        "freqResponse": 94,
+        "lowFreq": 97,
+        "thdN": 90,
+        "stepResponse": 88,
+        "impulse": 88,
+        "soundstage": 91,
+        "imaging": 91,
+        "channelSep": -1,
+        "resolution": 91,
+        "dynamicRange": 92,
+        "timbre": 92,
+        "micPre": -1,
+        "outputPower": 98
+      },
+      "diff": "T10Sなどのサブを80Hz前後で足すと、T7V本体の低域負担が減り、低域拡張と中域の余裕がさらに伸びます。",
+      "tips": [
+        "T10Sなどと80Hz前後でクロス",
+        "サブの位相/ディレイを測定で合わせる",
+        "本体LF Shelfとサブレベルを同時に調整する"
+      ]
+    },
+    "evidence": {
+      "confidence": {
+        "level": "medium-high",
+        "score": 0.87
+      },
+      "basis": [
+        "メーカー公式仕様/測定図",
+        "第三者測定レビュー",
+        "既存アクティブモニターとの相対比較"
+      ],
+      "note": "ADAM公式仕様で7インチウーファー、U-ARTツイーター、HPSウェーブガイド、50W+20W PWMアンプ、39Hz〜25kHz(-6dB)、THD>80Hz 0.5%、最大SPL 110dB/ペア、2.6kHzクロス、XLR/RCA、HF/LFシェルフを確認。公式ページにはSound & RecordingのAnselm Goertzによる推奨コメントと測定レビューPDFが掲載され、T5V同様に低歪み/広いスイートスポット傾向を持つ。Klippel NFS級の独立データは乏しいため信頼度は0.87。T5Vより低域/最大SPLを上げ、JBL 308P MkIIと同格だがAMT系高域解像と奥行きをやや高く、Kali IN-5/IN-8 V2の点音源性よりは少し下として素点90、EQ後92、サブ併用94とした。",
+      "sources": [
+        {
+          "label": "ADAM Audio T7V official specs",
+          "type": "manufacturer specs",
+          "url": "https://www.adam-audio.com/en/t-series/t7v/"
+        },
+        {
+          "label": "ADAM Audio T7V Sound & Recording review PDF",
+          "type": "third-party measurement review",
+          "url": "https://www.adam-audio.com/en/t-series/t7v/"
+        },
+        {
+          "label": "Sound On Sound ADAM T7V review",
+          "type": "third-party review",
+          "url": "https://www.soundonsound.com/reviews/adam-t7v"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://www.adam-audio.com/content/uploads/2023/04/adam-audio-t7v-studio-monitor-featured-image.png",
+      "alt": "ADAM Audio T7V studio monitor",
+      "sourceUrl": "https://www.adam-audio.com/en/t-series/t7v/",
+      "credit": "ADAM Audio official product image"
+    },
+    "internalAmpPower": 70,
+    "maxSPL": 110,
+    "specSource": "https://www.adam-audio.com/en/t-series/t7v/",
+    "specNotes": "Official specs list 50 W woofer amp, 20 W tweeter amp, 39 Hz-25 kHz (-6 dB), THD >80 Hz 0.5%, and max SPL >=110 dB per pair at 1 m.",
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "sensitivityUnit": "dB/2.83V/1m",
+    "requiredPowerUnit": "W",
+    "ampPowerUnit": "W",
+    "headphonePowerUnit": "mW",
+    "outputImpedanceUnit": "ohm",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL"
+  },
+  "kali audio in-8 v2": {
+    "name": "Kali Audio IN-8 V2",
+    "category": "アクティブスピーカー",
+    "price": "約¥150,000",
+    "grade": "S",
+    "score": 93,
+    "metrics": {
+      "build": 85,
+      "value": 95,
+      "specs": 93,
+      "comfort": 78,
+      "features": 88
+    },
+    "freq": "8インチ3ウェイ同軸・高コスパ近/中距離モニター",
+    "target": "低価格で大型3ウェイ同軸の定位、深い低域、広い音場を求める制作/リスニング層",
+    "sound": {
+      "freqResponse": 90,
+      "lowFreq": 91,
+      "thdN": 90,
+      "stepResponse": 91,
+      "impulse": 93,
+      "soundstage": 93,
+      "imaging": 95,
+      "channelSep": -1,
+      "resolution": 91,
+      "dynamicRange": 91,
+      "timbre": 90,
+      "micPre": -1,
+      "outputPower": 97
+    },
+    "summary": "Kali Audio IN-8 V2は、8インチウーファーと4インチ同軸ミッド/1インチツイーターを組み合わせた3ウェイ・アクティブモニター。Erin’s Audio CornerのKlippel NFS測定では、前面ポート、DIP補正、低ノイズ化、深い低域、非常に強い定位/音場が確認される。IN-5より低域と中距離余裕が大きく、価格を考えるとかなり強い。ただしオン軸は完全フラットではなく、Kali推奨通り10〜20度オフ軸で使う前提。96dB/1mを超えるあたりからDSPリミッターが効くため、遠距離爆音用途は上位機に譲る。",
+    "pros": [
+      "8インチ3ウェイ同軸による優れた定位と音場",
+      "50Hz級まで自然に伸びる低域",
+      "前面ポートとDIP補正で設置自由度が高い"
+    ],
+    "cons": [
+      "オン軸をそのままEQしすぎると音色を崩しやすい",
+      "高音量ではDSPリミッターが効く",
+      "筐体が大きく、狭い机では設置しにくい"
+    ],
+    "alts": [
+      "Kali Audio IN-5",
+      "Kali Audio LP-6 V2",
+      "Neumann KH 120 II"
+    ],
+    "eq": {
+      "gradeEq": "S",
+      "scoreEq": 95,
+      "soundEq": {
+        "freqResponse": 94,
+        "lowFreq": 91,
+        "thdN": 90,
+        "stepResponse": 91,
+        "impulse": 93,
+        "soundstage": 94,
+        "imaging": 95,
+        "channelSep": -1,
+        "resolution": 92,
+        "dynamicRange": 91,
+        "timbre": 93,
+        "micPre": -1,
+        "outputPower": 97
+      },
+      "diff": "Kali推奨の10〜20度オフ軸設置を前提に、4.5kHz付近を1〜2dBほど抑え、100〜200Hzの部屋/共振感を軽く整えると、定位と低域を保ったまま自然になります。",
+      "tips": [
+        "10〜20度ほどオフ軸で試聴する",
+        "4.5kHz付近の強さは1〜2dB程度のカットに留める",
+        "背面DIPで壁/デスク補正を先に合わせる"
+      ]
+    },
+    "sub": {
+      "gradeSub": "S",
+      "scoreSub": 96,
+      "soundSub": {
+        "freqResponse": 95,
+        "lowFreq": 98,
+        "thdN": 92,
+        "stepResponse": 92,
+        "impulse": 93,
+        "soundstage": 95,
+        "imaging": 95,
+        "channelSep": -1,
+        "resolution": 93,
+        "dynamicRange": 94,
+        "timbre": 94,
+        "micPre": -1,
+        "outputPower": 99
+      },
+      "diff": "WS-6.2/WS-12などを追加して80Hz前後で分担すると、IN-8 V2の低域負担とリミッター動作が減り、大きめの部屋でも余裕が増します。",
+      "tips": [
+        "80Hz前後でサブとクロス",
+        "位相/ディレイを測定で合わせる",
+        "中距離以上や大音量ではサブで本体負担を下げる"
+      ]
+    },
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.93
+      },
+      "basis": [
+        "Klippel NFS/Spinorama測定",
+        "メーカー公式マニュアル/仕様",
+        "既存アクティブモニターとの相対比較"
+      ],
+      "note": "Erin’s Audio CornerはIN-8 V2をKlippel NFSで測定し、CTA-2034/Spinorama、指向性、歪み、瞬間/長期圧縮、境界補正を掲載。Erinは前面ポートとDIP補正の設置自由度、深く自然な低域、ほぼ存在しないヒス、Excellent valueを評価。一方、Kali推奨の10度前後オフ軸運用、4〜5kHz付近の刺激、100〜200Hzの共振感、96dB/1m以上でDSPリミッターが効く点を注意としている。公式/販売店仕様では3ウェイ、160W、8インチLF/4インチMF/1インチHF、45Hz〜21kHz(±3dB)、37Hz〜25kHz(-10dB)、入力XLR/TRS/RCAを確認。IN-5より低域/音量/中距離余裕を上げ、Neumann/Genelec上位よりDSP補正/リニアリティ/最大音圧で少し下として素点93、EQ後95、サブ併用96とした。",
+      "sources": [
+        {
+          "label": "Erin’s Audio Corner Kali IN-8 V2 review",
+          "type": "third-party Klippel NFS review",
+          "url": "https://www.erinsaudiocorner.com/loudspeakers/kali_in-8v2/"
+        },
+        {
+          "label": "Kali IN-5/IN-8 V2 user guide",
+          "type": "manufacturer manual",
+          "url": "https://www.kaliaudio.com/s/Kali-Audio-IN5-and-IN8-v2-Studio-Monitor-Speaker-Most-Recent-Latest-Users-Manual-Users-Guide-Novembe.pdf"
+        },
+        {
+          "label": "B&H Kali Audio IN-8 V2 specs",
+          "type": "retailer/specification reference",
+          "url": "https://www.bhphotovideo.com/c/product/1639817-REG/kali_audio_in_8_v2_3_way_coaxial.html"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://media.sweetwater.com/m/products/image/b67991ff13Y15s7xLrR7n9If8OUC1687LV1UGL0q.jpg?quality=82&width=1080&height=1080&fit=bounds&canvas=1080%2C1080&ha=b67991ff1395d8fb",
+      "alt": "Kali Audio IN-8 V2 studio monitor",
+      "sourceUrl": "https://www.sweetwater.com/store/detail/IN8v2--kali-audio-in-8-v2-8-inch-powered-studio-monitor",
+      "credit": "Sweetwater product image"
+    },
+    "internalAmpPower": 160,
+    "maxSPL": 117,
+    "specSource": "https://www.kaliaudio.com/s/Kali-Audio-IN5-and-IN8-v2-Studio-Monitor-Speaker-Most-Recent-Latest-Users-Manual-Users-Guide-Novembe.pdf",
+    "specNotes": "Official/retailer specs list 160 W total power, 45 Hz-21 kHz +/-3 dB, 37 Hz-25 kHz -10 dB, and 117 dB max SPL. Erin’s compression data shows DSP limiting above roughly 96 dB at 1 m, so practical dynamic score is conservative.",
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "sensitivityUnit": "dB/2.83V/1m",
+    "requiredPowerUnit": "W",
+    "ampPowerUnit": "W",
+    "headphonePowerUnit": "mW",
+    "outputImpedanceUnit": "ohm",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL"
+  },
+  "ik multimedia iloud precision mtm mkii": {
+    "name": "IK Multimedia iLoud Precision MTM MKII",
+    "category": "アクティブスピーカー",
+    "price": "約¥300,000/ペア",
+    "grade": "S",
+    "score": 93,
+    "metrics": {
+      "build": 90,
+      "value": 87,
+      "specs": 95,
+      "comfort": 78,
+      "features": 98
+    },
+    "freq": "2x5インチMTM・ARC X補正・45Hz-22.5kHz ±1dB・37Hz(-4dB)",
+    "target": "近〜中距離で、部屋補正込みの正確なモニタリングと高いSPL余裕を重視する制作環境",
+    "sound": {
+      "freqResponse": 94,
+      "lowFreq": 91,
+      "thdN": 92,
+      "stepResponse": 94,
+      "impulse": 94,
+      "soundstage": 93,
+      "imaging": 94,
+      "channelSep": -1,
+      "resolution": 93,
+      "dynamicRange": 93,
+      "timbre": 94,
+      "micPre": -1,
+      "outputPower": 98
+    },
+    "summary": "IK Multimedia iLoud Precision MTM MKIIは、2基の5インチウーファーと1.5インチ・グラフェン強化テキスタイルドームを使うMTM構成のDSPアクティブモニター。公式仕様では45Hz〜22.5kHz ±1dB、37Hz(-4dB)、105.5dB連続/117dBピーク、位相0/+20°以内(150Hz以上)、6次リニアフェーズクロス、ARC Xルーム補正を備える。Neumann/Genelec級ほど独立測定データは厚くないため測定限界扱いにはしないが、仕様上の帯域精度、位相制御、補正機能、出力余裕は非常に強い。",
+    "pros": [
+      "公式45Hz〜22.5kHz ±1dBで帯域精度が高い",
+      "37Hz(-4dB)まで伸び、単体でも低域が深い",
+      "ARC X内蔵で部屋補正とリモート制御に対応",
+      "MTM構成とリニアフェーズDSPで定位と時間応答を重視",
+      "105.5dB連続/117dBピークで近〜中距離なら余裕が大きい"
+    ],
+    "cons": [
+      "第三者のKlippel NFS/Spinorama公開測定はNeumann/Genelecほど豊富ではない",
+      "MTM構成なので縦方向のリスニング位置管理が重要",
+      "ARC Xを活かすには測定と設置調整が必要",
+      "サイズと価格は小型デスク用途としては大きめ"
+    ],
+    "alts": [
+      "Kali Audio IN-8 V2",
+      "Neumann KH 120 II",
+      "Neumann KH 150",
+      "Genelec 8341A"
+    ],
+    "eq": {
+      "gradeEq": "S",
+      "scoreEq": 95,
+      "soundEq": {
+        "freqResponse": 96,
+        "lowFreq": 92,
+        "thdN": 92,
+        "stepResponse": 95,
+        "impulse": 95,
+        "soundstage": 94,
+        "imaging": 95,
+        "channelSep": -1,
+        "resolution": 94,
+        "dynamicRange": 93,
+        "timbre": 96,
+        "micPre": -1,
+        "outputPower": 98
+      },
+      "diff": "ARC Xでリスニング位置を測定し、低域の部屋モードとデスク反射を補正すると、公式仕様に近いフラットさへ寄せやすくなります。まずARC Xと背面/ソフト側のLF・Desk・Mid・HF補正を合わせるのが前提です。",
+      "tips": [
+        "ARC Xで実測補正を行う",
+        "耳の高さをツイーター軸付近に合わせる",
+        "縦方向の角度を固定してMTMのローブを避ける",
+        "壁際ではLF/Desk補正を先に合わせる"
+      ]
+    },
+    "sub": {
+      "gradeSub": "S",
+      "scoreSub": 96,
+      "soundSub": {
+        "freqResponse": 97,
+        "lowFreq": 98,
+        "thdN": 94,
+        "stepResponse": 95,
+        "impulse": 95,
+        "soundstage": 94,
+        "imaging": 95,
+        "channelSep": -1,
+        "resolution": 94,
+        "dynamicRange": 96,
+        "timbre": 96,
+        "micPre": -1,
+        "outputPower": 99
+      },
+      "diff": "iLoud SubやKH 750 DSP級のサブを80Hz前後で統合すると、MTM本体の低域負担が減り、37Hz以下の超低域と大音量時の余裕が伸びます。位相・ディレイ・クロスは必ず測定で合わせます。",
+      "tips": [
+        "70〜80Hz前後でクロス",
+        "ARC Xまたは測定ソフトで位相/ディレイを合わせる",
+        "低域SPLが必要な部屋ではサブ併用が有利"
+      ]
+    },
+    "evidence": {
+      "confidence": {
+        "level": "medium-high",
+        "score": 0.86
+      },
+      "basis": [
+        "IK Multimedia official specifications",
+        "Sound On Sound iLoud Precision MTM review context",
+        "Retailer specification cross-check",
+        "Existing DB active monitor relative calibration"
+      ],
+      "note": "IK Multimedia公式仕様で、2x5インチウーファー、1.5インチグラフェン強化ツイーター、175W RMS、96kHz DSP、45Hz〜22.5kHz ±1dB、37Hz(-4dB)、位相0/+20°以内(150Hz以上)、105.5dB連続/117dBピーク、119dB半空間ピーク、6次リニアフェーズクロス、ARC X内蔵、ユニット間±0.5dBを確認。Sound On Soundの旧Precision MTMレビューではDSPによる時間領域補正、位相制御、X-MONITOR/ARC系の実用性が確認できる。MKII固有の独立NFS/Spinorama測定はまだ薄いため、公式値だけで96点以上にはせず、Kali IN-8 V2より補正/位相/低域を上、KH 120 IIより独立測定信頼性を少し下、KH 150/Genelec Onesより測定限界から遠い位置として素点93、ARC X後95、サブ併用96にした。",
+      "scorePolicy": "Measurement/spec-first. Frequency response tolerance, low-frequency extension, phase behavior, SPL, distortion/power specs, ARC X correction, and known monitor geometry are counted. Subjective praise is excluded.",
+      "sources": [
+        {
+          "label": "IK Multimedia iLoud Precision MKII official specs",
+          "type": "manufacturer specs",
+          "url": "https://www.ikmultimedia.com/products/iloudprecision/index.php?p=specs"
+        },
+        {
+          "label": "IK Multimedia iLoud Precision MKII product page",
+          "type": "manufacturer product page",
+          "url": "https://www.ikmultimedia.com/products/iloudprecision/"
+        },
+        {
+          "label": "Sound On Sound iLoud Precision MTM review",
+          "type": "third-party review/measurements context",
+          "url": "https://www.soundonsound.com/reviews/ik-multimedia-iloud-precision-mtm"
+        },
+        {
+          "label": "Thomann iLoud Precision MTM MKII listing/specs",
+          "type": "retailer specs",
+          "url": "https://www.thomannmusic.com/ik_multimedia_iloud_precision_mtm_mkii.htm"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_62/624973/20894151_800.jpg",
+      "alt": "IK Multimedia iLoud Precision MTM MKII studio monitor",
+      "sourceUrl": "https://www.thomannmusic.com/ik_multimedia_iloud_precision_mtm_mkii.htm",
+      "credit": "Thomann product image"
+    },
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "outputImpedance": null,
+    "sensitivityUnit": "dB SPL",
+    "requiredPowerUnit": "W",
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "specNotes": "Active DSP monitor. Official sensitivity is input sensitivity: -4 dBu for 93 dB SPL. External amplifier matching is not applicable. MaxSPL stores free-field peak SPL; continuous long-term SPL is 105.5 dB at 1 m.",
+    "specSource": "https://www.ikmultimedia.com/products/iloudprecision/index.php?p=specs",
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedance": null,
+    "internalAmpPower": 175,
+    "maxSPL": 117,
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Score is high due to tight official tolerance, phase control, ARC X correction, and SPL headroom, but it is capped below Neumann/Genelec top tiers until independent NFS/Spinorama-style MKII measurements are available."
+    }
+  },
+  "kali audio lp-8 v2": {
+    "name": "Kali Audio LP-8 V2",
+    "category": "アクティブスピーカー",
+    "price": "約¥90,000",
+    "grade": "A",
+    "score": 90,
+    "metrics": {
+      "build": 82,
+      "value": 96,
+      "specs": 90,
+      "comfort": 76,
+      "features": 83
+    },
+    "freq": "8インチ2ウェイ・高出力・深い低域の近中距離モニター",
+    "target": "低価格帯でサブなしでも低域と音量余裕が欲しい制作/リスニング環境",
+    "sound": {
+      "freqResponse": 88,
+      "lowFreq": 91,
+      "thdN": 85,
+      "stepResponse": 86,
+      "impulse": 87,
+      "soundstage": 86,
+      "imaging": 89,
+      "channelSep": -1,
+      "resolution": 86,
+      "dynamicRange": 91,
+      "timbre": 87,
+      "micPre": -1,
+      "outputPower": 98
+    },
+    "summary": "Kali Audio LP-8 V2は、8インチウーファーと1インチソフトドームを組み合わせた2ウェイ・アクティブモニター。公式仕様では45Hz〜21kHz(±3dB)、37Hz〜25kHz(-10dB)、100W内蔵アンプ、最大117dB SPLを備える。Erin’s Audio CornerのKlippel NFS測定では、LP-6 V2に近い素直な傾向に加え、100Hz以下のダイナミックレンジと低域余裕が上がっている。一方で500Hz〜1kHz付近にやや癖があり、オン軸の整い方はLP-6 V2やIN-8 V2ほど綺麗ではない。大きめの部屋や少し離れた距離で、低域と音量余裕を安価に確保したい場合に強い。",
+    "pros": [
+      "8インチらしい低域拡張と音量余裕",
+      "価格に対してKlippel測定上の性能が高い",
+      "前面ポートとDIPスイッチ補正で設置しやすい"
+    ],
+    "cons": [
+      "500Hz〜1kHz付近の共振感/中域の癖が少しある",
+      "LP-6 V2より筐体が大きく近距離デスクでは置きにくい",
+      "高級モニターほどのリニアリティや低歪みではない"
+    ],
+    "alts": [
+      "Kali Audio LP-6 V2",
+      "Kali Audio IN-8 V2",
+      "ADAM Audio T7V",
+      "JBL 308P MkII"
+    ],
+    "eq": {
+      "gradeEq": "A",
+      "scoreEq": 92,
+      "soundEq": {
+        "freqResponse": 92,
+        "lowFreq": 91,
+        "thdN": 85,
+        "stepResponse": 86,
+        "impulse": 87,
+        "soundstage": 87,
+        "imaging": 90,
+        "channelSep": -1,
+        "resolution": 87,
+        "dynamicRange": 91,
+        "timbre": 91,
+        "micPre": -1,
+        "outputPower": 98
+      },
+      "diff": "600Hz付近を約-1.5dB抑え、部屋と設置に合わせて背面DIPスイッチを調整すると、中域の厚み/箱鳴り感が軽くなり、LP-8 V2の低域余裕を保ったまま自然さが上がります。",
+      "tips": [
+        "600Hz付近を軽くカット",
+        "背面DIPスイッチで壁/机の影響を補正",
+        "高域は大きく触りすぎない"
+      ]
+    },
+    "sub": {
+      "gradeSub": "S",
+      "scoreSub": 94,
+      "soundSub": {
+        "freqResponse": 94,
+        "lowFreq": 98,
+        "thdN": 89,
+        "stepResponse": 88,
+        "impulse": 88,
+        "soundstage": 88,
+        "imaging": 91,
+        "channelSep": -1,
+        "resolution": 88,
+        "dynamicRange": 94,
+        "timbre": 92,
+        "micPre": -1,
+        "outputPower": 99
+      },
+      "diff": "サブウーファーを80Hz前後で足すと、LP-8 V2本体の低域リミッター負担が減り、大きめの音量でも低域の余裕と中域の透明度が上がります。",
+      "tips": [
+        "80Hz前後でクロス",
+        "位相とディレイを測定で合わせる",
+        "LP-8側の低域負担を下げる"
+      ]
+    },
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.91
+      },
+      "basis": [
+        "Klippel NFS/Spinorama測定",
+        "メーカー公式マニュアル仕様",
+        "既存のLP-6 V2、IN-8 V2、T7V、JBL 308P MkIIとの相対比較"
+      ],
+      "note": "Erin’s Audio CornerのNFS測定では、LP-8 V2はLP-6 V2より100Hz以下のダイナミックレンジに1〜3dBほど余裕があり、低域-3dB点も約39Hzと深い。一方、500Hz〜1kHz付近の中域共振感とオン軸ディップがあり、音色特性は控えめにした。公式/販売店仕様では100W、45Hz〜21kHz(±3dB)、37Hz〜25kHz(-10dB)、117dB SPLを確認。総合ではLP-6 V2より低域/音量余裕を上げ、IN-8 V2より定位/同軸性/総合リニアリティを下げてA上位に配置した。",
+      "sources": [
+        {
+          "label": "Erin’s Audio Corner Kali LP-8v2 review",
+          "type": "third-party Klippel NFS review",
+          "url": "https://www.erinsaudiocorner.com/loudspeakers/kali_lp-8v2/"
+        },
+        {
+          "label": "Kali Audio LP-6/LP-8 user manual",
+          "type": "manufacturer manual",
+          "url": "https://www.kaliaudio.com/s/LP-68-Users-Manual.pdf"
+        },
+        {
+          "label": "Sweetwater Kali Audio LP-8 V2 specs",
+          "type": "retailer/specification reference",
+          "url": "https://www.sweetwater.com/store/detail/LP8v2--kali-audio-lp-8-8-inch-powered-studio-monitor-black"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://media.sweetwater.com/m/products/image/f646a8c951mwydPGWYnx7bZSJQrJaipN8WZUj5Qj.jpg?quality=82&width=1080&height=1080&fit=bounds&canvas=1080%2C1080&ha=f646a8c951ba271f",
+      "alt": "Kali Audio LP-8 V2 studio monitor",
+      "sourceUrl": "https://www.sweetwater.com/store/detail/LP8v2--kali-audio-lp-8-8-inch-powered-studio-monitor-black",
+      "credit": "Sweetwater product image"
+    },
+    "internalAmpPower": 100,
+    "maxSPL": 117,
+    "specSource": "https://www.kaliaudio.com/s/LP-68-Users-Manual.pdf",
+    "specNotes": "Official manual/Sweetwater specs list 60 W LF + 40 W HF continuous amplification, 45 Hz-21 kHz +/-3 dB, 37 Hz-25 kHz -10 dB, and 117 dB max SPL. Erin’s compression measurements show practical DSP limiting above roughly 96 dB at 1 m, so dynamic scoring is strong but conservative.",
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "sensitivityUnit": "dB/2.83V/1m",
+    "requiredPowerUnit": "W",
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL"
+  },
+  "adam audio d3v": {
+    "name": "ADAM Audio D3V",
+    "category": "アクティブスピーカー",
+    "price": "約¥45,000",
+    "grade": "A",
+    "score": 88,
+    "metrics": {
+      "build": 86,
+      "value": 94,
+      "specs": 87,
+      "comfort": 92,
+      "features": 92
+    },
+    "freq": "3.5インチ・USB-C対応の小型デスクトップモニター",
+    "target": "机上の超近距離で、コンパクトさと測定上の整ったバランスを優先したい層",
+    "sound": {
+      "freqResponse": 89,
+      "lowFreq": 82,
+      "thdN": 84,
+      "stepResponse": 86,
+      "impulse": 87,
+      "soundstage": 85,
+      "imaging": 87,
+      "channelSep": -1,
+      "resolution": 86,
+      "dynamicRange": 82,
+      "timbre": 88,
+      "micPre": -1,
+      "outputPower": 86
+    },
+    "summary": "ADAM Audio D3Vは、3.5インチウーファー、D-ART AMTツイーター、左右のパッシブラジエーターを組み合わせた小型デスクトップモニター。公式仕様では48Hz〜22.6kHz(-3dB)、45Hz〜23.2kHz(-6dB)、USB-C入力、TRS入力、DSPルーム補正、ペア合計200W RMSアンプを備える。ADAMが公開している測定レポート上は、このサイズとしては周波数特性と低域拡張がかなり優秀。ただし低域の最大SPLは50〜100Hzで大きく制限され、部屋を鳴らすモニターではなく、机上の近距離用として評価するのが正しい。",
+    "pros": [
+      "小型デスクトップ機として周波数特性が整っている",
+      "USB-C入力とDSP補正があり、机上運用しやすい",
+      "サイズを考えると45Hz付近まで伸びる低域"
+    ],
+    "cons": [
+      "低域SPLとダイナミックレンジは物理サイズなりに制限される",
+      "本格的な中距離モニター用途ではT5V/T7Vに余裕で劣る",
+      "初期ファーム周辺の低音量挙動は購入時に更新確認が必要"
+    ],
+    "alts": [
+      "ADAM Audio T5V",
+      "IK Multimedia iLoud Micro Monitor",
+      "Kali Audio LP-6 V2"
+    ],
+    "eq": {
+      "gradeEq": "A",
+      "scoreEq": 90,
+      "soundEq": {
+        "freqResponse": 92,
+        "lowFreq": 82,
+        "thdN": 84,
+        "stepResponse": 86,
+        "impulse": 87,
+        "soundstage": 86,
+        "imaging": 88,
+        "channelSep": -1,
+        "resolution": 87,
+        "dynamicRange": 82,
+        "timbre": 91,
+        "micPre": -1,
+        "outputPower": 86
+      },
+      "diff": "背面のPosition/Desk/Room Acoustics補正を机と壁距離に合わせると、机上反射と低域の膨らみを抑えやすく、近距離ではかなりニュートラルに寄せられます。",
+      "tips": [
+        "机上反射が強い場合はDesk補正を使う",
+        "壁際ではPosition補正で低域を下げる",
+        "低音量時は最新ファームウェアを確認する"
+      ]
+    },
+    "sub": {
+      "gradeSub": "A",
+      "scoreSub": 93,
+      "soundSub": {
+        "freqResponse": 94,
+        "lowFreq": 96,
+        "thdN": 88,
+        "stepResponse": 87,
+        "impulse": 88,
+        "soundstage": 87,
+        "imaging": 89,
+        "channelSep": -1,
+        "resolution": 88,
+        "dynamicRange": 88,
+        "timbre": 92,
+        "micPre": -1,
+        "outputPower": 90
+      },
+      "diff": "小型ゆえに低域SPLが弱点なので、サブウーファーへ80〜100Hz付近で逃がすと低域歪みとリミッター負担が減り、D3V本体の中高域の見通しも良くなります。",
+      "tips": [
+        "80〜100Hz付近でクロス",
+        "机上設置では位相と距離を丁寧に合わせる",
+        "低域はサブ側に任せてD3Vの負担を下げる"
+      ]
+    },
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.9
+      },
+      "basis": [
+        "メーカー公式仕様",
+        "メーカー公開測定レポート",
+        "第三者レビューによる実用確認",
+        "既存DBのT5V/T7V/Kali LP-6 V2との相対比較"
+      ],
+      "note": "ADAM公式はD3Vの-3dB/-6dB周波数特性、最大SPL、低域側の最大SPL制約、DSP補正、アンプ出力を公開している。公開測定レポートで小型機としては優秀なレスポンスを確認できる一方、50〜100Hzの最大SPLは80dB RMS/84dB Peak程度で、聴覚限界級の低域再生や中距離大音量用途ではない。測定優先で周波数特性と机上補正を高く、低域SPL/圧縮を控えめに評価した。",
+      "sources": [
+        {
+          "label": "ADAM Audio D3V official specs",
+          "type": "manufacturer specs",
+          "url": "https://www.adam-audio.com/en/desktop/d3v/"
+        },
+        {
+          "label": "ADAM Audio D3V measurement report",
+          "type": "manufacturer measurement report",
+          "url": "https://www.adam-audio.com/content/uploads/2024/10/adam-audio-d3v-desktop-monitor-measurement-report-english.pdf"
+        },
+        {
+          "label": "Sound On Sound ADAM Audio D3V review",
+          "type": "third-party review",
+          "url": "https://www.soundonsound.com/reviews/adam-audio-d3v"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://www.adam-audio.com/content/uploads/2024/09/adam-audio-d3v-desktop-monitor-featured-image-1500x1000-1.png",
+      "alt": "ADAM Audio D3V desktop monitor pair",
+      "sourceUrl": "https://www.adam-audio.com/en/desktop/d3v/",
+      "credit": "ADAM Audio official product image"
+    },
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": 200,
+    "maxSPL": 98,
+    "sensitivityUnit": "dB/2.83V/1m",
+    "requiredPowerUnit": "W",
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specSource": "https://www.adam-audio.com/en/desktop/d3v/",
+    "specNotes": "Official specs list 200 W RMS total system amplification, 48 Hz-22.6 kHz -3 dB, 45 Hz-23.2 kHz -6 dB, and 98 dB max peak SPL full range. Bass-only max SPL is much lower, so low-frequency dynamic scoring is conservative.",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "100 is reserved for measured audibility-limit behavior. D3V is strong for size but bass SPL/limiters keep it below audibility-limit scoring."
+    }
+  },
+  "kef r700": {
+    "name": "KEF R700",
+    "category": "パッシブスピーカー",
+    "price": "中古 約¥180,000〜300,000",
+    "grade": "A",
+    "score": 91,
+    "metrics": {
+      "build": 90,
+      "value": 86,
+      "specs": 90,
+      "comfort": 70,
+      "features": 68
+    },
+    "freq": "旧Rシリーズの3ウェイ・フロアスタンディングスピーカー",
+    "target": "広い部屋で、滑らかなUni-Q定位とフロア型の低域スケールを求める層",
+    "sound": {
+      "freqResponse": 92,
+      "lowFreq": 90,
+      "thdN": 90,
+      "stepResponse": 93,
+      "impulse": 94,
+      "soundstage": 93,
+      "imaging": 96,
+      "channelSep": -1,
+      "resolution": 92,
+      "dynamicRange": 92,
+      "timbre": 92,
+      "micPre": -1,
+      "outputPower": 84
+    },
+    "summary": "KEF R700は、Uni-Q同軸ミッド/ツイーターと2基の6.5インチウーファーを組み合わせた旧Rシリーズのフロア型パッシブスピーカー。Stereophile測定では、公称89dBに対して実測感度は約87dB、最小インピーダンスは約3.3Ωだが位相は比較的穏やか。300Hz以上の30度平均レスポンスはかなりフラットで、横方向指向性も滑らか、ステップ応答とCSDも良好。現代のR MetaほどのMAT由来の共振/歪み制御はないが、低域スケールと定位の安定感は今でも強い。",
+    "pros": [
+      "Stereophile測定でフラットな中高域と滑らかな指向性",
+      "Uni-Qらしい安定した定位",
+      "フロア型らしい低域スケール"
+    ],
+    "cons": [
+      "最小3.2Ω級なのでアンプの駆動力は必要",
+      "現行Meta世代ほどの共振/歪み制御ではない",
+      "中古中心で状態差が大きい"
+    ],
+    "alts": [
+      "KEF R3 Meta",
+      "KEF LS50 Meta",
+      "Focal Aria 906",
+      "ELAC Debut Reference DBR62"
+    ],
+    "eq": {
+      "gradeEq": "A",
+      "scoreEq": 93,
+      "soundEq": {
+        "freqResponse": 95,
+        "lowFreq": 90,
+        "thdN": 90,
+        "stepResponse": 93,
+        "impulse": 94,
+        "soundstage": 94,
+        "imaging": 96,
+        "channelSep": -1,
+        "resolution": 93,
+        "dynamicRange": 92,
+        "timbre": 94,
+        "micPre": -1,
+        "outputPower": 84
+      },
+      "diff": "部屋の低域モードと、最上部のやや控えめな高域バランスを軽く補正すると、フロア型のスケールを保ったまま現代的なニュートラルさに近づきます。",
+      "tips": [
+        "低域は部屋測定で補正",
+        "高域は大きく持ち上げず微調整",
+        "3〜4Ω負荷に強いアンプを使う"
+      ]
+    },
+    "sub": {
+      "gradeSub": "A",
+      "scoreSub": 95,
+      "soundSub": {
+        "freqResponse": 96,
+        "lowFreq": 97,
+        "thdN": 93,
+        "stepResponse": 94,
+        "impulse": 94,
+        "soundstage": 95,
+        "imaging": 96,
+        "channelSep": -1,
+        "resolution": 94,
+        "dynamicRange": 95,
+        "timbre": 95,
+        "micPre": -1,
+        "outputPower": 90
+      },
+      "diff": "サブウーファーを追加して低域を部屋ごと整えると、R700本体の低域負担が減り、フロア型の量感を保ちながら超低域と大音量余裕が改善します。",
+      "tips": [
+        "60〜80Hz付近でクロス",
+        "位相と低域モードを測定で合わせる",
+        "R700単体の低域ピークを補正する"
+      ]
+    },
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.9
+      },
+      "basis": [
+        "Stereophile実測",
+        "メーカー/レビュー掲載仕様",
+        "既存DBのKEF R3 Meta/LS50 Metaとの相対比較"
+      ],
+      "note": "Stereophile測定では、R700は実測感度87dB(B)/2.83V/m、最小インピーダンス約3.3Ω、300Hz以上の30度平均レスポンスが非常にフラット、横方向指向性が滑らか、CSDもクリーンと評価されている。一方で最上部の高域はやや控えめで、旧Rシリーズのため現代のR Metaほどの共振吸収/歪み制御は期待しない。測定上は優秀だが聴覚限界級ではなく、R3 Metaより少し下、LS50 Metaより低域とスケールで上の位置に置いた。",
+      "sources": [
+        {
+          "label": "Stereophile KEF R700 specifications",
+          "type": "specification reference",
+          "url": "https://www.stereophile.com/content/kef-r700-loudspeaker-specifications"
+        },
+        {
+          "label": "Stereophile KEF R700 measurements",
+          "type": "third-party measurement",
+          "url": "https://www.stereophile.com/content/kef-r700-loudspeaker-measurements"
+        },
+        {
+          "label": "KEF R Series manual",
+          "type": "manufacturer manual",
+          "url": "https://assets.kef.com/uploads/files/en/series_pdf/R_Manual_V33_20110921_ol.pdf"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://www.stereophile.com/images/914kef.2250.jpg",
+      "alt": "KEF R700 floorstanding speaker",
+      "sourceUrl": "https://www.stereophile.com/content/kef-r700-loudspeaker",
+      "credit": "Stereophile product image"
+    },
+    "impedance": 8,
+    "sensitivity": 87,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "dB/2.83V/1m",
+    "requiredPowerUnit": "W",
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specSource": "https://www.stereophile.com/content/kef-r700-loudspeaker-measurements",
+    "specNotes": "Stereophile measured sensitivity at 87 dB(B)/2.83V/m and minimum impedance around 3.3 ohm. KEF specifies 8 ohm nominal / 3.2 ohm minimum and 25-200 W recommended amplification.",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "100 is reserved for measured audibility-limit behavior. R700 has excellent measurements for its generation, but room/amp dependency and pre-Meta driver behavior keep it below audibility-limit scoring."
+    }
+  },
+  "svs pb-1000 pro": {
+    "name": "SVS PB-1000 Pro",
+    "category": "アクティブサブウーファー",
+    "price": "約¥130,000",
+    "grade": "A",
+    "score": 94,
+    "metrics": {
+      "build": 88,
+      "value": 96,
+      "specs": 94,
+      "comfort": -1,
+      "features": 96
+    },
+    "freq": "17Hz対応・12インチバスレフ型サブウーファー",
+    "target": "映画と音楽の両方で20Hz級の低域と高いコスパを求める層",
+    "sound": {
+      "freqResponse": 96,
+      "lowFreq": 97,
+      "thdN": 89,
+      "stepResponse": 88,
+      "impulse": 87,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": -1,
+      "resolution": -1,
+      "dynamicRange": 96,
+      "timbre": -1,
+      "micPre": -1,
+      "outputPower": -1
+    },
+    "summary": "SVS PB-1000 Proは、12インチドライバー、325W RMS/820W+ピークのSledgeアンプ、デュアルポート、スマホアプリによる3バンドPEQを備えた定番バスレフ型サブウーファー。公式仕様では17〜260Hz(±3dB)で、AudioholicsのCEA-2010測定でも価格に対して非常に高い20〜80Hz出力が確認されている。SB-1000 Proより筐体は大きいが、20Hz付近の出力余裕は明確に上。音楽用のタイトさだけなら密閉型にも利点があるが、映画/ゲーム/広めの部屋を含めた低域性能では強い。",
+    "pros": [
+      "20Hz級まで届く深い低域",
+      "AudioholicsのCEA-2010測定で価格以上の出力",
+      "スマホアプリでPEQ/位相/ポート設定を調整できる"
+    ],
+    "cons": [
+      "SB-1000 Proより大きく設置場所を選ぶ",
+      "密閉型ほどのタイトさや小型性はない",
+      "部屋モード対策をしないと低域が暴れやすい"
+    ],
+    "alts": [
+      "SVS SB-1000 Pro",
+      "KEF KC62",
+      "Genelec 7040A"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.9
+      },
+      "basis": [
+        "メーカー公式仕様",
+        "Audioholics CEA-2010測定",
+        "既存DB内のSB-1000 Pro/KC62/7040Aとの相対比較"
+      ],
+      "note": "SVS公式は17〜260Hz(±3dB)、12インチドライバー、325W RMS/820W+ピーク、デュアルポート、3バンドPEQ対応アプリを公開。AudioholicsはPB-1000 Pro/SB-1000 Proを測定し、PB-1000 Proは価格帯に対して非常に高いCEA-2010出力、20Hz級の実用低域、50Hz以上ではPB-2000 Pro級に近い中低域出力を示すと評価している。SB-1000 Proより低域出力と映画向け余裕を高く、密閉型の制動感は少し下げ、総合94にした。",
+      "sources": [
+        {
+          "label": "SVS PB-1000 Pro official specs",
+          "type": "manufacturer specs",
+          "url": "https://www.svsound.com/products/pb-1000-pro-subwoofer"
+        },
+        {
+          "label": "Audioholics SVS PB-1000 Pro and SB-1000 Pro review",
+          "type": "third-party CEA-2010 measurement review",
+          "url": "https://www.audioholics.com/subwoofer-reviews/svs-pb-1000-pro-sb-1000-pro"
+        },
+        {
+          "label": "SpeakerRanking PB-1000 Pro CEA-2010 summary",
+          "type": "measurement summary",
+          "url": "https://www.speakerranking.com/subwoofer/speakers/SVS-PB-1000-PRO/"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0921/3560/products/pb-1000-pro-ba_1_x800.png?v=1627580473",
+      "alt": "SVS PB-1000 Pro subwoofer",
+      "sourceUrl": "https://www.svsound.com/products/pb-1000-pro-subwoofer",
+      "credit": "SVS official product image"
+    },
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": 325,
+    "maxSPL": null,
+    "sensitivityUnit": "dB/2.83V/1m",
+    "requiredPowerUnit": "W",
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specSource": "https://www.svsound.com/products/pb-1000-pro-subwoofer",
+    "specNotes": "Official specs list 17-260 Hz +/-3 dB in standard mode, 19-260 Hz +/-3 dB sealed mode, 12-inch driver, 325 W RMS / 820+ W peak amplifier, dual 2.5-inch ports, and app PEQ. Audioholics CEA-2010 data is used for relative dynamic headroom scoring.",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Subwoofer score is measurement-first. 100 is reserved for measured audibility-limit behavior; PB-1000 Pro is very strong for price but still room/placement/output dependent."
+    }
+  },
+  "svs pb-2000 pro": {
+    "name": "SVS PB-2000 Pro",
+    "category": "アクティブサブウーファー",
+    "price": "約¥220,000",
+    "grade": "S",
+    "score": 96,
+    "metrics": {
+      "build": 90,
+      "value": 92,
+      "specs": 96,
+      "comfort": -1,
+      "features": 96
+    },
+    "freq": "16Hz対応・12インチ高出力バスレフ型サブウーファー",
+    "target": "中〜大きめの部屋で、20Hz級の低域と映画/音楽両対応の余裕を求める層",
+    "sound": {
+      "freqResponse": 98,
+      "lowFreq": 99,
+      "thdN": 92,
+      "stepResponse": 88,
+      "impulse": 87,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": -1,
+      "resolution": -1,
+      "dynamicRange": 98,
+      "timbre": -1,
+      "micPre": -1,
+      "outputPower": -1
+    },
+    "summary": "SVS PB-2000 Proは、12インチ高エクスカーションドライバー、550W RMS/1500W+ピークのSledge STA-550Dアンプ、デュアルポート、スマホアプリのPEQを備えたバスレフ型サブウーファー。公式仕様では16〜290Hz(±3dB)で、AudioholicsのCEA-2010測定でも20Hz台から中低域まで強い出力が確認されている。PB-1000 Proより明確にヘッドルームがあり、広めの部屋や映画用途で有利。一方で筐体は大きく、密閉型のSB系ほどの小型性や制動感はない。",
+    "pros": [
+      "16Hzまで届く深い低域",
+      "AudioholicsのCEA-2010測定で高い出力余裕",
+      "アプリPEQで部屋モードを補正しやすい"
+    ],
+    "cons": [
+      "かなり大きく設置場所を選ぶ",
+      "密閉型ほどのタイトさや小型性はない",
+      "性能を活かすには測定と低域補正がほぼ必須"
+    ],
+    "alts": [
+      "SVS PB-1000 Pro",
+      "SVS SB-1000 Pro",
+      "KEF KC62"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.9
+      },
+      "basis": [
+        "メーカー公式仕様",
+        "Audioholics CEA-2010測定",
+        "既存DB内のPB-1000 Pro/SB-1000 Pro/KC62との相対比較"
+      ],
+      "note": "SVS公式は16〜290Hz(±3dB)、12インチドライバー、550W RMS/1500W+ピーク、デュアルポート、アプリPEQを公開。AudioholicsのPB-2000 Pro測定では、旧PB-2000より31.5Hz以上で平均約3dB向上し、特に中低域〜20Hz台のクリーン出力が高い。PB-1000 Proより低域/音量余裕を上げ、KC62より設置性は下げ、測定優先で総合96に置いた。",
+      "sources": [
+        {
+          "label": "SVS PB-2000 Pro official specs",
+          "type": "manufacturer specs",
+          "url": "https://www.svsound.com/products/pb-2000-pro"
+        },
+        {
+          "label": "Audioholics SVS PB-2000 Pro review",
+          "type": "third-party CEA-2010 measurement review",
+          "url": "https://www.audioholics.com/subwoofer-reviews/svs-pb-2000-pro-1"
+        },
+        {
+          "label": "SpeakerRanking PB-2000 Pro CEA-2010 summary",
+          "type": "measurement summary",
+          "url": "https://www.speakerranking.com/subwoofer/speakers/SVS-PB-2000-PRO/"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0921/3560/products/pb-2000-pro_x800.png?v=1738707106",
+      "alt": "SVS PB-2000 Pro subwoofer",
+      "sourceUrl": "https://www.svsound.com/products/pb-2000-pro",
+      "credit": "SVS official product image"
+    },
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": 550,
+    "maxSPL": null,
+    "sensitivityUnit": "dB/2.83V/1m",
+    "requiredPowerUnit": "W",
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specSource": "https://www.svsound.com/products/pb-2000-pro",
+    "specNotes": "Official specs list 16-290 Hz +/-3 dB in standard mode, 17-290 Hz +/-3 dB sealed mode, 12-inch driver, 550 W RMS / 1500+ W peak amplifier, dual ports, and app PEQ. Audioholics CEA-2010 data is used for relative dynamic headroom scoring.",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Subwoofer score is measurement-first. 100 is reserved for hearing-limit behavior and 110 for measurement-limit behavior; PB-2000 Pro is excellent but remains room/placement/output dependent."
+    }
+  },
+  "neumann kh 750 dsp": {
+    "name": "Neumann KH 750 DSP",
+    "category": "アクティブサブウーファー",
+    "price": "約¥260,000",
+    "grade": "S",
+    "score": 95,
+    "metrics": {
+      "build": 96,
+      "value": 80,
+      "specs": 95,
+      "comfort": -1,
+      "features": 98
+    },
+    "freq": "18Hz対応・DSPベースマネジメント搭載スタジオサブウーファー",
+    "target": "Neumann KH 80/120/150系などをMA 1で統合し、測定ベースで低域まで正確に管理したい制作環境",
+    "sound": {
+      "freqResponse": 98,
+      "lowFreq": 97,
+      "thdN": 93,
+      "stepResponse": 95,
+      "impulse": 96,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": -1,
+      "resolution": -1,
+      "dynamicRange": 93,
+      "timbre": -1,
+      "micPre": -1,
+      "outputPower": -1
+    },
+    "summary": "Neumann KH 750 DSPは、10インチドライバー、密閉型キャビネット、DSPベースマネジメント、MA 1補正対応を備えたプロ用アクティブサブウーファー。公式仕様では自由音場±3dBで18Hzまで伸び、KHシリーズのメインモニターと組み合わせると低域拡張だけでなく、メイン側の低域負担を減らして歪みとヘッドルームを改善できる。SVS PB-2000 Proのような映画向け大出力サブほどの物量型ではないが、制作環境での統合精度、位相/クロスオーバー管理、密閉型らしい応答の良さを重視するなら非常に完成度が高い。",
+    "pros": [
+      "18Hzまで伸びる低域とスタジオ用途向けの高い正確性",
+      "MA 1とDSPベースマネジメントでKHシリーズとの統合精度が高い",
+      "密閉型キャビネットで過渡応答と位相管理がしやすい",
+      "アナログ接続の非DSP NeumannモニターにもDSP管理を適用できる"
+    ],
+    "cons": [
+      "ホームシアター向け大型バスレフ機ほどの超大音量余裕はない",
+      "価格が高く、真価を出すには測定補正込みの運用が前提",
+      "一般的なリビング用途では機能がやや専門的"
+    ],
+    "alts": [
+      "SVS PB-2000 Pro",
+      "SVS PB-1000 Pro",
+      "KEF KC62",
+      "Genelec 7040A"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.88
+      },
+      "basis": [
+        "メーカー公式仕様",
+        "公式データシート/マニュアル情報",
+        "既存DB内のKHシリーズおよびサブウーファーとの相対比較"
+      ],
+      "note": "公式仕様の18Hz自由音場±3dB、密閉型、DSPベースマネジメント、MA 1連携、最大SPL情報を主根拠にした。公開された第三者CEA-2010データはSVS系ほど豊富ではないため、映画向け大出力よりもスタジオ統合精度を重視して評価し、PB-2000 Proより総合点を少し下げつつ、Genelec 7040Aより低域拡張と機能性を高く置いた。",
+      "sources": [
+        {
+          "label": "Neumann KH 750 DSP official product page/specs",
+          "type": "manufacturer specs",
+          "url": "https://www.neumann.com/en-us/products/monitors/kh-750-dsp"
+        },
+        {
+          "label": "Neumann KH 750 DSP datasheet",
+          "type": "manufacturer datasheet",
+          "url": "https://www.canford.co.uk/ProductResources/resources/N/Neumann/Neumann%20KH-750%20Datasheet.pdf"
+        },
+        {
+          "label": "Thomann Neumann KH 750 DSP product reference",
+          "type": "retailer specs/image reference",
+          "url": "https://www.thomannmusic.com/neumann_kh_750_dsp.htm"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_45/458328/14018252_800.jpg",
+      "alt": "Neumann KH 750 DSP subwoofer",
+      "sourceUrl": "https://www.thomannmusic.com/neumann_kh_750_dsp.htm",
+      "credit": "Thomann product image"
+    },
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": 113,
+    "sensitivityUnit": "dB/2.83V/1m",
+    "requiredPowerUnit": "W",
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specSource": "https://www.neumann.com/en-us/products/monitors/kh-750-dsp",
+    "specNotes": "Official specs list 18 Hz low-frequency extension at +/-3 dB, DSP 2.0/0.1 bass management, closed-cabinet design, MA 1/Neumann.Control integration, and 113 dB max SPL in bass-managed use. Public amp wattage is less central than measured/acoustic output for this active subwoofer, so internalAmpPower is left null.",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Subwoofer score is measurement/spec-first. 100 is reserved for hearing-limit behavior and 110 for measurement-limit behavior; KH 750 DSP is excellent but still room, placement, and output-demand dependent."
+    }
+  },
+  "polk audio mxt12": {
+    "name": "Polk Audio Monitor XT12",
+    "category": "アクティブサブウーファー",
+    "price": "約¥60,000",
+    "grade": "B",
+    "score": 82,
+    "metrics": {
+      "build": 78,
+      "value": 86,
+      "specs": 80,
+      "comfort": -1,
+      "features": 74
+    },
+    "freq": "24Hz対応・12インチ/100Wピークのバスレフ型サブウーファー",
+    "target": "低予算で映画やゲームの低域を足したい入門ホームシアター層",
+    "sound": {
+      "freqResponse": 82,
+      "lowFreq": 84,
+      "thdN": 76,
+      "stepResponse": 75,
+      "impulse": 73,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": -1,
+      "resolution": -1,
+      "dynamicRange": 78,
+      "timbre": -1,
+      "micPre": -1,
+      "outputPower": -1
+    },
+    "summary": "Polk Audio Monitor XT12は、12インチDynamic Balanceドライバー、バスレフ型キャビネット、Class ABアンプを搭載した入門向けアクティブサブウーファー。公式仕様では24Hz〜160Hz、50W RMS/100Wピークで、価格に対して口径と低域拡張は魅力的。一方で、SVS PB/SB Pro系やNeumann KH 750 DSPのような強力なDSP補正、公開測定に基づく大出力ヘッドルーム、低歪み性能までは期待しにくい。映画やゲームで低音の量感を足す用途には良いが、測定限界や聴覚限界に近い精密なサブ低域を狙う製品ではない。",
+    "pros": [
+      "12インチ口径で価格に対して低域の量感を出しやすい",
+      "公式24Hz対応で入門ホームシアター用途では十分に深い",
+      "LFE/ライン入力/スピーカー入力に対応し接続しやすい",
+      "Monitor XTシリーズと合わせやすい"
+    ],
+    "cons": [
+      "50W RMS/100Wピークなので大部屋や大音量では余裕が限られる",
+      "DSP補正やアプリPEQはなく、部屋による低域の乱れを自力で詰める必要がある",
+      "第三者の詳細測定データが少なく、精密評価の信頼度は上位機より低い",
+      "音質重視ならSVS SB/PB Pro系やNeumann/Genelec系が明確に上"
+    ],
+    "alts": [
+      "SVS SB-1000 Pro",
+      "SVS PB-1000 Pro",
+      "Genelec 7040A",
+      "Polk Audio Signature Elite ES12"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "medium",
+        "score": 0.76
+      },
+      "basis": [
+        "メーカー公式仕様",
+        "公式インフォシート/シリーズガイド",
+        "既存DB内のサブウーファーとの相対比較"
+      ],
+      "note": "公式ページとPDFで24Hz低域、12インチドライバー、バスレフ型、Class AB、50W RMS/100Wピークを確認。詳細な第三者CEA-2010測定は見つけにくいため、公開測定が豊富なSVS/Neumann/Genelecより信頼度を下げ、低価格・入門ホームシアター向けとしてB/82に置いた。",
+      "sources": [
+        {
+          "label": "Polk Audio Monitor XT12 official product page",
+          "type": "manufacturer specs",
+          "url": "https://www.polkaudio.com/en-us/product/home-speakers/subwoofers/monitor-xt12/300414.html"
+        },
+        {
+          "label": "Polk Audio Monitor XT12 info sheet",
+          "type": "manufacturer datasheet",
+          "url": "https://www.polkaudio.com/on/demandware.static/-/Library-Sites-polk_northamerica_shared/default/dw5f4c616a/downloads/monitor-xt12-infosheet-en.pdf"
+        },
+        {
+          "label": "Polk Audio Monitor XT series guide",
+          "type": "manufacturer series guide",
+          "url": "https://www.polkaudio.com/on/demandware.static/-/Library-Sites-polk_northamerica_shared/default/dwd5ab8e0a/downloads/monitor-xt-series-guide-en.pdf"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://www.polkaudio.com/dw/image/v2/BGJH_PRD/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw4e34c71d/polk/PDP_Images/Home-Speakers/Subwoofer/Monitor-XT/Monitor-XT12-Black/Monitor-XT12_prod-front-angle-right-no-grille.png?sw=1280",
+      "alt": "Polk Audio Monitor XT12 subwoofer",
+      "sourceUrl": "https://www.polkaudio.com/en-us/product/home-speakers/subwoofers/monitor-xt12/300414.html",
+      "credit": "Polk Audio official product image"
+    },
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": 50,
+    "maxSPL": null,
+    "sensitivityUnit": "dB/2.83V/1m",
+    "requiredPowerUnit": "W",
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W RMS",
+    "maxSPLUnit": "dB SPL",
+    "specSource": "https://www.polkaudio.com/en-us/product/home-speakers/subwoofers/monitor-xt12/300414.html",
+    "specNotes": "Official materials list 24 Hz-160 Hz frequency response, 12-inch bi-laminate paper woofer, bass reflex cabinet, Class AB amplifier, 50 W continuous/RMS and 100 W peak output, variable 80-160 Hz low-pass crossover, LFE/line/speaker inputs, and 39 lb / 17.7 kg weight.",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Subwoofer score is measurement/spec-first. This model has useful entry-level low-frequency extension but does not have enough verified output/headroom data to approach hearing-limit or measurement-limit scoring."
+    }
+  },
+  "ik multimedia iloud sub": {
+    "name": "IK Multimedia iLoud Sub",
+    "category": "アクティブサブウーファー",
+    "price": "約¥90,000",
+    "grade": "A",
+    "score": 89,
+    "metrics": {
+      "build": 86,
+      "value": 84,
+      "specs": 89,
+      "comfort": -1,
+      "features": 96
+    },
+    "freq": "25Hz対応・ARC X補正搭載の超小型スタジオサブウーファー",
+    "target": "デスクトップ制作環境や小型ニアフィールドモニターに、測定補正込みで低域を足したい層",
+    "sound": {
+      "freqResponse": 93,
+      "lowFreq": 88,
+      "thdN": 86,
+      "stepResponse": 91,
+      "impulse": 91,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": -1,
+      "resolution": -1,
+      "dynamicRange": 85,
+      "timbre": -1,
+      "micPre": -1,
+      "outputPower": -1
+    },
+    "summary": "IK Multimedia iLoud Subは、6.5インチアルミウーファー、デュアル6.5インチパッシブラジエーター、160W RMS/200WピークのClass Dアンプ、ARC Xによる自動サブウーファー調整とルーム補正を備えた超小型スタジオサブウーファー。公式仕様では25〜150Hz @ -6dB、40Hzで106dB peakを掲げ、XLR/RCA入出力、USB、Bluetoothにも対応する。絶対的な低域出力ではSVS PB/SB ProやNeumann KH 750 DSPに及ばないが、小型デスクや3〜7インチ級モニターとの統合精度、補正機能、設置性は非常に強い。",
+    "pros": [
+      "約10インチ級の小型筐体で25Hzまで低域を拡張できる",
+      "ARC Xでサブと接続モニターを自動補正・時間整合できる",
+      "XLR/RCA入出力、USB、Bluetooth対応で接続自由度が高い",
+      "小型ニアフィールドやデスクトップ制作環境との相性が良い"
+    ],
+    "cons": [
+      "6.5インチなので大部屋や映画向け大音量では余裕が限られる",
+      "25Hz表記は@-6dBで、上位サブの20Hz級ヘッドルームとは別物",
+      "ARC X運用が前提に近く、補正なしでは部屋の影響を受けやすい",
+      "公開された独立測定はまだ少なく、精密評価の信頼度はNeumann/SVS/Genelecより低い"
+    ],
+    "alts": [
+      "Genelec 7040A",
+      "Neumann KH 750 DSP",
+      "SVS SB-1000 Pro",
+      "KEF KC62"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "medium",
+        "score": 0.8
+      },
+      "basis": [
+        "メーカー公式仕様",
+        "販売店仕様情報",
+        "既存DB内の小型/スタジオ向けサブウーファーとの相対比較"
+      ],
+      "note": "公式仕様で25-150Hz @ -6dB、160W RMS/200W peak、40Hz 106dB peak、ARC X補正、6.5インチウーファー+2基のパッシブラジエーターを確認。出力ヘッドルームは大型サブに届かないが、デスクトップ/小型モニター用途では補正機能込みで完成度が高いため、Genelec 7040A付近のA/89に置いた。",
+      "sources": [
+        {
+          "label": "IK Multimedia iLoud Sub official specs",
+          "type": "manufacturer specs",
+          "url": "https://www.ikmultimedia.com/products/iloudsub/index.php?p=specs"
+        },
+        {
+          "label": "IK Multimedia iLoud Sub official product page",
+          "type": "manufacturer product page",
+          "url": "https://www.ikmultimedia.com/products/iloudsub/"
+        },
+        {
+          "label": "B&H IK Multimedia iLoud Sub specs",
+          "type": "retailer specs",
+          "url": "https://www.bhphotovideo.com/c/product/1933524-REG/ik_multimedia_ip_iloud_sub_in_iloud_sub_6_5_160w.html/specs"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/630243.jpg",
+      "alt": "IK Multimedia iLoud Sub subwoofer",
+      "sourceUrl": "https://www.thomannmusic.com/ik_multimedia_iloud_sub.htm",
+      "credit": "Thomann product image"
+    },
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": 160,
+    "maxSPL": 106,
+    "sensitivityUnit": "dB/2.83V/1m",
+    "requiredPowerUnit": "W",
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W RMS",
+    "maxSPLUnit": "dB SPL peak @40Hz",
+    "specSource": "https://www.ikmultimedia.com/products/iloudsub/index.php?p=specs",
+    "specNotes": "Official specs list 6.5-inch aluminum woofer, two 6.5-inch passive radiators, high-efficiency Class-D amplifier, 160 W RMS / 200 W peak, 25-150 Hz @ -6 dB frequency response, 50-150 Hz digital crossover range, 106 dB peak at 40 Hz, and built-in ARC room correction for subwoofer and satellite speakers.",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Subwoofer score is measurement/spec-first. iLoud Sub is strong for compact calibrated desktop monitoring, but 6.5-inch output limits keep it below hearing-limit or measurement-limit scoring."
+    }
+  },
+  "topping pa3s": {
+    "name": "Topping PA3s",
+    "category": "パワーアンプ",
+    "price": "約¥20,000",
+    "grade": "A",
+    "score": 86,
+    "metrics": {
+      "build": 78,
+      "value": 94,
+      "specs": 88,
+      "comfort": -1,
+      "features": 72
+    },
+    "freq": "小型・バランス入力対応Class Dパワーアンプ",
+    "target": "デスクトップや小〜中型ブックシェルフを安価に低歪みで鳴らしたい層",
+    "sound": {
+      "freqResponse": 98,
+      "lowFreq": 95,
+      "thdN": 90,
+      "stepResponse": 90,
+      "impulse": 89,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": 91,
+      "resolution": 90,
+      "dynamicRange": 88,
+      "timbre": -1,
+      "micPre": -1,
+      "outputPower": 82
+    },
+    "summary": "Topping PA3sは、Infineon MA12070を左右独立で使う小型Class Dパワーアンプ。RCAに加えて6.35mm TRSバランス入力を備え、公式仕様では4Ωで65W×2 @1% THD+N、8Ωで37W×2級の出力を持つ。ASR系の測定でも周波数特性は非常に平坦で、バランス入力時の歪み/ノイズは価格を考えると優秀。一方で、PA5 IIや大型/高出力アンプほどの出力余裕はないため、低能率スピーカーや大部屋の大音量用途では上位機を選びたい。",
+    "pros": [
+      "価格に対して歪み/ノイズ性能が良い",
+      "TRSバランス入力に対応し、PC/DAC周りのノイズ対策がしやすい",
+      "小型で発熱も少なくデスクトップに置きやすい",
+      "ブックシェルフや近距離リスニングなら十分な出力"
+    ],
+    "cons": [
+      "8Ωで37W級なので大部屋や低能率スピーカーでは余裕が限られる",
+      "サブアウトやEQなどの統合機能はない",
+      "PA5 IIやPurifi/Hypex系ほど測定限界に近い性能ではない",
+      "電源アダプター式なので据え置き大型アンプの安心感とは違う"
+    ],
+    "alts": [
+      "Topping PA5 II",
+      "Fosi Audio V3 Mono",
+      "Emotiva BasX A2+",
+      "SMSL AO200 MKII"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "medium",
+        "score": 0.84
+      },
+      "basis": [
+        "メーカー/販売店仕様",
+        "Audio Science Review系の測定レビュー",
+        "既存DB内のパワーアンプとの相対比較"
+      ],
+      "note": "公式/販売店仕様の65W×2 @4Ω 1% THD+N、37W×2 @8Ω、THD+N <0.004%、RCA/TRS入力、MA12070×2構成を主根拠にした。ASR測定傾向では周波数特性・SNR・歪みは良いが、出力余裕はPA5 IIやFosi V3 Monoより控えめなため、総合86に置いた。",
+      "sources": [
+        {
+          "label": "Topping PA3s official store specs",
+          "type": "manufacturer/retailer specs",
+          "url": "https://www.topping.store/products/topping-pa3s-class-d-power-amplifier-1"
+        },
+        {
+          "label": "Topping PA3s Japanese official distributor specs",
+          "type": "manufacturer distributor specs",
+          "url": "https://www.topping-oremeca.jp/products/pa3s"
+        },
+        {
+          "label": "Audio Science Review Topping PA3s Review",
+          "type": "third-party measurement",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/topping-pa3s-review-desktop-amplifier.27079/"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://www.topping.store/cdn/shop/files/PA3s-08.jpg?v=1746589203&width=1200",
+      "alt": "Topping PA3s power amplifier",
+      "sourceUrl": "https://www.topping.store/products/topping-pa3s-class-d-power-amplifier-1",
+      "credit": "Topping product image"
+    },
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": 37,
+    "ampPower4ohm": 65,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": 0.05,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "dB/2.83V/1m",
+    "requiredPowerUnit": "W",
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specSource": "https://www.topping-oremeca.jp/products/pa3s",
+    "specNotes": "Stored power uses conservative usable ratings: 65 W x2 at 4 ohm around 1% THD+N and 37 W x2 at 8 ohm. Topping also advertises 80 W x2 at 4 ohm at 10% THD+N, but that is not used for compatibility scoring. Output impedance is a conservative low class-D estimate for damping notes.",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Amplifier score is measurement-first. PA3s has audibly transparent frequency response and low distortion in normal use, but output headroom keeps the overall score below stronger power amplifiers."
+    }
+  },
+  "bowers wilkins px8 s2": {
+    "name": "Bowers & Wilkins Px8 S2",
+    "category": "ワイヤレスNCヘッドホン",
+    "price": "約¥120,000",
+    "grade": "S",
+    "score": 90,
+    "metrics": {
+      "build": 99,
+      "value": 56,
+      "specs": 92,
+      "comfort": 93,
+      "features": 91
+    },
+    "freq": "40mm Carbon Cone・aptX Lossless対応フラッグシップANCヘッドホン",
+    "target": "ANC最強よりも、ワイヤレスで高級感と音質密度を最優先したい層",
+    "sound": {
+      "freqResponse": 89,
+      "lowFreq": 93,
+      "thdN": 93,
+      "stepResponse": 86,
+      "impulse": 84,
+      "soundstage": 85,
+      "imaging": 88,
+      "channelSep": 86,
+      "resolution": 92,
+      "dynamicRange": 90,
+      "timbre": 90,
+      "micPre": 85,
+      "outputPower": 95
+    },
+    "summary": "Bowers & Wilkins Px8 S2は、40mm Carbon Coneドライバー、24-bit DSP、Bluetooth 5.3、aptX Adaptive/aptX Lossless、USB-C有線音声、8マイクANC、30時間再生を備えたB&Wのフラッグシップ・ワイヤレスNCヘッドホン。初代Px8より低域の制御、空間表現、ANC/通話用マイク構成を強化し、素材もNappaレザーとアルミで非常に高級。SoundGuysは価格と癖のある音作りを指摘しつつ、快適性や接続性を評価している。Focal Bathysほど測定上のバランスとDAC的な強みは明快ではないが、ワイヤレス高級機としての音の密度と質感は非常に高い。",
+    "pros": [
+      "Carbon Coneドライバーの低歪み感と高い解像度",
+      "aptX Lossless/AdaptiveとUSB-C有線音声に対応",
+      "Nappaレザーとアルミの質感が非常に高い",
+      "初代Px8より空間表現、低域制御、マイク/ANC構成が改善"
+    ],
+    "cons": [
+      "価格が非常に高く、コスパは低い",
+      "ANCはSony/Bose最上位ほど低域ノイズに強いタイプではない",
+      "音作りに個性があり、完全なニュートラル基準ではない",
+      "EQ自由度は本格的な多バンド補正ほど広くない"
+    ],
+    "alts": [
+      "Focal Bathys",
+      "Bowers & Wilkins Px8",
+      "Bowers & Wilkins Px7 S2e",
+      "Mark Levinson No. 5909",
+      "Sony WH-1000XM6"
+    ],
+    "eq": {
+      "gradeEq": "S",
+      "scoreEq": 92,
+      "soundEq": {
+        "freqResponse": 93,
+        "lowFreq": 90,
+        "thdN": 93,
+        "stepResponse": 86,
+        "impulse": 84,
+        "soundstage": 85,
+        "imaging": 89,
+        "channelSep": 86,
+        "resolution": 93,
+        "dynamicRange": 90,
+        "timbre": 93,
+        "micPre": 85,
+        "outputPower": 95
+      },
+      "diff": "Bowers & Wilkins MusicアプリのEQで低域を少し整理すると、Px8 S2の解像度と中高域の質感がより見えやすくなります。標準音は豊かで魅力的ですが、測定基準ではEQ後の方が自然です。",
+      "tips": [
+        "低域が厚い場合はBassを少し下げる",
+        "対応Android機ではaptX Lossless/Adaptiveを優先する",
+        "音質重視ならUSB-C有線音声も試す"
+      ]
+    },
+    "evidence": {
+      "confidence": {
+        "level": "medium",
+        "score": 0.84
+      },
+      "basis": [
+        "メーカー公式仕様",
+        "第三者レビュー/測定傾向",
+        "既存DB内のPx8/Px7 S2e/Focal Bathysとの相対比較"
+      ],
+      "note": "公式仕様では40mm Carbon Coneドライバー、24-bit DSP、Bluetooth 5.3、aptX Lossless/Adaptive、8マイク、30時間再生、15分充電で7時間、310gを確認。SoundGuysは高価格と音作りの癖を指摘しつつ、快適性/接続性を評価。TechRadar/What Hi-Fi系レビューでは音質・空間表現・高級感が高く評価される一方、ANCはBose/Sony最上位ほどではない。初代Px8の89から改善分を加えて90、EQ後92とした。",
+      "sources": [
+        {
+          "label": "Bowers & Wilkins Px8 S2 official specs",
+          "type": "manufacturer specs",
+          "url": "https://www.bowerswilkins.com/en-us/product/over-ear-headphones/px8-s2/301021-85-00-308.html"
+        },
+        {
+          "label": "SoundGuys Bowers & Wilkins Px8 S2 review",
+          "type": "third-party measurement review",
+          "url": "https://www.soundguys.com/bowers-and-wilkins-px8-s2-review-an-unlikely-successor-147206/"
+        },
+        {
+          "label": "TechRadar Bowers & Wilkins Px8 S2 review",
+          "type": "third-party review",
+          "url": "https://www.techradar.com/audio/headphones/bowers-wilkins-px8-s2-review"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://www.bowerswilkins.com/dw/image/v2/BGJH_PRD/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw6b57362b/bowers/PDP/px8-s2/BW_Px8S2PDP_BuyStack_1116100-4-min.png?sw=1280",
+      "alt": "Bowers & Wilkins Px8 S2 product image",
+      "sourceUrl": "https://www.bowerswilkins.com/en-us/product/over-ear-headphones/px8-s2/301021-85-00-308.html",
+      "credit": "Bowers & Wilkins official product image"
+    },
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "dB/2.83V/1m",
+    "requiredPowerUnit": "mW",
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specSource": "https://www.bowerswilkins.com/en-us/product/over-ear-headphones/px8-s2/301021-85-00-308.html",
+    "specNotes": "Official specs list 40 mm Carbon Cone full-range drivers, 24-bit DSP, Bluetooth 5.3, SBC/AAC/aptX Adaptive/aptX Lossless support, USB-C audio, eight microphones, 30-hour battery life, 15-minute quick charge for seven hours, and 310 g weight.",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Wireless ANC headphone score is measurement/review-first. Driver distortion and codec support are strong, but acoustic tuning, fit variance, ANC tradeoffs, and DSP voicing keep it below hearing-limit scoring."
+    }
+  },
+  "neumann u 87 ai": {
+    "name": "Neumann U 87 Ai",
+    "category": "コンデンサーマイク",
+    "price": "約¥520,000",
+    "grade": "S",
+    "score": 93,
+    "metrics": {
+      "build": 99,
+      "value": 58,
+      "specs": 94,
+      "comfort": 90,
+      "features": 92
+    },
+    "freq": "3指向性・ラージダイアフラム定番スタジオマイク",
+    "target": "ボーカル、ナレーション、アコースティック楽器を定番の質感で録りたいプロ制作環境",
+    "sound": {
+      "freqResponse": 94,
+      "lowFreq": 91,
+      "thdN": 94,
+      "stepResponse": 95,
+      "impulse": 90,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": -1,
+      "resolution": 94,
+      "dynamicRange": 93,
+      "timbre": 92,
+      "micPre": -1,
+      "outputPower": 96
+    },
+    "summary": "Neumann U 87 Ai is scored from documented microphone specifications: 20 Hz-20 kHz response, three polar patterns, 12 dB-A self-noise, 117 dB max SPL or 127 dB with pad, 28 mV/Pa sensitivity, and 200 ohm output impedance. Studio reputation and subjective tone preference are excluded from the score.",
+    "pros": [
+      "Three polar patterns, pad, and low-cut filter make the measured operating range flexible",
+      "High 28 mV/Pa sensitivity is easy to drive from ordinary preamps",
+      "Wide rated frequency range and controlled noise for studio vocal/instrument use",
+      "12 dB-A self-noise is practically quiet, though not state of the art"
+    ],
+    "cons": [
+      "Self-noise is higher than ultra-low-noise modern condensers such as LCT 540 S or Rode NT1",
+      "Maximum SPL is lower than C414 XLII with pad enabled",
+      "Very high price is not justified by measurement performance alone",
+      "Tone character is product-specific, but preference for that tone is not counted as evidence"
+    ],
+    "alts": [
+      "AKG C414 XLII",
+      "Rode NT1 5th Gen",
+      "Audio-Technica AT2020",
+      "Shure SM7B"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.9
+      },
+      "basis": [
+        "メーカー公式仕様",
+        "公式データシート",
+        "第三者レビュー",
+        "既存DB内コンデンサーマイクとの測定項目比較"
+      ],
+      "note": "Official specifications support high but not hearing-limit scoring: 12 dB-A self-noise, 117/127 dB max SPL, 28 mV/Pa sensitivity, 3 patterns, pad, low-cut filter. Compared with LCT 540 S, Rode NT1, and C414 XLII, the U 87 Ai remains excellent but not measurement-leading, so the total score is corrected to 93.",
+      "sources": [
+        {
+          "label": "Neumann U 87 Ai official specs",
+          "type": "manufacturer specs",
+          "url": "https://www.neumann.com/en-us/products/microphones/u-87-ai"
+        },
+        {
+          "label": "Neumann U 87 Ai operating manual/data sheet",
+          "type": "manufacturer datasheet",
+          "url": "https://www.neumann.com/globalassets/digizuite/59413-en-u87ai_ni_operation_manual_11_2021.pdf"
+        },
+        {
+          "label": "Sound On Sound Neumann U 87 Ai review",
+          "type": "third-party review",
+          "url": "https://www.soundonsound.com/reviews/neumann-u87ai"
+        }
+      ],
+      "scorePolicy": "Measurement-first. Subjective review impressions and brand reputation are not used as score evidence. Values near 100 require measured/spec evidence tied to an audibility threshold; 110 requires measurement-limit evidence."
+    },
+    "image": {
+      "url": "https://assets.sennheiser.com/assets/U-87-Ai-Studio-Set_Neumann-Studio-Microphone_M.png/Zz0wMzM5NjNmY2U3YWMxMWYwYWE5OGVhNTViNWQyZmI4Ng==?width=730",
+      "alt": "Neumann U 87 Ai studio microphone",
+      "sourceUrl": "https://www.neumann.com/en-us/products/microphones/u-87-ai",
+      "credit": "Neumann official product image"
+    },
+    "impedance": 200,
+    "sensitivity": 28,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": 200,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": 127,
+    "sensitivityUnit": "mV/Pa",
+    "requiredPowerUnit": null,
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL with pad",
+    "specSource": "https://www.neumann.com/en-us/products/microphones/u-87-ai",
+    "specNotes": "Official specs list 20 Hz-20 kHz frequency range, cardioid/omni/figure-8 polar patterns, 28 mV/Pa sensitivity in cardioid, 12 dB-A equivalent noise in cardioid, 117 dB max SPL at 0.5% THD and 127 dB with the -10 dB pre-attenuation pad, 200 ohm rated impedance, and 48 V phantom power.",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Microphone score is measurement/spec-first where possible. U 87 Ai is scored for documented frequency range, noise, sensitivity, max SPL, and polar-pattern flexibility, not for brand prestige or subjective studio mythology."
+    }
+  },
+  "lewitt lct 540 s": {
+    "name": "Lewitt LCT 540 S",
+    "category": "コンデンサーマイク",
+    "price": "約¥100,000",
+    "grade": "S",
+    "score": 94,
+    "metrics": {
+      "build": 91,
+      "value": 88,
+      "specs": 98,
+      "comfort": 88,
+      "features": 82
+    },
+    "freq": "自己雑音4dB-Aの超低ノイズ・ラージダイアフラムマイク",
+    "target": "声、アコースティック楽器、環境音など、微細なニュアンスと低ノイズを最優先したい録音環境",
+    "sound": {
+      "freqResponse": 92,
+      "lowFreq": 90,
+      "thdN": 96,
+      "stepResponse": 95,
+      "impulse": 86,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": -1,
+      "resolution": 98,
+      "dynamicRange": 100,
+      "timbre": 91,
+      "micPre": -1,
+      "outputPower": 99
+    },
+    "summary": "Lewitt LCT 540 S is evaluated primarily from its unusually low self-noise, high signal-to-noise ratio, sensitivity, max SPL, and published response behavior. The score does not include subjective prestige or tonal preference.",
+    "pros": [
+      "4dB-Aの極めて低い自己雑音",
+      "132dBの広いダイナミックレンジ",
+      "41mV/Paの高感度で小さい声や細部を拾いやすい",
+      "価格に対する測定スペックが非常に高い"
+    ],
+    "cons": [
+      "単一指向性なのでC414やU87のような指向性切替はない",
+      "明るく精密な傾向で、声質によっては歯擦音や口の細部が目立つ",
+      "録音部屋のノイズや反射も拾いやすい",
+      "U87のような業界標準の色付けを期待する製品ではない"
+    ],
+    "alts": [
+      "Neumann U 87 Ai",
+      "AKG C414 XLII",
+      "Rode NT1 5th Gen",
+      "Audio-Technica AT2020"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.88
+      },
+      "basis": [
+        "メーカー公式仕様",
+        "公式マニュアル",
+        "第三者レビュー/録音用途評価",
+        "既存DB内コンデンサーマイクとの相対比較"
+      ],
+      "note": "Official specifications indicate 4 dB-A self-noise, 90 dB-A S/N, 136 dB max SPL, 41 mV/Pa sensitivity, and 68 ohm output impedance. These values justify very high noise/resolution scoring. Dynamic range remains below the measurement-limit tier because max SPL and self-noise are finite and application dependent.",
+      "sources": [
+        {
+          "label": "Lewitt LCT 540 S official specs",
+          "type": "manufacturer specs",
+          "url": "https://www.lewitt-audio.com/microphones/lct-recording/lct-540s"
+        },
+        {
+          "label": "Lewitt LCT 540 S manual",
+          "type": "manufacturer manual",
+          "url": "https://www.lewitt-audio.com/sites/default/files/2018-05/l-manual-lct-540-s-en-web.pdf"
+        },
+        {
+          "label": "MusicRadar Lewitt LCT 540 Subzero review",
+          "type": "third-party review",
+          "url": "https://www.musicradar.com/reviews/lewitt-lct-540-subzero"
+        }
+      ],
+      "scorePolicy": "Measurement-first. Subjective review impressions and brand reputation are not used as score evidence. Values near 100 require measured/spec evidence tied to an audibility threshold; 110 requires measurement-limit evidence."
+    },
+    "image": {
+      "url": "https://d2pucgucjvdva3.cloudfront.net/sites/default/files/styles/max_720x720/public/shopimages/lct-540s-front-award.jpg",
+      "alt": "Lewitt LCT 540 S condenser microphone",
+      "sourceUrl": "https://www.lewitt-audio.com/microphones/lct-recording/lct-540s",
+      "credit": "Lewitt official product image"
+    },
+    "impedance": 68,
+    "sensitivity": 41,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": 68,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": 136,
+    "sensitivityUnit": "mV/Pa",
+    "requiredPowerUnit": null,
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specSource": "https://www.lewitt-audio.com/microphones/lct-recording/lct-540s",
+    "specNotes": "Official specs list cardioid polar pattern, 20 Hz-20 kHz frequency range, 41 mV/Pa sensitivity, 4 dB-A equivalent noise level, 90 dB-A signal-to-noise ratio, 136 dB SPL max level at 0.5% THD, 132 dB dynamic range, and 68 ohm rated impedance.",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Microphone score is measurement/spec-first where possible. The 4 dB-A self-noise and 132 dB dynamic range justify hearing-limit scoring for noise/dynamic behavior, while timbre and polar-pattern suitability remain source/room dependent."
+    }
+  },
+  "telefunken ela m 251e": {
+    "name": "TELEFUNKEN ELA M 251E",
+    "category": "コンデンサーマイク",
+    "price": "約¥1,700,000",
+    "grade": "S",
+    "score": 91,
+    "metrics": {
+      "build": 100,
+      "value": 36,
+      "specs": 94,
+      "comfort": 90,
+      "features": 94
+    },
+    "freq": "3指向性・真空管ラージダイアフラム・クラシック復刻マイク",
+    "target": "ボーカルやアコースティック楽器に、最高級の真空管マイクらしい空気感と艶を求めるプロ制作環境",
+    "sound": {
+      "freqResponse": 92,
+      "lowFreq": 90,
+      "thdN": 90,
+      "stepResponse": 92,
+      "impulse": 88,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": -1,
+      "resolution": 92,
+      "dynamicRange": 91,
+      "timbre": 90,
+      "micPre": -1,
+      "outputPower": 88
+    },
+    "summary": "TELEFUNKEN ELA M 251E is scored from documented specifications rather than rarity, vintage status, or subjective tone reputation. Relevant evidence is 20 Hz-20 kHz response, cardioid/omni/figure-8 patterns, 17 mV/Pa sensitivity, 9 dBA self-noise, 130 dB max SPL, 200 ohm output impedance, CK12-style capsule, and tube circuit behavior.",
+    "pros": [
+      "9 dBA self-noise is low for a tube condenser microphone",
+      "Three polar patterns support controlled recording setups",
+      "Wide rated 20 Hz-20 kHz response",
+      "Tube/capsule coloration can be useful, but is treated as measurable coloration rather than preference"
+    ],
+    "cons": [
+      "Noise performance is not as strong as LCT 540 S or Rode NT1",
+      "Maximum SPL and dynamic range are below the best modern utility condensers",
+      "Extremely high price is not counted as measurement evidence",
+      "Tube circuitry can add coloration and maintenance variables"
+    ],
+    "alts": [
+      "Neumann U 87 Ai",
+      "AKG C414 XLII",
+      "Lewitt LCT 540 S",
+      "Rode NT1 5th Gen"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.89
+      },
+      "basis": [
+        "メーカー公式仕様",
+        "公式製品解説",
+        "第三者販売店仕様",
+        "既存DB内コンデンサーマイクとの測定項目比較"
+      ],
+      "note": "Official/published specs support a high score but not a top measurement score: 9 dBA self-noise, 130 dB max SPL, 17 mV/Pa sensitivity, three patterns, and 200 ohm output impedance. Rarity, price, and famous-record reputation are excluded. Total score corrected to 91.",
+      "sources": [
+        {
+          "label": "TELEFUNKEN ELA M 251E official specs",
+          "type": "manufacturer specs",
+          "url": "https://www.telefunken-elektroakustik.com/product/ela-m-251e/"
+        },
+        {
+          "label": "TELEFUNKEN ELA M 251E / ELA M 251T manual",
+          "type": "manufacturer manual",
+          "url": "https://manuals.plus/telefunken/ela-m-251e-ela-m-251t-condenser-microphones-manual"
+        },
+        {
+          "label": "Soundpure TELEFUNKEN ELA M 251E product reference",
+          "type": "retailer/specification reference",
+          "url": "https://www.soundpure.com/p/telefunken-ela-m-251e-microphone/2446"
+        }
+      ],
+      "scorePolicy": "Measurement-first. Subjective review impressions and brand reputation are not used as score evidence. Values near 100 require measured/spec evidence tied to an audibility threshold; 110 requires measurement-limit evidence."
+    },
+    "image": {
+      "url": "https://www.telefunken-elektroakustik.com/wp-content/uploads/2023/01/ELA-M-251E-Square-1024x1024.jpg",
+      "alt": "TELEFUNKEN ELA M 251E tube condenser microphone",
+      "sourceUrl": "https://www.telefunken-elektroakustik.com/product/ela-m-251e/",
+      "credit": "TELEFUNKEN Elektroakustik official product image"
+    },
+    "impedance": 200,
+    "sensitivity": 17,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": 200,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": 130,
+    "sensitivityUnit": "mV/Pa",
+    "requiredPowerUnit": null,
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specSource": "https://www.telefunken-elektroakustik.com/product/ela-m-251e/",
+    "specNotes": "Official specs list CK12 edge-terminated large diaphragm capsule, 6072A vacuum tube, cardioid/omni/figure-8 polar patterns, 20 Hz-20 kHz frequency range, 17 mV/Pa sensitivity, 9 dBA amplifier self-noise, 130 dB max SPL at 1% THD, and 200 ohm output impedance.",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Microphone score is measurement/spec-first where possible. ELA M 251E is not scored as hearing-limit; its score reflects documented frequency range, self-noise, max SPL, polar patterns, and tube-circuit behavior, not brand prestige or subjective preference."
     }
   }
 };
