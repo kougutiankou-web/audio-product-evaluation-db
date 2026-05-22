@@ -618,6 +618,109 @@
       "note": "Wireless ANC headphone scoring is capped below hearing-limit tiers unless frequency response consistency, distortion, and ANC/mic measurements support it. XM6 is excellent for ANC and features, but stock bass emphasis and fit variability prevent a higher raw score."
     }
   },
+  "kef q150": {
+    "impedance": 8,
+    "sensitivity": 86,
+    "requiredPower": 10,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "dB/2.83V/1m",
+    "requiredPowerUnit": "W",
+    "ampPowerUnit": "W",
+    "headphonePowerUnit": "mW",
+    "outputImpedanceUnit": "ohm",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specNotes": "推奨アンプ出力は10-100W。公称8Ω（最小3.7Ω）なので、実運用ではアンプの電流供給能力も重要。",
+    "specSource": "https://assets.kef.com/documents/qseries/q2017-product-manual.pdf",
+    "name": "KEF Q150",
+    "category": "パッシブスピーカー",
+    "price": "約¥45,000",
+    "grade": "B",
+    "score": 85,
+    "metrics": {
+      "build": 86,
+      "value": 92,
+      "specs": 86,
+      "comfort": 80,
+      "features": -1
+    },
+    "freq": "同軸Uni-Qによる広いリスニングエリア",
+    "target": "予算を抑えつつ、測定ベースで癖の少ないブックシェルフを探すユーザー",
+    "sound": {
+      "freqResponse": 86,
+      "lowFreq": 72,
+      "thdN": 84,
+      "stepResponse": 84,
+      "impulse": 90,
+      "soundstage": 86,
+      "imaging": 88,
+      "channelSep": -1,
+      "resolution": 84,
+      "dynamicRange": 80,
+      "timbre": 86,
+      "micPre": -1,
+      "outputPower": 72
+    },
+    "summary": "Uni-Q同軸ドライバーを採用した定番ブックシェルフ。第三者のKlippel NFS（CTA-2034/Spinorama）測定でも指向性の整い方が強みとして現れやすく、設置と定位の作りやすさに寄与する。一方で低域拡張と最大音圧はサイズ相応なので、広い部屋や大音量用途ではサブウーファー併用や上位機種が有利。",
+    "pros": [
+      "同軸（Uni-Q）で指向性が比較的安定",
+      "価格帯で測定ベースのバランスが良い",
+      "設置後の定位が作りやすい"
+    ],
+    "cons": [
+      "低域の伸び/最大音圧はサイズ相応",
+      "能率が高くないため、アンプ出力に余裕が欲しい",
+      "壁寄せ/卓上は低域が膨らみやすく調整が必要"
+    ],
+    "alts": [
+      "ELAC Debut 2.0 B6.2",
+      "ELAC Debut Reference DBR62",
+      "KEF LS50 Meta"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.86
+      },
+      "basis": [
+        "メーカー公式仕様（KEF PDF）",
+        "第三者測定（Klippel NFS/CTA-2034）",
+        "既存スピーカーとの相対比較"
+      ],
+      "note": "メーカーPDFの仕様（感度/インピーダンス/推奨アンプ）と、Erin's Audio CornerのKlippel NFS測定（CTA-2034/Spinorama）を根拠にスコア化。個人の感想やブランド人気は根拠に用いない。",
+      "sources": [
+        {
+          "label": "KEF Q Series Owner's Manual (Q150 specs)",
+          "type": "manufacturer document",
+          "url": "https://assets.kef.com/documents/qseries/q2017-product-manual.pdf"
+        },
+        {
+          "label": "Erin's Audio Corner: KEF Q150 (Klippel NFS / CTA-2034)",
+          "type": "third-party measurements",
+          "url": "https://www.erinsaudiocorner.com/loudspeakers/kef_q150/"
+        },
+        {
+          "label": "KEF Q150 product drawing (dimensions)",
+          "type": "manufacturer document",
+          "url": "https://assets.kef.com/documents/qseries/Q150-Product-Drawing-201910.PDF"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://dl.dropboxusercontent.com/s/bpsquq7tpmvxzsj/DSC03078.JPG",
+      "alt": "KEF Q150 製品写真",
+      "sourceUrl": "https://www.erinsaudiocorner.com/loudspeakers/kef_q150/",
+      "credit": "Erin's Audio Corner photo"
+    }
+  },
   "kef ls50 meta": {
     "name": "KEF LS50 Meta",
     "category": "パッシブスピーカー",
@@ -1042,6 +1145,109 @@
     "internalAmpPowerUnit": "W",
     "maxSPLUnit": "dB SPL"
   },
+  "smsl su-1": {
+    "name": "SMSL SU-1",
+    "category": "DAC",
+    "price": "約¥12,000",
+    "grade": "A",
+    "score": 88,
+    "metrics": {
+      "build": 78,
+      "value": 98,
+      "specs": 92,
+      "comfort": -1,
+      "features": 70
+    },
+    "freq": "透明系（測定上は低歪み/高DRを狙う）",
+    "target": "低価格で測定が強い据え置きDACを探すユーザー",
+    "sound": {
+      "freqResponse": 98,
+      "lowFreq": 98,
+      "thdN": 96,
+      "stepResponse": 92,
+      "impulse": 90,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": 92,
+      "resolution": 92,
+      "dynamicRange": 92,
+      "timbre": -1,
+      "micPre": -1,
+      "outputPower": -1
+    },
+    "summary": "AK4493S搭載の超小型デスクトップDAC。メーカー公開の仕様ではTHD+N -117dB、ダイナミックレンジ/ SNR 121dB、出力2.0Vrmsなどを掲げる。ASRコミュニティでも透明系DACとして話題になりやすく、低価格で“測定上の不足が出にくい”DACを狙う用途に向く。",
+    "pros": [
+      "低価格で仕様上の歪み/ノイズが非常に低い",
+      "小型で設置しやすい",
+      "USB/光/同軸入力に対応"
+    ],
+    "cons": [
+      "バスパワー運用のため電源品質の影響を受ける可能性",
+      "付加機能（DSP/アプリ等）は無い",
+      "公式仕様は実測条件が製品/環境で変動しうる"
+    ],
+    "alts": [
+      "Topping E50",
+      "Schiit Modi+",
+      "Topping DX3 Pro+"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "medium",
+        "score": 0.82
+      },
+      "basis": [
+        "メーカー仕様（マニュアル）",
+        "第三者コミュニティ測定スレッド（ASR）",
+        "販売店/メーカー記事（写真）"
+      ],
+      "note": "DACは電気特性（歪み/ノイズ/レベル）を第一に評価。公式マニュアルの仕様と、ASRの測定レビュー/スレッド情報を根拠にスコア化。",
+      "sources": [
+        {
+          "label": "SMSL SU-1 User Manual (specifications)",
+          "type": "manufacturer document",
+          "url": "https://www.smsl-audio.com/upload/portal/download/SU1Manual.pdf"
+        },
+        {
+          "label": "ASR Forum: SMSL SU-1 Stereo DAC review thread",
+          "type": "third-party measurements (community)",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/smsl-su-1-stereo-dac-review.44029/"
+        },
+        {
+          "label": "ShenzhenAudio: SMSL SU-1 announcement (images)",
+          "type": "spec listing",
+          "url": "https://shenzhenaudio.com/blogs/news/smsl-su-1-is-up-now"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0013/3896/6076/files/SU-1_23__06_600x600.jpg",
+      "alt": "SMSL SU-1 製品写真",
+      "sourceUrl": "https://shenzhenaudio.com/blogs/news/smsl-su-1-is-up-now",
+      "credit": "ShenzhenAudio product image"
+    },
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "dB SPL/mW",
+    "requiredPowerUnit": "mW",
+    "ampPowerUnit": "W",
+    "headphonePowerUnit": "mW",
+    "outputImpedanceUnit": "ohm",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specNotes": "マニュアル記載: 出力2.0Vrms、THD+N 0.00013%(-117dB)、DR/SNR 121dB。",
+    "specSource": "https://www.smsl-audio.com/upload/portal/download/SU1Manual.pdf"
+  },
   "topping dx3 pro+": {
     "name": "Topping DX3 Pro+",
     "category": "ヘッドホンアンプ",
@@ -1132,6 +1338,209 @@
     "lineOutputImpedanceUnit": "ohm",
     "internalAmpPowerUnit": "W",
     "maxSPLUnit": "dB SPL"
+  },
+  "jds labs atom amp 2": {
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": 2650,
+    "headphonePower300ohm": 286,
+    "outputImpedance": 0.7,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "dB SPL/mW",
+    "requiredPowerUnit": "mW",
+    "ampPowerUnit": "W",
+    "headphonePowerUnit": "mW",
+    "outputImpedanceUnit": "ohm",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specNotes": "JDS Labs公称: 32Ω 2.65W、300Ω 286mW、出力インピーダンス0.7Ω。",
+    "specSource": "https://jdslabs.com/product/atom-amp-2/",
+    "name": "JDS Labs Atom Amp 2",
+    "category": "ヘッドホンアンプ",
+    "price": "約¥18,000",
+    "grade": "A",
+    "score": 92,
+    "metrics": {
+      "build": 80,
+      "value": 96,
+      "specs": 94,
+      "comfort": -1,
+      "features": 40
+    },
+    "freq": "透明系（高出力/低ノイズ志向）",
+    "target": "低価格で高出力・低出力インピーダンスのヘッドホンアンプを探すユーザー",
+    "sound": {
+      "freqResponse": 100,
+      "lowFreq": 100,
+      "thdN": 96,
+      "stepResponse": 94,
+      "impulse": 92,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": 92,
+      "resolution": 94,
+      "dynamicRange": 94,
+      "timbre": -1,
+      "micPre": -1,
+      "outputPower": 98
+    },
+    "summary": "Atomシリーズ第2世代の据え置きヘッドホンアンプ。メーカー公称で32Ω 2.65W、300Ω 286mW、出力インピーダンス0.7Ωと、価格帯としては非常に強力。測定上の透明性（歪み/ノイズが十分低い）と、負荷を問わず駆動できる出力余裕を重視する用途に向く。",
+    "pros": [
+      "低価格帯として非常に高い出力（32Ω/300Ω）",
+      "出力インピーダンスが低く、負荷変動の影響を受けにくい",
+      "ノイズ/歪みが低い設計方針"
+    ],
+    "cons": [
+      "音色付けは基本なし（好みの“味”を求める用途には不向き）",
+      "入力/出力や機能はシンプル",
+      "日本での価格/入手性は時期で変動"
+    ],
+    "alts": [
+      "Topping DX3 Pro+",
+      "Topping L30 II",
+      "Schiit Magni+"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.86
+      },
+      "basis": [
+        "メーカー公式仕様（出力/出力インピーダンス）",
+        "メーカー技術ブログ（設計/測定の考え方）"
+      ],
+      "note": "ヘッドホンアンプは出力/出力インピーダンス/歪み・ノイズを第一に評価。公式仕様を根拠にスコア化し、主観的な評価は根拠に用いない。",
+      "sources": [
+        {
+          "label": "JDS Labs Atom Amp 2 product page (specs)",
+          "type": "manufacturer specs",
+          "url": "https://jdslabs.com/product/atom-amp-2/"
+        },
+        {
+          "label": "JDS Labs blog: Introducing Atom Amp 2",
+          "type": "manufacturer announcement",
+          "url": "https://blog.jdslabs.com/2023/11/introducing-atom-amp-2-and-atom-dac-2-more-power-all-metal/"
+        },
+        {
+          "label": "JDS Labs knowledge base (noise/THD notes)",
+          "type": "manufacturer technical note",
+          "url": "https://jdslabs.com/knowledge-base/noise-and-thd/"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://jdslabs.com/media/cache/ae/87/ae87667635f1d5477708c38af33d3979.jpg",
+      "alt": "JDS Labs Atom Amp 2 製品写真",
+      "sourceUrl": "https://jdslabs.com/product/atom-amp-2/",
+      "credit": "JDS Labs product image"
+    }
+  },
+  "shure sm57": {
+    "name": "Shure SM57",
+    "category": "ダイナミックマイク",
+    "price": "約¥14,000",
+    "grade": "A",
+    "score": 86,
+    "metrics": {
+      "build": 95,
+      "value": 95,
+      "specs": 88,
+      "comfort": 90,
+      "features": -1
+    },
+    "freq": "40Hz-15kHz（楽器/スネア/ギター定番）",
+    "target": "定番の楽器用ダイナミックマイクを探すユーザー（スネア/ギターアンプ/宅録/配信）",
+    "sound": {
+      "freqResponse": 86,
+      "lowFreq": 78,
+      "thdN": 90,
+      "stepResponse": 82,
+      "impulse": 86,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": -1,
+      "resolution": 82,
+      "dynamicRange": 90,
+      "timbre": 86,
+      "micPre": 86,
+      "outputPower": -1
+    },
+    "summary": "世界で最も使われている定番ダイナミックマイクの一つ。メーカー公表の感度は-56.0 dBV/Pa（1.6mV）で、インターフェース側には相応のゲインが必要。頑丈さと扱いやすさが強みで、スネア/ギターアンプ/ボーカル/配信など用途が広い。",
+    "pros": [
+      "とにかく定番で運用ノウハウが多い",
+      "非常に頑丈で長期運用に強い",
+      "楽器収録で扱いやすい特性"
+    ],
+    "cons": [
+      "感度が低めで、プリアンプのゲインが必要",
+      "コンデンサーほどの高域の伸び/空気感は出にくい",
+      "用途によってはSM57より専用マイクが有利な場合がある"
+    ],
+    "alts": [
+      "Shure SM58",
+      "Sennheiser e935",
+      "Audio-Technica AT2020"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.86
+      },
+      "basis": [
+        "メーカー仕様（スペックシート/ユーザーガイド）"
+      ],
+      "note": "マイクは周波数特性/指向性/感度などの仕様情報を第一に整理。第三者測定が十分に揃わない場合は、過度に高得点にしない。",
+      "sources": [
+        {
+          "label": "Shure SM57 product page",
+          "type": "manufacturer specs",
+          "url": "https://www.shure.com/en-US/products/microphones/sm57?variant=SM57-LC"
+        },
+        {
+          "label": "Shure SM57 spec sheet (PDF)",
+          "type": "manufacturer document",
+          "url": "https://content-files.shure.com/publications/specSheet/en/sm57-spec-sheet.pdf"
+        },
+        {
+          "label": "Shure SM57 user guide (PDF)",
+          "type": "manufacturer document",
+          "url": "https://pubs.shure.com/view/guide/SM57/en-US.pdf"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://products.shureweb.eu/shure_product_db/product_main_images/files/218/0f8/9b-/setcard/f9411c3e8a6d8a14f4632ebab7749a69.jpeg",
+      "alt": "Shure SM57 製品写真",
+      "sourceUrl": "https://www.shure.com/en-US/products/microphones/sm57?variant=SM57-LC",
+      "credit": "Shure official product image"
+    },
+    "impedance": 150,
+    "sensitivity": -56.0,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "dBV/Pa",
+    "requiredPowerUnit": "mW",
+    "ampPowerUnit": "W",
+    "headphonePowerUnit": "mW",
+    "outputImpedanceUnit": "ohm",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specNotes": "感度はスペックシート記載: -56.0 dBV/Pa (1.6 mV)。インピーダンスは定格150Ω（実効310Ω）。",
+    "specSource": "https://content-files.shure.com/publications/specSheet/en/sm57-spec-sheet.pdf"
   },
   "shure sm7b": {
     "name": "Shure SM7B",
@@ -1596,8 +2005,111 @@
     "internalAmpPowerUnit": "W",
     "maxSPLUnit": "dB SPL"
   },
+  "bose noise cancelling headphones 700": {
+    "name": "Bose Noise Cancelling Headphones 700",
+    "category": "ワイヤレスNCヘッドホン",
+    "price": "約¥45,000",
+    "grade": "B",
+    "score": 86,
+    "metrics": {
+      "build": 90,
+      "value": 70,
+      "specs": 86,
+      "comfort": 84,
+      "features": 78
+    },
+    "freq": "ややニュートラル寄り（アプリEQで調整可）",
+    "target": "ANCと通話品質を重視しつつ、過度な低音の少ないワイヤレスNCヘッドホンを探すユーザー",
+    "sound": {
+      "freqResponse": 83,
+      "lowFreq": 86,
+      "thdN": 80,
+      "stepResponse": 76,
+      "impulse": 75,
+      "soundstage": 74,
+      "imaging": 78,
+      "channelSep": 80,
+      "resolution": 79,
+      "dynamicRange": 82,
+      "timbre": 80,
+      "micPre": 90,
+      "outputPower": 95
+    },
+    "summary": "BoseのプレミアムANCヘッドホン。第三者測定ではANC/遮音とマイク（通話品質）の評価が高い一方、音質の絶対値は新世代フラッグシップ（Sony WH-1000XM5など）に譲る傾向。現在は生産終了の扱いが多く、価格と入手性は変動しやすい。",
+    "pros": [
+      "ANC/遮音が強い（第三者測定で高評価）",
+      "通話マイク性能が高い",
+      "アプリEQで音を調整できる"
+    ],
+    "cons": [
+      "生産終了で価格/入手性が不安定",
+      "最新機に比べるとコーデック/機能面で見劣りしやすい",
+      "音質の絶対評価は最新フラッグシップに及ばない傾向"
+    ],
+    "alts": [
+      "Sony WH-1000XM5",
+      "Bose QuietComfort Ultra Headphones",
+      "Sennheiser Momentum 4 Wireless"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.84
+      },
+      "basis": [
+        "第三者測定レビュー",
+        "メーカー公式資料",
+        "既存ワイヤレスNC機との相対比較"
+      ],
+      "note": "RTINGS/SoundGuysの測定（周波数特性、遮音、マイク等）を優先してスコア化。個人の感想やブランド人気は根拠に用いない。",
+      "sources": [
+        {
+          "label": "RTINGS Bose 700 Headphones Wireless review",
+          "type": "third-party measurements",
+          "url": "https://www.rtings.com/headphones/reviews/bose/700-headphones-wireless"
+        },
+        {
+          "label": "SoundGuys Bose Noise Cancelling Headphones 700 review",
+          "type": "third-party measurements",
+          "url": "https://www.soundguys.com/bose-noise-cancelling-headphones-700-24897/"
+        },
+        {
+          "label": "Bose Headphones 700 owner’s guide (PDF)",
+          "type": "manufacturer document",
+          "url": "https://assets.bose.com/content/dam/Bose_DAM/Web/consumer_electronics/global/products/headphones/noise_cancelling_headphones_700/pdfs/827452_og_noise-cancelling-headphones-700_ml.pdf"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://www.soundguys.com/wp-content/uploads/2019/07/Bose-Noise-Cancelling-Headphones-700-3-2.jpg",
+      "alt": "Bose Noise Cancelling Headphones 700 製品写真",
+      "sourceUrl": "https://www.soundguys.com/bose-noise-cancelling-headphones-700-24897/",
+      "credit": "SoundGuys product photo"
+    },
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "dB SPL/mW",
+    "requiredPowerUnit": "mW",
+    "ampPowerUnit": "mW",
+    "headphonePowerUnit": "mW",
+    "outputImpedanceUnit": "ohm",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specNotes": "メーカーがインピーダンス/感度を公表していないため、requiredPower等の計算は未実施。",
+    "specSource": null
+  },
   "bose quietcomfort ultra headphones": {
-    "name": "Bose QC Ultra Headphones",
+    "name": "Bose QuietComfort Ultra Headphones",
     "category": "ワイヤレスNCヘッドホン",
     "price": "¥55,000",
     "grade": "A",
@@ -1609,8 +2121,8 @@
       "comfort": 95,
       "features": 96
     },
-    "freq": "低域重視・イマーシブ対応",
-    "target": "圧倒的な静寂と没入感を求める層",
+    "freq": "??ANC??????Immersive Audio??",
+    "target": "???????????ANC????????????EQ??????",
     "sound": {
       "freqResponse": 82,
       "lowFreq": 90,
@@ -1626,14 +2138,18 @@
       "micPre": 80,
       "outputPower": 95
     },
-    "summary": "ノイズキャンセリングの始祖Boseのフラッグシップ。世界最高峰のANCと、頭の向きに音が追従する「イマーシブオーディオ（空間オーディオ）」による圧倒的な没入感が魅力。",
+    "summary": "Bose QuietComfort Ultra Headphones?????ANC???????Immersive Audio?????????????????Bose????????NC??????RTINGS??????????????????????????????????????????????????????????????????????????ANC/???/????????????????A??????",
     "pros": [
-      "世界最強クラスのANC",
-      "極上の装着感",
-      "イマーシブオーディオ"
+      "?????ANC?????",
+      "????????",
+      "Immersive Audio??????????",
+      "Bose Music????EQ????"
     ],
     "cons": [
-      "デフォルトの低音が強すぎる"
+      "????????????????????????",
+      "??????????????????/????????",
+      "????????????",
+      "USB-C????????????????"
     ],
     "alts": [],
     "eq": {
@@ -1662,26 +2178,27 @@
     "evidence": {
       "confidence": {
         "level": "high",
-        "score": 0.82
+        "score": 0.84
       },
       "basis": [
-        "第三者測定レビュー",
-        "メーカー仕様",
-        "ANC/空間処理レビュー"
+        "?????????",
+        "??????",
+        "ANC/??/???????"
       ],
-      "note": "ANCと装着性は高く、低域強めの初期バランスはEQ前提で補正余地ありとして評価。",
+      "note": "RTINGS????????Bose????????????ANC??????????????????????????????????????EQ????????????????????????????????",
       "sources": [
         {
-          "label": "Bose QC Ultra specs",
+          "label": "Bose QuietComfort Ultra Headphones official specs",
           "type": "manufacturer specs",
           "url": "https://www.bose.com/p/headphones/bose-quietcomfort-ultra-headphones/QCUH-HEADPHONEARN.html"
         },
         {
-          "label": "RTINGS QC Ultra Headphones review",
+          "label": "RTINGS Bose QuietComfort Ultra Headphones review",
           "type": "third-party measurement review",
           "url": "https://www.rtings.com/headphones/reviews/bose/quietcomfort-ultra-headphones-wireless"
         }
-      ]
+      ],
+      "scorePolicy": "Measurement-first. ANC isolation, frequency response, distortion, comfort/functionality, battery and official specs are counted. Subjective brand reputation is excluded."
     },
     "image": {
       "url": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6554/6554464_sd.jpg",
@@ -1940,6 +2457,333 @@
     "lineOutputImpedanceUnit": "ohm",
     "internalAmpPowerUnit": "W",
     "maxSPLUnit": "dB SPL"
+  },
+  "rsl speedwoofer 10s mkii": {
+    "name": "RSL Speedwoofer 10S MKII",
+    "category": "アクティブサブウーファー",
+    "price": "約$449 / 約¥75,000前後",
+    "grade": "A",
+    "score": 92,
+    "metrics": {
+      "build": 86,
+      "value": 96,
+      "specs": 92,
+      "comfort": 78,
+      "features": 82
+    },
+    "freq": "22Hz対応・10インチ/400W RMSの高コスパサブウーファー",
+    "target": "低価格で20Hz台の実用低域と十分な出力が欲しいホームシアター/音楽リスニング環境",
+    "sound": {
+      "freqResponse": 94,
+      "lowFreq": 94,
+      "thdN": 88,
+      "stepResponse": 87,
+      "impulse": 86,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": -1,
+      "resolution": -1,
+      "dynamicRange": 92,
+      "timbre": -1,
+      "micPre": -1,
+      "outputPower": -1
+    },
+    "summary": "RSL Speedwoofer 10S MKIIは、約$449クラスながら10インチドライバー、400W RMS/1020WピークのXDRアンプ、22〜200Hz ±3dB(LFE/anechoic)を備えた高コスパのバスレフ型サブウーファー。Audioholicsの測定ではLFEモードで中20Hz台〜100Hzまで良好に伸び、CEA-2010で25Hz 102dB、40Hz以上107dB超、SpeakerRanking集計では40〜80Hz平均112.1dBを示す。PB-1000 Proほど20Hz付近の余裕はないが、価格に対する低域出力は非常に強い。",
+    "pros": [
+      "価格に対してCEA-2010測定出力がかなり高い",
+      "22Hz ±3dBの公式低域拡張",
+      "400W RMS/1020Wピークのアンプで小型ながら余裕がある",
+      "位相連続可変、40〜200Hzクロスオーバーで統合しやすい",
+      "15インチ級の比較的コンパクトな筐体"
+    ],
+    "cons": [
+      "20Hz付近の絶対出力はSVS PB-1000 Pro/PB-2000 Proに劣る",
+      "リアポート型なので壁距離と設置調整が重要",
+      "DSPアプリPEQや自動補正はSVS Pro/Neumann/IK系ほど充実しない",
+      "日本では入手性や価格が時期によって変わりやすい"
+    ],
+    "alts": [
+      "SVS SB-1000 Pro",
+      "SVS PB-1000 Pro",
+      "Polk Audio Monitor XT12",
+      "IK Multimedia iLoud Sub"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.9
+      },
+      "basis": [
+        "Audioholics CEA-2010 measurement review",
+        "RSL official specifications",
+        "SpeakerRanking CEA-2010 summary",
+        "Existing DB subwoofer relative calibration"
+      ],
+      "note": "RSL公式は22〜200Hz ±3dB(LFE/anechoic)、400W RMS/1020W peak、10インチウーファー、40〜200Hzクロス、連続可変位相、15.5 x 15 x 15.75インチ、40.6lbを掲載。Audioholics測定ではLFEモードで中20Hz台から100Hz付近まで良好に伸び、CEA-2010で25Hz 102dB、40Hz以上107dB超を確認。SpeakerRankingはAudioholics由来のCEA-2010で20Hz 100dB、25Hz 105dB、31.5Hz 107.7dB、40〜80Hz平均112.1dBを掲載。価格比は非常に優秀だが、20Hz帯のヘッドルームと補正機能ではPB-1000 Pro以上に譲るため総合92にした。",
+      "scorePolicy": "Measurement-first. CEA-2010 output, frequency extension, amplifier rating, enclosure limits, integration controls, and price-to-performance are counted. Subjective impressions are excluded.",
+      "sources": [
+        {
+          "label": "Audioholics RSL Speedwoofer 10S MKII review",
+          "type": "third-party measurement review",
+          "url": "https://www.audioholics.com/subwoofer-reviews/rsl-10s-mkii"
+        },
+        {
+          "label": "RSL Speedwoofer 10S MKII official specs",
+          "type": "manufacturer specs",
+          "url": "https://rslspeakers.com/products/rsl-speedwoofer-10s-mkii"
+        },
+        {
+          "label": "SpeakerRanking RSL Speedwoofer 10S MKII CEA summary",
+          "type": "measurement summary",
+          "url": "https://www.speakerranking.com/subwoofer/speakers/RSL-Rogersound-Labs-Speedwoofer-10S-MKII/"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://rslspeakers.com/cdn/shop/files/FINAL_WHITEBLACK_MAIN_NG_2.png?crop=center&height=1200&v=1770669124&width=1200",
+      "alt": "RSL Speedwoofer 10S MKII subwoofer",
+      "sourceUrl": "https://rslspeakers.com/products/rsl-speedwoofer-10s-mkii",
+      "credit": "RSL official product image"
+    },
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "outputImpedance": null,
+    "sensitivityUnit": "dB SPL",
+    "requiredPowerUnit": "W",
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "specNotes": "Active ported subwoofer. Official specs list 400 W RMS / 1020 W peak, 22-200 Hz +/-3 dB in LFE mode, and variable 40-200 Hz crossover. MaxSPL stores a representative CEA-2010 40-80 Hz average from SpeakerRanking/Audioholics-derived data.",
+    "specSource": "https://rslspeakers.com/products/rsl-speedwoofer-10s-mkii",
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedance": null,
+    "internalAmpPower": 400,
+    "maxSPL": 112.1,
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Subwoofer score is measurement-first. RSL 10S MKII is excellent for the price, but 100+ is reserved for hearing-limit or measurement-limit output behavior across room-dependent low bass."
+    }
+  },
+  "rsl speedwoofer 12s": {
+    "name": "RSL Speedwoofer 12S",
+    "category": "アクティブサブウーファー",
+    "price": "約$799 / 約¥120,000前後",
+    "grade": "S",
+    "score": 95,
+    "metrics": {
+      "build": 88,
+      "value": 92,
+      "specs": 96,
+      "comfort": 70,
+      "features": 88
+    },
+    "freq": "16Hz級の低域拡張と高出力を両立した高コスパ12インチサブウーファー",
+    "target": "小〜中規模〜やや広い部屋で、20Hz以下の深い低域と十分なダイナミック余裕を現実的な価格で確保したい人",
+    "sound": {
+      "freqResponse": 95,
+      "lowFreq": 97,
+      "thdN": 92,
+      "stepResponse": 88,
+      "impulse": 87,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": -1,
+      "resolution": -1,
+      "dynamicRange": 96,
+      "timbre": -1,
+      "micPre": -1,
+      "outputPower": -1
+    },
+    "summary": "RSL Speedwoofer 12Sは、12インチ/500W RMS級アンプと大型エンクロージャにより、16Hz級の低域拡張と高出力を狙ったサブウーファー。Audioholicsのレビューでは深い低域の伸びと低歪み、実使用での扱いやすさが評価され、同価格帯で上位クラスのパフォーマンスとされる。設置とクロス/位相合わせ次第で、音楽/映画どちらでも「低域の不満が出にくい」完成度になりやすい。",
+    "pros": [
+      "非常に深い低域拡張（メーカー公称：16Hz-200Hz ±3dB）",
+      "大出力でも歪みが低いとされる測定/レビュー",
+      "リモコンとDSPモードで調整がしやすい"
+    ],
+    "cons": [
+      "サイズと重量が大きい（設置性は悪化）",
+      "外観は機能優先で好みが分かれる",
+      "部屋と設置で低域は大きく変わる（測定環境と同一にはならない）"
+    ],
+    "alts": [
+      "SVS PB-1000 Pro",
+      "Monolith by Monoprice M-10 V2",
+      "SVS PB-2000 Pro"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.86
+      },
+      "basis": [
+        "第三者測定/レビュー（CEA-2010等を含む）",
+        "メーカー公式仕様"
+      ],
+      "note": "Audioholicsの測定/レビューで低域拡張と低歪み傾向、相対的なダイナミック余裕を確認。メーカー仕様（16Hz-200Hz±3dB、500W RMS、DSPモード等）と整合。既存DBのPB-1000 Pro（94）より低域拡張と余裕で上、PB-2000 Pro（96）に近いが価格/サイズ/相対差で95とした。",
+      "sources": [
+        {
+          "label": "Audioholics: RSL Speedwoofer 12S review (measurements)",
+          "type": "third-party measurement review",
+          "url": "https://www.audioholics.com/subwoofer-reviews/rsl-speedwoofer-12s-1"
+        },
+        {
+          "label": "Sound & Vision: RSL Speedwoofer 12S review",
+          "type": "third-party review",
+          "url": "https://www.soundandvision.com/content/rsl-speedwoofer-12s-subwoofer-review"
+        },
+        {
+          "label": "RSL official: Speedwoofer 12S specs",
+          "type": "manufacturer specs",
+          "url": "https://rslspeakers.com/products/rsl-speedwoofer-12s"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://rslspeakers.com/cdn/shop/files/BW-DUAL-12S-NG-NB-Shadow-x1500_329c83f4-fb99-4567-b1fd-eb5caa8340f4.png?v=1721078725&width=1214",
+      "alt": "RSL Speedwoofer 12S 製品写真",
+      "sourceUrl": "https://rslspeakers.com/products/rsl-speedwoofer-12s",
+      "credit": "RSL official product image"
+    },
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "outputImpedance": null,
+    "sensitivityUnit": "dB SPL",
+    "requiredPowerUnit": "W",
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "specNotes": "Active ported subwoofer. Official specs list 16 Hz-200 Hz ±3 dB (anechoic) and 500 W RMS / 1550 W peak amplifier with DSP modes and IR remote. Third-party measurement reviews are used for relative dynamic headroom scoring.",
+    "specSource": "https://rslspeakers.com/products/rsl-speedwoofer-12s",
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedance": null,
+    "internalAmpPower": 500,
+    "maxSPL": null,
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Subwoofer score is measurement-first. 12S ranks near the top among value subs for deep-bass extension; 100+ is reserved for hearing-limit or measurement-limit behavior across room-dependent low bass."
+    }
+  },
+  "rsl speedwoofer 10e": {
+    "name": "RSL Speedwoofer 10E",
+    "category": "アクティブサブウーファー",
+    "price": "約$299 / 約¥50,000前後",
+    "grade": "A",
+    "score": 89,
+    "metrics": {
+      "build": 82,
+      "value": 98,
+      "specs": 88,
+      "comfort": 80,
+      "features": 72
+    },
+    "freq": "26Hz対応・10インチ/300W RMSの超高コスパサブウーファー",
+    "target": "できるだけ安く、30Hz未満まで実用的に伸びるサブウーファーを追加したい人",
+    "sound": {
+      "freqResponse": 90,
+      "lowFreq": 90,
+      "thdN": 86,
+      "stepResponse": 86,
+      "impulse": 85,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": -1,
+      "resolution": -1,
+      "dynamicRange": 88,
+      "timbre": -1,
+      "micPre": -1,
+      "outputPower": -1
+    },
+    "summary": "RSL Speedwoofer 10Eは、約$299ながら10インチドライバー、300W RMS Class Dアンプ、26〜250Hz ±3dB、Compression Guide採用のバスレフ型サブウーファー。Audioholicsの測定では、同価格帯としては非常に良好なサブ30Hz応答と、40Hz以上で105dB超のCEA-2010出力が確認されている。10S MKIIやSVS Pro系ほど20Hz台の余裕や機能はないが、低価格でまともな測定性能を得る候補としてかなり強い。",
+    "pros": [
+      "$299クラスとしては測定出力が非常に良い",
+      "10インチ/300W RMSで入門機より余裕がある",
+      "26Hz ±3dBの公式低域拡張",
+      "40Hz以上で105dB超の実用パンチ",
+      "小型スピーカーと高めのクロスでも使いやすい上方向の伸び"
+    ],
+    "cons": [
+      "20Hz級の大出力は10S MKIIやPB-1000 Proに劣る",
+      "入力や調整機能は最小限",
+      "アプリEQや自動補正はない",
+      "リアポートなので壁距離と部屋の影響を受ける",
+      "日本では入手性と送料込み価格が変わりやすい"
+    ],
+    "alts": [
+      "RSL Speedwoofer 10S MKII",
+      "SVS SB-1000 Pro",
+      "Polk Audio Monitor XT12",
+      "IK Multimedia iLoud Sub"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.88
+      },
+      "basis": [
+        "Audioholics CEA-2010 measurement review",
+        "RSL official specifications",
+        "Existing DB subwoofer relative calibration"
+      ],
+      "note": "RSL公式は26〜250Hz ±3dB、10インチ、300W RMS Class D、Compression Guide、可変位相0〜180°、50〜250Hzローパスを掲載。Audioholics測定ではサブ30Hzまで実用的に伸び、40Hz以上で105dB超のCEA-2010出力を示す。同価格帯としては非常に優秀だが、10S MKIIの22Hz ±3dB/400W RMS/1020W peakや、PB-1000 Proの20Hz台ヘッドルームには届かないため、総合89に置いた。",
+      "scorePolicy": "Measurement-first. CEA-2010 output, frequency extension, amplifier rating, enclosure limits, and price-to-performance are counted. Subjective impressions are excluded.",
+      "sources": [
+        {
+          "label": "Audioholics RSL Speedwoofer 10E review",
+          "type": "third-party measurement review",
+          "url": "https://www.audioholics.com/subwoofer-reviews/rsl-speedwoofer-10e"
+        },
+        {
+          "label": "RSL Speedwoofer 10E official specs",
+          "type": "manufacturer specs",
+          "url": "https://rslspeakers.com/products/rsl-speedwoofer-10e"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://rslspeakers.com/cdn/shop/files/10E-ANGLED-NG-NB-new_c5a442b0-02af-42cb-943b-77641cffaca7.png?crop=center&height=1200&v=1748886866&width=1200",
+      "alt": "RSL Speedwoofer 10E subwoofer",
+      "sourceUrl": "https://rslspeakers.com/products/rsl-speedwoofer-10e",
+      "credit": "RSL official product image"
+    },
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "outputImpedance": null,
+    "sensitivityUnit": "dB SPL",
+    "requiredPowerUnit": "W",
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "specNotes": "Active ported subwoofer. Official specs list 300 W RMS Class D amplifier and 26-250 Hz +/-3 dB frequency response. No directly comparable official max SPL is published, so maxSPL is left null.",
+    "specSource": "https://rslspeakers.com/products/rsl-speedwoofer-10e",
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedance": null,
+    "internalAmpPower": 300,
+    "maxSPL": null,
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Subwoofer score is measurement-first. 10E is exceptional for its low price, but is capped below 10S MKII/SVS Pro tiers because deep-bass headroom and integration features are lower."
+    }
   },
   "focusrite scarlett 2i2 4th gen": {
     "name": "Focusrite Scarlett 2i2 4th Gen",
@@ -5396,6 +6240,212 @@
     "internalAmpPowerUnit": "W",
     "maxSPLUnit": "dB SPL"
   },
+  "audio-technica ath-r70x": {
+    "impedance": 470,
+    "sensitivity": 98,
+    "requiredPower": 15.9,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "dB SPL/mW",
+    "requiredPowerUnit": "mW",
+    "ampPowerUnit": "mW",
+    "headphonePowerUnit": "mW",
+    "outputImpedanceUnit": "ohm",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specNotes": "requiredPower is a calculated approximate power for 110 dB SPL from published impedance (470 ohm) / sensitivity (98 dB/mW).",
+    "specSource": "https://www.audio-technica.co.jp/product/ATH-R70x",
+    "name": "Audio-Technica ATH-R70x",
+    "category": "開放型ヘッドホン",
+    "price": "約¥41,800",
+    "grade": "A",
+    "score": 89,
+    "metrics": {
+      "build": 86,
+      "value": 82,
+      "specs": 90,
+      "comfort": 90,
+      "features": 40
+    },
+    "freq": "ニュートラル寄り・開放型リファレンス",
+    "target": "ミックス/モニター用途で、測定ベースの癖が少ない開放型を探すユーザー",
+    "sound": {
+      "freqResponse": 90,
+      "lowFreq": 84,
+      "thdN": 86,
+      "stepResponse": 88,
+      "impulse": 86,
+      "soundstage": 88,
+      "imaging": 87,
+      "channelSep": 86,
+      "resolution": 87,
+      "dynamicRange": 86,
+      "timbre": 88,
+      "micPre": -1,
+      "outputPower": 60
+    },
+    "summary": "プロ用途の開放型リファレンス。第三者測定でも中域の自然さと定位の安定性が評価されやすく、ミックス/編集などの作業に向く。一方で470Ωのハイインピーダンス仕様のため、十分な音量と低歪みを得るにはアンプの出力余裕が必要。",
+    "pros": [
+      "開放型らしい自然な空間表現と定位",
+      "中域のバランスが良く作業用途で使いやすい",
+      "軽量で長時間使用に向く"
+    ],
+    "cons": [
+      "遮音性がなく外音に弱い/音漏れする",
+      "高インピーダンスで、出力が弱い機器だと性能を出しにくい",
+      "機能（無線/ANC/マイク等）は無い"
+    ],
+    "alts": [
+      "Sennheiser HD 650",
+      "Beyerdynamic DT 900 PRO X",
+      "AKG K712 PRO"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.86
+      },
+      "basis": [
+        "メーカー公式仕様",
+        "第三者測定レビュー（RTINGS）",
+        "既存ヘッドホンとの相対比較"
+      ],
+      "note": "公式仕様（470Ω/98dB/mW）と第三者測定（周波数特性/歪み/音場傾向）を根拠に、測定ベースでスコア化。個人の感想や価格だけは根拠に用いない。",
+      "sources": [
+        {
+          "label": "Audio-Technica ATH-R70x specs",
+          "type": "manufacturer specs",
+          "url": "https://www.audio-technica.co.jp/product/ATH-R70x"
+        },
+        {
+          "label": "RTINGS ATH-R70x review",
+          "type": "third-party measurements",
+          "url": "https://www.rtings.com/headphones/reviews/audio-technica/ath-r70x"
+        },
+        {
+          "label": "ATH-R70x User Manual (specs PDF)",
+          "type": "manufacturer document",
+          "url": "https://www.audio-technica.co.jp/pdf/support/ATH-R70x_UM.pdf"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://www.audio-technica.co.jp/upload/contents/product/ATH-R70x/5fdb079230172592879202.jpg?202506051430000001-P",
+      "alt": "Audio-Technica ATH-R70x 製品写真",
+      "sourceUrl": "https://www.audio-technica.co.jp/product/ATH-R70x",
+      "credit": "Audio-Technica official product image"
+    }
+  },
+  "meze 109 pro": {
+    "impedance": 40,
+    "sensitivity": 112,
+    "requiredPower": 0.63,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "dB SPL/mW",
+    "requiredPowerUnit": "mW",
+    "ampPowerUnit": "W",
+    "headphonePowerUnit": "mW",
+    "outputImpedanceUnit": "ohm",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specNotes": "requiredPower is a calculated approximate power for 110 dB SPL from published impedance (40Ω) / sensitivity (112 dB SPL @1kHz, 1mW). For 110 dB, requiredPower ~= 10^((110-112)/10) = 0.63 mW.",
+    "specSource": "https://mezeaudio.eu/pages/109-pro",
+    "name": "Meze 109 Pro",
+    "category": "開放型ヘッドホン",
+    "price": "約¥120,000",
+    "grade": "A",
+    "score": 89,
+    "metrics": {
+      "build": 95,
+      "value": 70,
+      "specs": 90,
+      "comfort": 92,
+      "features": -1
+    },
+    "freq": "ややU字（測定では中域後退と高域ピークが話題になりやすい）",
+    "target": "高い装着感と開放型らしい抜けの良さを重視しつつ、測定情報も確認したいユーザー",
+    "sound": {
+      "freqResponse": 86,
+      "lowFreq": 84,
+      "thdN": 90,
+      "stepResponse": 88,
+      "impulse": 86,
+      "soundstage": 90,
+      "imaging": 88,
+      "channelSep": 86,
+      "resolution": 88,
+      "dynamicRange": 88,
+      "timbre": 84,
+      "micPre": -1,
+      "outputPower": 95
+    },
+    "summary": "木材と金属を用いた高い作りと装着感で評価される開放型ダイナミック。第三者測定では、周波数特性の中域後退や高域のピークが指摘されることがあり、完全なニュートラル監視用途というよりは、好みと用途が合えば気持ちよく聴けるタイプ。感度が高く駆動は容易。",
+    "pros": [
+      "装着感が良いとされる（軽量/パッド/ヘッドバンド）",
+      "開放型らしい広がりと抜けの良さ",
+      "高感度で鳴らしやすい"
+    ],
+    "cons": [
+      "測定上は中域後退や高域ピークが話題になりやすい",
+      "遮音性がなく外音に弱い/音漏れする",
+      "価格帯としては音質の好みが分かれやすい"
+    ],
+    "alts": [
+      "Sennheiser HD 800 S",
+      "Focal Clear",
+      "HiFiMAN Edition XS"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.84
+      },
+      "basis": [
+        "第三者測定（SoundStage!）",
+        "第三者レビュー（SoundGuys）",
+        "メーカー/販売店仕様（インピーダンス/感度）"
+      ],
+      "note": "ヘッドホンは周波数特性と歪み傾向を第一に評価。SoundStage!の測定とSoundGuysのレビュー、メーカー仕様のインピーダンス/感度を根拠にスコア化。",
+      "sources": [
+        {
+          "label": "SoundStage! Network measurements: Meze 109 Pro",
+          "type": "third-party measurements",
+          "url": "https://www.soundstagenetwork.com/index.php?Itemid=203&id=2837:meze-audio-109-pro-headphones-measurements&option=com_content&view=article"
+        },
+        {
+          "label": "SoundGuys review: Meze Audio 109 Pro",
+          "type": "third-party review",
+          "url": "https://www.soundguys.com/meze-audio-109-pro-review-105625/"
+        },
+        {
+          "label": "Meze 109 PRO official page (specs)",
+          "type": "manufacturer specs",
+          "url": "https://mezeaudio.eu/pages/109-pro"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://www.headamp.com/cdn/shop/products/109_3q_grande.jpg",
+      "alt": "Meze 109 Pro 製品写真",
+      "sourceUrl": "https://www.headamp.com/products/meze-109-pro",
+      "credit": "HeadAmp product image"
+    }
+  },
   "audio-technica ath-m50x": {
     "name": "Audio-Technica ATH-M50x",
     "category": "密閉型ヘッドホン",
@@ -7612,6 +8662,109 @@
     "internalAmpPowerUnit": "W",
     "maxSPLUnit": "dB SPL"
   },
+  "samsung galaxy buds fe": {
+    "name": "Samsung Galaxy Buds FE",
+    "category": "完全ワイヤレスイヤホン",
+    "price": "約¥10,000",
+    "grade": "A",
+    "score": 86,
+    "metrics": {
+      "build": 82,
+      "value": 96,
+      "specs": 86,
+      "comfort": 90,
+      "features": 84
+    },
+    "freq": "ウォーム（低域寄り）",
+    "target": "低価格でANCと安定したフィットを重視するAndroidユーザー",
+    "sound": {
+      "freqResponse": 84,
+      "lowFreq": 86,
+      "thdN": 88,
+      "stepResponse": 82,
+      "impulse": 80,
+      "soundstage": 74,
+      "imaging": 78,
+      "channelSep": 84,
+      "resolution": 82,
+      "dynamicRange": 84,
+      "timbre": 82,
+      "micPre": 82,
+      "outputPower": 95
+    },
+    "summary": "Galaxy Budsシリーズの低価格モデル。第三者測定では、価格帯としては驚くほど強いノイズアイソレーション（ANC）と周波数特性の一貫性が評価される一方、再生音は高域のピーク/ディップで“刺さる/曇る”両極が出る可能性が指摘される。安価にANCとフィット安定性を取りたい用途に向く。",
+    "pros": [
+      "価格帯として非常に強いノイズアイソレーション（第三者測定）",
+      "周波数特性の一貫性が高い（装着が決まれば安定）",
+      "スタビライザーフィンでフィットが安定しやすい"
+    ],
+    "cons": [
+      "高域のピーク/ディップが大きく、好みが分かれやすい（測定指摘）",
+      "ワイヤレス充電が無い",
+      "バッテリー実測は長時間ではない（レビューでは4時間台の報告もあり）"
+    ],
+    "alts": [
+      "Nothing Ear (a)",
+      "Sony WF-C700N",
+      "Samsung Galaxy Buds2 Pro"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.86
+      },
+      "basis": [
+        "第三者測定レビュー（RTINGS）",
+        "第三者レビュー（SoundGuys）",
+        "メーカー仕様PDF"
+      ],
+      "note": "TWSは周波数特性/遮音/マイク等の測定を優先して評価。RTINGSの測定（ノイズ遮断/一貫性/再生精度）を主根拠にし、SoundGuysの実運用レビューとSamsungの仕様PDFで補強。",
+      "sources": [
+        {
+          "label": "RTINGS Samsung Galaxy Buds FE review",
+          "type": "third-party measurements",
+          "url": "https://www.rtings.com/headphones/reviews/samsung/galaxy-buds-fe-truly-wireless"
+        },
+        {
+          "label": "SoundGuys Samsung Galaxy Buds FE review",
+          "type": "third-party review",
+          "url": "https://www.soundguys.com/samsung-galaxy-buds-fe-review-101795/"
+        },
+        {
+          "label": "Samsung US Buds FE Spec Sheet (PDF)",
+          "type": "manufacturer document",
+          "url": "https://image-us.samsung.com/SamsungUS/home/my-assets/010924/B2B_BudsFE_SpecSheet.pdf"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://www.soundguys.com/wp-content/uploads/2023/10/Samsung-Galaxy-Buds-FE-Box-Contents-Ear-Tips-Cable-scaled-e1714757062725.jpg",
+      "alt": "Samsung Galaxy Buds FE 製品写真",
+      "sourceUrl": "https://www.soundguys.com/samsung-galaxy-buds-fe-review-101795/",
+      "credit": "SoundGuys product photo"
+    },
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "dB SPL/mW",
+    "requiredPowerUnit": "mW",
+    "ampPowerUnit": "mW",
+    "headphonePowerUnit": "mW",
+    "outputImpedanceUnit": "ohm",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specNotes": "メーカーがインピーダンス/感度を公表していないため、requiredPower等の計算は未実施。バッテリーは仕様PDF参照（ANC on/off）。",
+    "specSource": "https://image-us.samsung.com/SamsungUS/home/my-assets/010924/B2B_BudsFE_SpecSheet.pdf"
+  },
   "samsung galaxy buds3 pro": {
     "name": "Samsung Galaxy Buds3 Pro",
     "category": "完全ワイヤレスイヤホン",
@@ -8229,6 +9382,109 @@
     "internalAmpPowerUnit": "W",
     "maxSPLUnit": "dB SPL"
   },
+  "google pixel buds pro": {
+    "name": "Google Pixel Buds Pro",
+    "category": "完全ワイヤレスイヤホン",
+    "price": "約¥28,000",
+    "grade": "B",
+    "score": 85,
+    "metrics": {
+      "build": 86,
+      "value": 80,
+      "specs": 86,
+      "comfort": 84,
+      "features": 85
+    },
+    "freq": "ウォーム寄り（アプリEQで調整可）",
+    "target": "Android/Pixel連携とマルチポイントを重視しつつ、バランスの良いTWSを探すユーザー",
+    "sound": {
+      "freqResponse": 84,
+      "lowFreq": 84,
+      "thdN": 80,
+      "stepResponse": 78,
+      "impulse": 76,
+      "soundstage": 74,
+      "imaging": 78,
+      "channelSep": 82,
+      "resolution": 80,
+      "dynamicRange": 82,
+      "timbre": 82,
+      "micPre": 78,
+      "outputPower": 95
+    },
+    "summary": "Google初の本格ANC搭載TWS。第三者測定では遮音（ANC）と機能面の完成度は高い一方、音響面は同世代の上位TWS（Galaxy Buds2 ProやTechnics系）に一歩譲る傾向。Pixel/Androidの連携、マルチポイント、アプリEQでの調整自由度を重視するなら堅実な選択肢。",
+    "pros": [
+      "ANC/遮音が強い（第三者測定で高評価）",
+      "マルチポイントやアシスタント等の機能が充実",
+      "アプリEQで音を追い込みやすい"
+    ],
+    "cons": [
+      "音質の絶対値は上位TWSに及ばない傾向",
+      "装着感はイヤーピース相性が出やすい",
+      "接続安定性/遅延は利用環境で差が出る"
+    ],
+    "alts": [
+      "Sony WF-1000XM5",
+      "Samsung Galaxy Buds2 Pro",
+      "Apple AirPods Pro 2"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.84
+      },
+      "basis": [
+        "第三者測定レビュー",
+        "メーカー公式発表",
+        "既存TWSとの相対比較"
+      ],
+      "note": "測定データを優先し、RTINGSの周波数特性/歪み/遮音などの計測と、Google公式の機能仕様を根拠にスコア化。個人の感想やブランド人気は根拠に用いない。",
+      "sources": [
+        {
+          "label": "RTINGS Pixel Buds Pro review",
+          "type": "third-party measurements",
+          "url": "https://www.rtings.com/headphones/reviews/google/pixel-buds-pro-truly-wireless"
+        },
+        {
+          "label": "Google Blog: Pixel Buds Pro announcement",
+          "type": "manufacturer announcement",
+          "url": "https://blog.google/products/pixel/pixel-buds-pro-io-2022/"
+        },
+        {
+          "label": "SoundGuys Pixel Buds Pro review",
+          "type": "third-party measurements",
+          "url": "https://www.soundguys.com/google-pixel-buds-pro-review-76163/"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/pb_hero_2.width-600.format-webp.webp",
+      "alt": "Google Pixel Buds Pro 製品写真",
+      "sourceUrl": "https://blog.google/products/pixel/pixel-buds-pro-io-2022/",
+      "credit": "Google official image"
+    },
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "dB SPL/mW",
+    "requiredPowerUnit": "mW",
+    "ampPowerUnit": "mW",
+    "headphonePowerUnit": "mW",
+    "outputImpedanceUnit": "ohm",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specNotes": "メーカーがインピーダンス/感度を公表していないため、requiredPower等の計算は未実施。",
+    "specSource": null
+  },
   "google pixel buds pro 2": {
     "name": "Google Pixel Buds Pro 2",
     "category": "完全ワイヤレスイヤホン",
@@ -8589,6 +9845,143 @@
     "outputImpedanceUnit": "ohm",
     "specNotes": null,
     "specSource": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL"
+  },
+  "jbl tour one m2": {
+    "name": "JBL Tour One M2",
+    "category": "ワイヤレスNCヘッドホン",
+    "price": "約¥33,000",
+    "grade": "B",
+    "score": 82,
+    "metrics": {
+      "build": 82,
+      "value": 85,
+      "specs": 84,
+      "comfort": 86,
+      "features": 92
+    },
+    "freq": "長時間バッテリーと多機能アプリを備えたANCヘッドホン（標準音は低域強め・高域が荒れやすい）",
+    "target": "ANCとバッテリー、アプリ機能（Personi-Fi/EQ/各種モード）を重視しつつ、音はEQで整えて使う前提のユーザー",
+    "sound": {
+      "freqResponse": 75,
+      "lowFreq": 88,
+      "thdN": 86,
+      "stepResponse": 78,
+      "impulse": 76,
+      "soundstage": 74,
+      "imaging": 78,
+      "channelSep": 82,
+      "resolution": 78,
+      "dynamicRange": 80,
+      "timbre": 74,
+      "micPre": 78,
+      "outputPower": 92
+    },
+    "summary": "JBL Tour One M2は、最大50時間（ANCオフ）/30時間（ANCオン）のバッテリーや多彩なアプリ機能を備えたワイヤレスNCヘッドホン。第三者レビューではANCと電池持ちは評価される一方、標準チューニングは低域が強めで高域が荒れやすく、音質面はEQ前提になりやすい点が指摘される。純粋な音質は上位（Bose/Sony/Sennheiser）に届きにくいためB上位とした。",
+    "pros": [
+      "バッテリーが長い（仕様：ANCオフ最大50h/ANCオン最大30h）",
+      "アプリ機能が多い（EQ/Personi-Fi/各種モード）",
+      "ANC性能は良好とされるレビューが多い"
+    ],
+    "cons": [
+      "標準音が低域過多になりやすく高域が荒れやすい",
+      "コーデック面でハイレゾBT対応が弱い（競合と比べて不利になりやすい）",
+      "音質を重視するならEQや有線運用が前提になりやすい"
+    ],
+    "alts": [
+      "Sony WH-1000XM5",
+      "Bose QuietComfort Headphones",
+      "Sennheiser MOMENTUM 4 Wireless"
+    ],
+    "eq": {
+      "gradeEq": "A",
+      "scoreEq": 85,
+      "soundEq": {
+        "freqResponse": 84,
+        "lowFreq": 86,
+        "thdN": 86,
+        "stepResponse": 78,
+        "impulse": 76,
+        "soundstage": 74,
+        "imaging": 80,
+        "channelSep": 82,
+        "resolution": 80,
+        "dynamicRange": 80,
+        "timbre": 82,
+        "micPre": 78,
+        "outputPower": 92
+      },
+      "diff": "JBL HeadphonesアプリのEQで低域を少し抑え、高域の刺さりを軽く整えると、標準音よりバランスが取りやすくなります。Personi-Fiは好みが分かれるので、まずはフラット寄りEQから始めるのがおすすめです。",
+      "tips": [
+        "低域を少し下げて中域の見通しを確保",
+        "高域が刺さる場合は上側のバンドを少し下げる",
+        "空間系/強い補正は比較しながら控えめに"
+      ]
+    },
+    "evidence": {
+      "confidence": {
+        "level": "medium",
+        "score": 0.76
+      },
+      "basis": [
+        "メーカー公式仕様（インピーダンス/感度/電池など）",
+        "第三者レビュー/測定系記事（周波数特性・ANC・総評）"
+      ],
+      "note": "JBL公式仕様（32Ω/117dB SPL@1kHz/最大50h）と、TechGearLab/Consumer Reports/Tom's Guide等の第三者レビューを参照。周波数特性は低域強め・高域の荒れが指摘され、音質はEQ前提として評価。ANC/機能性/電池で加点しつつ、素点82、EQ後85とした。",
+      "sources": [
+        {
+          "label": "JBL公式: Tour One M2（仕様）",
+          "type": "manufacturer specs",
+          "url": "https://www.jbl.com/TOUR-ONE-M2.html"
+        },
+        {
+          "label": "JBL Tour One M2 Specsheet (PDF)",
+          "type": "manufacturer specs",
+          "url": "https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw5009e750/pdfs/JBL_Tour_One_M2_Specsheet_EN.pdf"
+        },
+        {
+          "label": "TechGearLab review: JBL Tour One M2",
+          "type": "third-party review (with measurements)",
+          "url": "https://www.techgearlab.com/reviews/audio/wireless-headphones/jbl-tour-one-m2"
+        },
+        {
+          "label": "Consumer Reports: JBL Tour One M2",
+          "type": "third-party review",
+          "url": "https://www.consumerreports.org/electronics-computers/headphones/jbl-tour-one-m2/m409789/"
+        },
+        {
+          "label": "Tom's Guide review: JBL Tour One M2",
+          "type": "third-party review",
+          "url": "https://www.tomsguide.com/audio/headphones/jbl-tour-one-m2-review"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4af08e4b/JBL_TOUR_One_M2_ProductImage_Right_Black.png?sh=535&sw=535",
+      "alt": "JBL Tour One M2 製品写真",
+      "sourceUrl": "https://www.jbl.com/TOUR-ONE-M2.html",
+      "credit": "JBL official product image"
+    },
+    "impedance": 32,
+    "sensitivity": 117,
+    "requiredPower": 0.2,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "outputImpedance": null,
+    "sensitivityUnit": "dB SPL/mW",
+    "requiredPowerUnit": "mW",
+    "ampPowerUnit": "mW",
+    "outputImpedanceUnit": "ohm",
+    "specNotes": "requiredPower is a calculated approximate power for 110 dB SPL from published sensitivity (117 dB SPL @1kHz, 1mW). For 110 dB, requiredPower ~= 10^((110-117)/10) = 0.20 mW.",
+    "specSource": "https://www.jbl.com/TOUR-ONE-M2.html",
     "headphonePower32ohm": null,
     "headphonePower300ohm": null,
     "headphonePowerUnit": "mW",
@@ -12815,6 +14208,153 @@
     "internalAmpPowerUnit": "W",
     "maxSPLUnit": "dB SPL"
   },
+  "revel m106": {
+    "name": "Revel Performa3 M106",
+    "category": "パッシブスピーカー",
+    "price": "約¥180,000",
+    "grade": "A",
+    "score": 92,
+    "metrics": {
+      "build": 92,
+      "value": 80,
+      "specs": 95,
+      "comfort": 76,
+      "features": -1
+    },
+    "freq": "Harman系設計の高測定性能ブックシェルフ（Spinorama/指向性が非常に優秀）",
+    "target": "測定に裏付けられた中立性と指向性、部屋での一貫性を重視するパッシブスピーカー用途（2ch/デスク/小〜中規模ルーム）",
+    "sound": {
+      "freqResponse": 92,
+      "lowFreq": 86,
+      "thdN": 90,
+      "stepResponse": 88,
+      "impulse": 90,
+      "soundstage": 90,
+      "imaging": 90,
+      "channelSep": -1,
+      "resolution": 88,
+      "dynamicRange": 88,
+      "timbre": 92,
+      "micPre": -1,
+      "outputPower": 84
+    },
+    "summary": "Revel Performa3 M106は、Spinorama（Klippel NFS由来データ）で指向性と周波数バランスが非常に良好とされる定番ブックシェルフ。測定上の癖が少なく、部屋の反射音込みでも大きく破綻しにくい設計が強み。低域は単体だと量感に限界があるため、EQやサブウーファー併用で完成度が上がります。",
+    "pros": [
+      "Spinorama上の指向性/バランスが非常に優秀",
+      "測定上の癖が少なく、部屋での一貫性が高い",
+      "EQ/サブ併用で弱点が素直に伸びる"
+    ],
+    "cons": [
+      "単体の低域拡張は物理的に限界がある",
+      "値引き前提になりやすく、定価だとコスパが弱い",
+      "背面ポートのため設置条件に影響されやすい"
+    ],
+    "alts": [
+      "KEF R3 Meta",
+      "Revel Concerta2 M16",
+      "Polk Reserve R200"
+    ],
+    "eq": {
+      "gradeEq": "S",
+      "scoreEq": 95,
+      "soundEq": {
+        "freqResponse": 95,
+        "lowFreq": 88,
+        "thdN": 90,
+        "stepResponse": 88,
+        "impulse": 90,
+        "soundstage": 90,
+        "imaging": 91,
+        "channelSep": -1,
+        "resolution": 89,
+        "dynamicRange": 88,
+        "timbre": 95,
+        "micPre": -1,
+        "outputPower": 84
+      },
+      "diff": "軽いピーク/ディップをPEQで整えると、既に良好なバランスがさらに詰まり、音色の自然さと聴き疲れの少なさが上がります。まずは200Hz以上の中高域を優先して整え、低域は設置/部屋次第で調整するのが安全です。",
+      "tips": [
+        "中高域（200Hz以上）の小さな癖を優先して整える",
+        "低域は設置/壁距離で大きく変わるので控えめに",
+        "測定（REW等）があると精度が上がる"
+      ]
+    },
+    "sub": {
+      "gradeSub": "S",
+      "scoreSub": 97,
+      "soundSub": {
+        "freqResponse": 95,
+        "lowFreq": 98,
+        "thdN": 90,
+        "stepResponse": 88,
+        "impulse": 90,
+        "soundstage": 90,
+        "imaging": 91,
+        "channelSep": -1,
+        "resolution": 89,
+        "dynamicRange": 92,
+        "timbre": 95,
+        "micPre": -1,
+        "outputPower": 84
+      },
+      "diff": "80Hz前後でサブウーファーを自然に足すと、M106単体の低域拡張と最大SPLの弱点が大幅に改善します。位相/ディレイとクロス付近の山谷を測定で合わせると、測定上の強みを崩さず完成度が上がります。"
+    },
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.9
+      },
+      "basis": [
+        "Klippel NFS/Spinorama測定（ASR由来）",
+        "メーカー公式仕様"
+      ],
+      "note": "Spinorama.orgのASR由来データ（Klippel NFS）で指向性と周波数バランスの良さを確認。メーカー仕様では8Ω/87dB/推奨50-150W、低域-3dB 59Hz等を確認。スピーカー評価は周波数特性と指向性、歪み傾向を第一に扱い、同カテゴリ（M16/Polk R200/KEF R3 Meta）との相対整合性で素点92、EQ後95、サブ併用97とした。",
+      "sources": [
+        {
+          "label": "Spinorama Revel M106 (ASR / Klippel NFS data)",
+          "type": "third-party Klippel NFS data",
+          "url": "https://www.spinorama.org/speakers/Revel%20M106/ASR/index_asr.html"
+        },
+        {
+          "label": "Revel公式: M106 製品ページ（仕様）",
+          "type": "manufacturer specs",
+          "url": "https://www.revelspeakers.com/products/types/bookshelf/M106-.html"
+        },
+        {
+          "label": "Stereophile: Revel Performa3 M106 specifications",
+          "type": "third-party specs",
+          "url": "https://stereophile.com/content/revel-performa3-m106-loudspeaker-specifications"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://www.revelspeakers.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwb3cfdd28/Revel_M106_Black_1605x1605_HERO.jpg?sw=1200&sh=1200&sm=fit&sfrm=png",
+      "alt": "Revel Performa3 M106 製品写真",
+      "sourceUrl": "https://www.revelspeakers.com/products/types/bookshelf/M106-.html",
+      "credit": "Revel official product image"
+    },
+    "impedance": 8,
+    "sensitivity": 87,
+    "requiredPower": 50,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "outputImpedance": null,
+    "sensitivityUnit": "dB/2.83V/1m",
+    "requiredPowerUnit": "W",
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "specNotes": "Nominal impedance is 8 ohms; sensitivity is 87 dB @ 2.83V/1m; recommended amplifier power is 50-150 W.",
+    "specSource": "https://www.revelspeakers.com/products/types/bookshelf/M106-.html",
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL"
+  },
   "polk r200": {
     "name": "Polk Reserve R200",
     "category": "パッシブスピーカー",
@@ -15792,6 +17332,109 @@
       "credit": "Truthear official product image"
     }
   },
+  "truthear nova": {
+    "impedance": 14.8,
+    "sensitivity": 123,
+    "requiredPower": 3.4,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "dB SPL/Vrms",
+    "requiredPowerUnit": "mW",
+    "ampPowerUnit": "mW",
+    "headphonePowerUnit": "mW",
+    "outputImpedanceUnit": "ohm",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specNotes": "RequiredPower is calculated for 110 dB SPL from 14.8 ohm / 123 dB SPL at 1 Vrms sensitivity (ShenzhenAudio listing).",
+    "specSource": "https://shenzhenaudio.com/products/truthear-nova-1dd-4ba-in-ear-headphone",
+    "name": "Truthear NOVA",
+    "category": "インイヤーモニター",
+    "price": "約¥25,000",
+    "grade": "A",
+    "score": 89,
+    "metrics": {
+      "build": 80,
+      "value": 90,
+      "specs": 90,
+      "comfort": 80,
+      "features": 50
+    },
+    "freq": "Harman寄り・ウォーム/ナチュラル",
+    "target": "中価格帯で測定ベースのバランスが良いハイブリッドIEMを探すユーザー",
+    "sound": {
+      "freqResponse": 92,
+      "lowFreq": 88,
+      "thdN": 90,
+      "stepResponse": 88,
+      "impulse": 87,
+      "soundstage": 83,
+      "imaging": 88,
+      "channelSep": 87,
+      "resolution": 89,
+      "dynamicRange": 86,
+      "timbre": 88,
+      "micPre": -1,
+      "outputPower": -1
+    },
+    "summary": "1DD+4BAの3Way構成。メーカーの設計意図はHarman系ターゲットに近い周波数特性で、第三者の周波数特性データでも概ねそれに沿う傾向。中価格帯IEMとして、音のバランスと解像感の両立を狙ったモデル。",
+    "pros": [
+      "周波数特性がターゲットに近く、癖が少ない",
+      "価格帯の割に解像感/分離が高い",
+      "駆動しやすい（高感度）"
+    ],
+    "cons": [
+      "シェルが大きめでフィットは個人差",
+      "音場の広さは突出しない",
+      "付属ケーブル/耳掛け部の好みが分かれやすい"
+    ],
+    "alts": [
+      "Moondrop KATO",
+      "Truthear x Crinacle ZERO:RED",
+      "Moondrop Blessing 3"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "medium",
+        "score": 0.8
+      },
+      "basis": [
+        "メーカー仕様",
+        "第三者の周波数特性測定（Crinacle Graph Database）",
+        "販売店仕様（インピーダンス/感度）"
+      ],
+      "note": "スコアは測定ベースで調整。周波数特性はCrinacleのグラフDBを主参照、インピーダンス/感度はShenzhenAudio記載値を参照。個人の感想は根拠に用いない。",
+      "sources": [
+        {
+          "label": "TRUTHEAR NOVA product page",
+          "type": "manufacturer specs",
+          "url": "https://truthear.com/products/nova"
+        },
+        {
+          "label": "ShenzhenAudio NOVA specs (impedance/sensitivity)",
+          "type": "spec listing",
+          "url": "https://shenzhenaudio.com/products/truthear-nova-1dd-4ba-in-ear-headphone"
+        },
+        {
+          "label": "Crinacle Graph Database (Truthear Nova)",
+          "type": "third-party measurements",
+          "url": "https://crinacle.com/graphs/iems/truthear-nova/"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://cdn.prod.website-files.com/63bcdfa5158ffcd72a7a8d8e/66457fd840bb2326343c0f1f_NOVA.jpg",
+      "alt": "Truthear NOVA 製品写真",
+      "sourceUrl": "https://truthear.com/products/nova",
+      "credit": "Truthear official product image"
+    }
+  },
   "moondrop kato": {
     "impedance": 32,
     "sensitivity": 123,
@@ -16818,6 +18461,103 @@
       "alt": "SIMGOT EA500LM IEM",
       "sourceUrl": "https://www.linsoul.com/products/simgot-ea500-lm",
       "credit": "Linsoul product image"
+    }
+  },
+  "simgot em6l": {
+    "impedance": 26,
+    "sensitivity": 119,
+    "requiredPower": 4.8,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "dB SPL/Vrms",
+    "requiredPowerUnit": "mW",
+    "ampPowerUnit": "mW",
+    "headphonePowerUnit": "mW",
+    "outputImpedanceUnit": "ohm",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specNotes": "requiredPower is a calculated approximate power for 110 dB SPL from published impedance (26Ω) / sensitivity (119 dB SPL/Vrms @1kHz).",
+    "specSource": "https://www.e-earphone.jp/products/380380",
+    "name": "SIMGOT EM6L",
+    "category": "インイヤーモニター",
+    "price": "約¥19,000",
+    "grade": "A",
+    "score": 88,
+    "metrics": {
+      "build": 82,
+      "value": 90,
+      "specs": 88,
+      "comfort": 84,
+      "features": 52
+    },
+    "freq": "Harman 2019寄り（中低域ややウォーム）",
+    "target": "中価格帯で測定ベースのバランスが良いハイブリッドIEMを探すユーザー",
+    "sound": {
+      "freqResponse": 90,
+      "lowFreq": 86,
+      "thdN": 88,
+      "stepResponse": 86,
+      "impulse": 86,
+      "soundstage": 84,
+      "imaging": 86,
+      "channelSep": 86,
+      "resolution": 88,
+      "dynamicRange": 86,
+      "timbre": 86,
+      "micPre": -1,
+      "outputPower": -1
+    },
+    "summary": "1DD+4BAの5ドライバーハイブリッドIEM。第三者のIEC-711準拠測定でもHarman 2019ターゲット付近の帯域バランスを狙った傾向が見え、価格帯としては高い解像感とバランスを両立しやすいモデル。フィットや個体差（ノズル部のトラブル報告など）の話題もあるため、購入後の初期チェックは推奨。",
+    "pros": [
+      "周波数特性がターゲットに近く癖が少ない傾向",
+      "価格帯の割に解像感/分離が高い",
+      "駆動しやすい（高感度）"
+    ],
+    "cons": [
+      "フィットは個人差（シェル形状/ノズル）",
+      "高域の刺激が環境/耳で強く出る場合がある",
+      "個体差/QCの話題があるため初期確認推奨"
+    ],
+    "alts": [
+      "SIMGOT EA500LM",
+      "Truthear HEXA",
+      "Moondrop Aria 2"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.84
+      },
+      "basis": [
+        "販売店仕様（インピーダンス/感度）",
+        "第三者の周波数特性測定（IEC-711）"
+      ],
+      "note": "周波数特性（第三者測定）と、販売店掲載の仕様（26Ω/119dB/Vrms）を根拠にスコア化。個人の感想やブランド人気は根拠に用いない。",
+      "sources": [
+        {
+          "label": "e☆イヤホン EM6L product page (specs/images)",
+          "type": "spec listing",
+          "url": "https://www.e-earphone.jp/products/380380"
+        },
+        {
+          "label": "Headphonesty EM6L review (with measurements)",
+          "type": "third-party measurements",
+          "url": "https://www.headphonesty.com/2024/01/simgot-em6l-review/"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://www.e-earphone.jp/cdn/shop/files/599470_1375570_1024x1024.jpg?v=1741384867",
+      "alt": "SIMGOT EM6L 製品写真",
+      "sourceUrl": "https://www.e-earphone.jp/products/380380",
+      "credit": "e☆イヤホン product image"
     }
   },
   "tangzu waner sg": {
@@ -18657,6 +20397,109 @@
       "alt": "MOTU M4 audio interface",
       "sourceUrl": "https://motu.com/en-us/products/m-series/m4/",
       "credit": "MOTU official product image"
+    }
+  },
+  "motu ultralite mk5": {
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "dB SPL/mW",
+    "requiredPowerUnit": "mW",
+    "ampPowerUnit": "W",
+    "headphonePowerUnit": "mW",
+    "outputImpedanceUnit": "ohm",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specNotes": "公称の詳細スペックはメーカー資料/ユーザーガイドを参照。第三者測定はレビューと併せて参照する。",
+    "specSource": "https://cdn-data.motu.com/manuals/usb-c-audio/UltraLite-mk5_User_Guide.pdf",
+    "name": "MOTU UltraLite mk5",
+    "category": "オーディオインターフェース",
+    "price": "約¥110,000",
+    "grade": "A",
+    "score": 92,
+    "metrics": {
+      "build": 90,
+      "value": 78,
+      "specs": 95,
+      "comfort": -1,
+      "features": 95
+    },
+    "freq": "ハイエンド寄り・低歪み/高DRを狙う設計",
+    "target": "入出力数が多く、測定上の性能も高いUSB-CオーディオIFを探すユーザー",
+    "sound": {
+      "freqResponse": 98,
+      "lowFreq": 98,
+      "thdN": 95,
+      "stepResponse": 94,
+      "impulse": 92,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": 95,
+      "resolution": 94,
+      "dynamicRange": 96,
+      "timbre": -1,
+      "micPre": 92,
+      "outputPower": 92
+    },
+    "summary": "18入力/22出力、DSPミキサー/エフェクト、ループバックなどを備えた多入出力USB-CオーディオIF。メーカー/販売店の仕様では高ダイナミックレンジ・低歪みを強調しており、第三者レビューでも低レイテンシー運用やルーティング柔軟性が評価されやすい。測定上の性能とI/Oの多さを両立したい用途に向く。",
+    "pros": [
+      "多入出力（18x22）でルーティング自由度が高い",
+      "低歪み/高DRを狙った設計（仕様上）",
+      "ループバック/低レイテンシーなど配信・制作向け機能が豊富"
+    ],
+    "cons": [
+      "価格が高めでコスパは用途次第",
+      "ソフトウェア設定が多く、初見は複雑になりやすい",
+      "入出力が多いぶん配線と運用設計が必要"
+    ],
+    "alts": [
+      "RME Babyface Pro FS",
+      "MOTU M4",
+      "Audient iD14 MKII"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "medium",
+        "score": 0.82
+      },
+      "basis": [
+        "メーカー資料（ユーザーガイド）",
+        "第三者レビュー（Sound On Sound）",
+        "販売店スペック（DAC/THD+N/DRの記載）"
+      ],
+      "note": "オーディオIFは電気特性（THD+N/DR/SINAD等）と実運用（レイテンシー/ルーティング/安定性）が重要。公開されている第三者レビューとメーカー資料を優先し、主観的な評価は根拠にしない。",
+      "sources": [
+        {
+          "label": "MOTU UltraLite-mk5 User Guide (PDF)",
+          "type": "manufacturer document",
+          "url": "https://cdn-data.motu.com/manuals/usb-c-audio/UltraLite-mk5_User_Guide.pdf"
+        },
+        {
+          "label": "Sound On Sound: MOTU UltraLite-mk5 review",
+          "type": "third-party review",
+          "url": "https://www.soundonsound.com/reviews/motu-ultralite-mk5"
+        },
+        {
+          "label": "Sound House: MOTU UltraLite mk5 specs (DR/THD+N)",
+          "type": "spec listing",
+          "url": "https://www.soundhouse.co.jp/products/detail/item/291119/"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://www.ishibashi.co.jp/ec/pic/product/4580101341678/4580101341678_1_s.jpg",
+      "alt": "MOTU UltraLite mk5 製品写真",
+      "sourceUrl": "https://www.ishibashi.co.jp/ec/product/4580101341678",
+      "credit": "Ishibashi product image"
     }
   },
   "universal audio volt 2": {
@@ -20844,6 +22687,113 @@
       "note": "Subwoofer score is measurement-first. 100 is reserved for measured audibility-limit behavior; PB-1000 Pro is very strong for price but still room/placement/output dependent."
     }
   },
+  "monoprice monolith m-10 v2": {
+    "name": "Monolith by Monoprice M-10 V2",
+    "category": "アクティブサブウーファー",
+    "price": "約$499 / 約¥80,000前後",
+    "grade": "A",
+    "score": 92,
+    "metrics": {
+      "build": 90,
+      "value": 88,
+      "specs": 92,
+      "comfort": -1,
+      "features": 70
+    },
+    "freq": "THX Select認証・低域重視",
+    "target": "予算を抑えつつ、CEA-2010などの測定で出力が確認できるサブウーファーを探すユーザー",
+    "sound": {
+      "freqResponse": 88,
+      "lowFreq": 90,
+      "thdN": 88,
+      "stepResponse": 84,
+      "impulse": 84,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": -1,
+      "resolution": 86,
+      "dynamicRange": 90,
+      "timbre": 86,
+      "micPre": -1,
+      "outputPower": 92
+    },
+    "summary": "THX Select認証の10インチサブウーファー。第三者のCEA-2010測定リストにも掲載があり、価格帯の中で高い出力と低域拡張を狙える。サイズ相応に超低域の“量”は上位クラスに譲るが、適切な設置とクロスオーバー設定で主観差の出やすい低域帯域をしっかり支えられるタイプ。",
+    "pros": [
+      "第三者のCEA-2010測定データが参照できる",
+      "価格帯の割に出力/低域拡張が強い傾向",
+      "THX Select認証（一定の設計目標）"
+    ],
+    "cons": [
+      "サイズ相応で、超低域（20Hz未満）の余裕は上位機に劣る",
+      "本体が重く設置性は良くない",
+      "機能（アプリDSP/自動補正）はPro系ほど充実しない"
+    ],
+    "alts": [
+      "RSL Speedwoofer 10S MKII",
+      "SVS PB-1000 Pro",
+      "SVS SB-1000 Pro"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "medium",
+        "score": 0.82
+      },
+      "basis": [
+        "メーカー仕様（Monopriceマニュアル）",
+        "第三者測定（CEA-2010リスト）",
+        "第三者レビュー（製品写真/概要）"
+      ],
+      "note": "測定ベースを優先。Erin's Audio CornerのCEA-2010結果リストに掲載されるMonolith THX 10を参照し、Monoprice公式マニュアルの仕様と整合する範囲でスコア化。V2は外装/更新要素があるため、CEA-2010の数値は『同系統モデルの参照』として扱う。",
+      "sources": [
+        {
+          "label": "Monolith THX Subwoofer Manual (Monoprice)",
+          "type": "manufacturer document",
+          "url": "https://downloads.monoprice.com/files/manuals/24458_Manual_181107.pdf"
+        },
+        {
+          "label": "Erin's Audio Corner CEA-2010 results (Monoprice Monolith THX 10)",
+          "type": "third-party measurements",
+          "url": "https://www.erinsaudiocorner.com/subwoofer_testing/cea-2010_subwoofer_testing/"
+        },
+        {
+          "label": "ecoustics: Affordable Subwoofer Shootout (Monolith M-10 V2)",
+          "type": "third-party review",
+          "url": "https://www.ecoustics.com/reviews/affordable-subwoofer-shootout-2022/"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://cdn.ecoustics.com/db0/wblob/17BA35E873D594/2A73/42AD2/hqye24BOOxDRKFVCmc6AHVbVq6DX_YgeNshQUuNh6ls/monoprice-monolith-m-10-v2-subwoofer-front.jpg",
+      "alt": "Monoprice Monolith M-10 V2 製品写真",
+      "sourceUrl": "https://www.ecoustics.com/reviews/affordable-subwoofer-shootout-2022/",
+      "credit": "ecoustics product photo"
+    },
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "dB/2.83V/1m",
+    "requiredPowerUnit": "W",
+    "ampPowerUnit": "W",
+    "headphonePowerUnit": "mW",
+    "outputImpedanceUnit": "ohm",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specNotes": "サブウーファーは感度/インピーダンスよりも、CEA-2010等の最大出力と低域拡張が重要。",
+    "specSource": "https://downloads.monoprice.com/files/manuals/24458_Manual_181107.pdf",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Subwoofer score is measurement-first. Values near 100 require strong third-party CEA-2010 output plus low distortion across the passband; this model is scored as high value but not at audibility-limit tier."
+    }
+  },
   "svs pb-2000 pro": {
     "name": "SVS PB-2000 Pro",
     "category": "アクティブサブウーファー",
@@ -21390,6 +23340,113 @@
       "note": "Amplifier score is measurement-first. PA3s has audibly transparent frequency response and low distortion in normal use, but output headroom keeps the overall score below stronger power amplifiers."
     }
   },
+  "fosi audio za3": {
+    "name": "Fosi Audio ZA3",
+    "category": "パワーアンプ",
+    "price": "約¥25,000",
+    "grade": "A",
+    "score": 88,
+    "metrics": {
+      "build": 78,
+      "value": 92,
+      "specs": 90,
+      "comfort": -1,
+      "features": 70
+    },
+    "freq": "TPA3255系Class D・バランス入力/モノ対応",
+    "target": "低価格でバランス入力も使える小型パワーアンプ（スピーカー用）を探すユーザー",
+    "sound": {
+      "freqResponse": 98,
+      "lowFreq": 98,
+      "thdN": 90,
+      "stepResponse": 92,
+      "impulse": 90,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": 92,
+      "resolution": 90,
+      "dynamicRange": 90,
+      "timbre": -1,
+      "micPre": -1,
+      "outputPower": 94
+    },
+    "summary": "バランス入力（XLR）とRCA入力、ステレオ/モノ動作を備える小型Class Dパワーアンプ。第三者測定（ASR）では、価格帯としては良好な歪み/ノイズ特性が確認されやすい一方、電源（48V PSU）や負荷条件で最大出力やクリップ挙動が変わるため、スペックは控えめに扱うのが安全。ブックシェルフ中心のデスクトップ用途で、配線ノイズを避けたい場合に有力。",
+    "pros": [
+      "バランス入力対応でPC周りのノイズに強くしやすい",
+      "小型で設置しやすい",
+      "第三者測定（ASR）で電気特性が確認できる"
+    ],
+    "cons": [
+      "最大出力は電源（PSU）や負荷で大きく変動",
+      "大音量/低能率スピーカー用途では余裕が不足しやすい",
+      "付加機能（DSP/アプリ等）は無い"
+    ],
+    "alts": [
+      "Topping PA3s",
+      "Topping PA5 II",
+      "AIYIMA A07"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "medium",
+        "score": 0.82
+      },
+      "basis": [
+        "メーカー仕様/説明",
+        "第三者測定（ASR）",
+        "既存DB内パワーアンプとの相対比較"
+      ],
+      "note": "パワーアンプは電気特性（歪み/ノイズ/出力/負荷安定性）を第一に評価。ASRの測定を主根拠にし、メーカーの最大出力表記は条件依存のため控えめに扱う。",
+      "sources": [
+        {
+          "label": "Fosi Audio ZA3 user instruction (specs / rated power notes)",
+          "type": "manufacturer specs",
+          "url": "https://fosiaudio.com/pages/user-instruction-za3"
+        },
+        {
+          "label": "Audio Science Review: Fosi Audio ZA3 Amplifier Review (measurements)",
+          "type": "third-party measurement",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/fosi-audio-za3-amplifier-review.52139/"
+        },
+        {
+          "label": "Fosi Audio ZA3 product page (images)",
+          "type": "manufacturer listing",
+          "url": "https://fosiaudio.com/products/fosi-audio-za3-balanced-dual-mode-class-d-amplifier"
+        }
+      ]
+    },
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/2251/7913/files/ZA3_a9210344-fd70-4617-a836-ea3aa22bdbaf.jpg",
+      "alt": "Fosi Audio ZA3 製品写真",
+      "sourceUrl": "https://fosiaudio.com/products/fosi-audio-za3-balanced-dual-mode-class-d-amplifier",
+      "credit": "Fosi Audio product image"
+    },
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": 85,
+    "ampPower4ohm": 155,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "dB/2.83V/1m",
+    "requiredPowerUnit": "W",
+    "ampPowerUnit": "W",
+    "headphonePowerUnit": "mW",
+    "outputImpedanceUnit": "ohm",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specNotes": "定格出力は電源（48V PSU）と負荷条件に依存。ここではメーカー表記と第三者測定の傾向を踏まえ、控えめな目安として8Ω 85W/ch、4Ω 155W/chを記載。",
+    "specSource": "https://fosiaudio.com/pages/user-instruction-za3",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Amplifier score is measurement-first. 100 is reserved for audibility-limit electrical behavior at relevant power levels into real loads."
+    }
+  },
   "bowers wilkins px8 s2": {
     "name": "Bowers & Wilkins Px8 S2",
     "category": "ワイヤレスNCヘッドホン",
@@ -21556,18 +23613,18 @@
       "micPre": -1,
       "outputPower": 96
     },
-    "summary": "Neumann U 87 Ai is scored from documented microphone specifications: 20 Hz-20 kHz response, three polar patterns, 12 dB-A self-noise, 117 dB max SPL or 127 dB with pad, 28 mV/Pa sensitivity, and 200 ohm output impedance. Studio reputation and subjective tone preference are excluded from the score.",
+    "summary": "Neumann U 87 Aiは、3指向性、-10dBパッド、ローカットを備えたスタジオ定番のラージダイアフラムコンデンサーマイク。公式仕様では20Hz〜20kHz、12dB-A自己雑音、117dB SPLまたはパッド使用時127dB SPL、28mV/Pa感度、200Ω出力。ブランド神話や主観的な音色評価ではなく、測定仕様と運用範囲の広さを中心に93点へ整理。",
     "pros": [
-      "Three polar patterns, pad, and low-cut filter make the measured operating range flexible",
-      "High 28 mV/Pa sensitivity is easy to drive from ordinary preamps",
-      "Wide rated frequency range and controlled noise for studio vocal/instrument use",
-      "12 dB-A self-noise is practically quiet, though not state of the art"
+      "3指向性、パッド、ローカットで録音条件に合わせやすい",
+      "28mV/Paの高感度で一般的なプリアンプでも扱いやすい",
+      "スタジオ録音に十分な周波数範囲とノイズ性能",
+      "自己雑音12dB-Aは実用上かなり静か"
     ],
     "cons": [
-      "Self-noise is higher than ultra-low-noise modern condensers such as LCT 540 S or Rode NT1",
-      "Maximum SPL is lower than C414 XLII with pad enabled",
-      "Very high price is not justified by measurement performance alone",
-      "Tone character is product-specific, but preference for that tone is not counted as evidence"
+      "LCT 540 SやRode NT1のような現代超低ノイズ機より自己雑音は多い",
+      "パッド使用時でも最大SPLはC414 XLII級より低い",
+      "価格の高さは測定性能そのものの根拠にはしない",
+      "音色の好みや定番ブランド性はスコア根拠から除外"
     ],
     "alts": [
       "AKG C414 XLII",
@@ -21668,7 +23725,7 @@
       "micPre": -1,
       "outputPower": 99
     },
-    "summary": "Lewitt LCT 540 S is evaluated primarily from its unusually low self-noise, high signal-to-noise ratio, sensitivity, max SPL, and published response behavior. The score does not include subjective prestige or tonal preference.",
+    "summary": "Lewitt LCT 540 Sは、4dB-A自己雑音、90dB-A S/N、41mV/Pa感度、136dB SPL、132dBダイナミックレンジを公称する超低ノイズ系コンデンサーマイク。主観的なブランド評価ではなく、公開仕様のノイズ性能と感度を第一に評価し、静かな声・環境音・繊細な楽器録音で非常に強い。",
     "pros": [
       "4dB-Aの極めて低い自己雑音",
       "132dBの広いダイナミックレンジ",
@@ -21780,18 +23837,18 @@
       "micPre": -1,
       "outputPower": 88
     },
-    "summary": "TELEFUNKEN ELA M 251E is scored from documented specifications rather than rarity, vintage status, or subjective tone reputation. Relevant evidence is 20 Hz-20 kHz response, cardioid/omni/figure-8 patterns, 17 mV/Pa sensitivity, 9 dBA self-noise, 130 dB max SPL, 200 ohm output impedance, CK12-style capsule, and tube circuit behavior.",
+    "summary": "TELEFUNKEN ELA M 251Eは、3指向性、CK12系カプセル、真空管回路を備えた最高級ラージダイアフラムマイク。公式/公開仕様では20Hz〜20kHz、17mV/Pa感度、9dBA自己雑音、130dB SPL、200Ω出力。希少性やヴィンテージ的な評価はスコアに入れず、測定仕様では現代の超低ノイズ機に届かないため91点に抑えている。",
     "pros": [
-      "9 dBA self-noise is low for a tube condenser microphone",
-      "Three polar patterns support controlled recording setups",
-      "Wide rated 20 Hz-20 kHz response",
-      "Tube/capsule coloration can be useful, but is treated as measurable coloration rather than preference"
+      "真空管コンデンサーとしては9dBAの低自己雑音",
+      "3指向性で録音セットアップを作りやすい",
+      "20Hz〜20kHzの広い公称周波数範囲",
+      "回路由来の色付けは好みではなく測定上の特性として扱う"
     ],
     "cons": [
-      "Noise performance is not as strong as LCT 540 S or Rode NT1",
-      "Maximum SPL and dynamic range are below the best modern utility condensers",
-      "Extremely high price is not counted as measurement evidence",
-      "Tube circuitry can add coloration and maintenance variables"
+      "ノイズ性能はLCT 540 SやRode NT1ほど強くない",
+      "最大SPLとダイナミックレンジは現代実用コンデンサー最上位に届かない",
+      "非常に高価だが価格は測定性能の根拠にしない",
+      "真空管回路のため色付けやメンテナンス要素がある"
     ],
     "alts": [
       "Neumann U 87 Ai",
@@ -21861,5 +23918,1277 @@
       "version": "2026-05-11-audibility-limit-v1",
       "note": "Microphone score is measurement/spec-first where possible. ELA M 251E is not scored as hearing-limit; its score reflects documented frequency range, self-noise, max SPL, polar patterns, and tube-circuit behavior, not brand prestige or subjective preference."
     }
+  },
+  "se electronics x1 s": {
+    "name": "sE Electronics X1 S",
+    "category": "コンデンサーマイク",
+    "price": "約¥18,000〜25,000",
+    "grade": "A",
+    "score": 90,
+    "metrics": {
+      "build": 88,
+      "value": 95,
+      "specs": 91,
+      "comfort": 84,
+      "features": 82
+    },
+    "freq": "低価格・低ノイズ・高SPL対応の万能コンデンサー",
+    "target": "低予算でボーカル、楽器、配信まで幅広く録りたいホームスタジオ",
+    "sound": {
+      "freqResponse": 88,
+      "lowFreq": 88,
+      "thdN": 91,
+      "stepResponse": 90,
+      "impulse": 84,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": -1,
+      "resolution": 90,
+      "dynamicRange": 98,
+      "timbre": 86,
+      "micPre": -1,
+      "outputPower": 97
+    },
+    "summary": "sE Electronics X1 Sは、低価格帯ながら30mV/Paの高めの感度、9dB-Aの自己雑音、最大160dB SPL対応、-10/-20dBパッド、80/160Hzローカットを備えたXLRコンデンサーマイク。AT2020よりノイズと大音量耐性で有利、Rode NT1 5th Genほどの超低ノイズ/USB機能はないため、測定スペック重視でA上位に配置。",
+    "pros": [
+      "9dB-Aの低自己雑音で価格帯として優秀",
+      "最大160dB SPL対応でギターキャビネットやドラムにも強い",
+      "-10/-20dBパッドと80/160Hzローカットを搭載",
+      "30mV/Paの感度で一般的なオーディオIFでも扱いやすい"
+    ],
+    "cons": [
+      "単一指向性のみでマルチパターンではない",
+      "Rode NT1やLCT 540 Sのような聴覚限界級の低ノイズではない",
+      "XLR専用なので48Vファンタム電源対応IFが必要"
+    ],
+    "alts": [
+      "Audio-Technica AT2020",
+      "Rode NT1 5th Gen",
+      "Lewitt LCT 240 PRO"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.88
+      },
+      "basis": [
+        "メーカー公式仕様",
+        "公式ユーザーマニュアル",
+        "第三者レビュー/製品評価",
+        "既存DB内コンデンサーマイクとの測定項目比較"
+      ],
+      "note": "公式仕様で20Hz-20kHz、30mV/Pa、9dB-A自己雑音、140/150/160dB max SPL、131/141/151dB dynamic range、125Ω出力、2段パッド、2段ローカットを確認。低価格帯としてはAT2020より測定スペックが強いが、Rode NT1 5th Genの4.5dB-A級までは届かないため90点に抑えた。",
+      "sources": [
+        {
+          "label": "sE Electronics X1 S official specs",
+          "type": "manufacturer specs",
+          "url": "https://seelectronics.com/products/x1-s/"
+        },
+        {
+          "label": "sE Electronics X1 S user manual",
+          "type": "manufacturer manual",
+          "url": "https://seelectronics.com/wp-content/uploads/2021/11/X1SUserManualv1.6.pdf"
+        },
+        {
+          "label": "Sound On Sound sE Electronics X1 S review reference",
+          "type": "third-party review",
+          "url": "https://www.soundonsound.com/reviews/se-electronics-x1-s-studio-bundle"
+        },
+        {
+          "label": "RecordingHacks sE Electronics X1s specs reference",
+          "type": "third-party specification reference",
+          "url": "https://recordinghacks.com/microphones/SE-Electronics/X1s"
+        }
+      ],
+      "scorePolicy": "Measurement-first. Subjective tone preferences and brand reputation are not used as score evidence. Values near 100 require measured/spec evidence tied to audibility or extreme practical headroom; 110 requires measurement-limit evidence."
+    },
+    "image": {
+      "url": "https://seelectronics.com/wp-content/uploads/2021/11/X1-S-Product-Page-Featured-Image-V2-1.png",
+      "alt": "sE Electronics X1 S condenser microphone",
+      "sourceUrl": "https://seelectronics.com/products/x1-s/",
+      "credit": "sE Electronics official product image"
+    },
+    "impedance": 125,
+    "sensitivity": 30,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": 125,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": 160,
+    "sensitivityUnit": "mV/Pa",
+    "requiredPowerUnit": null,
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL with -20 dB pad",
+    "specSource": "https://seelectronics.com/products/x1-s/",
+    "specNotes": "Official specs list cardioid polar pattern, 20 Hz-20 kHz frequency range, 30 mV/Pa sensitivity, 9 dB equivalent noise level, 85 dB S/N ratio, 140/150/160 dB max SPL at 0/-10/-20 dB pad, 131/141/151 dB dynamic range, 125 ohm electrical impedance, 80/160 Hz low-cut filters, and 48 V phantom power.",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Microphone score is measurement/spec-first. X1 S is scored high for low self-noise, high SPL handling, sensitivity, and practical switchable filters/pads, while subjective tonal preference is not used as a primary scoring basis."
+    }
+  },
+  "shure sm58": {
+    "name": "Shure SM58",
+    "category": "ダイナミックマイク",
+    "price": "約¥13,000〜18,000",
+    "grade": "A",
+    "score": 84,
+    "metrics": {
+      "build": 96,
+      "value": 94,
+      "specs": 78,
+      "comfort": 88,
+      "features": 62
+    },
+    "freq": "近接ボーカル向け・中域明瞭・高耐久ダイナミック",
+    "target": "ライブボーカル、配信、雑音の多い部屋で扱いやすい定番マイクが欲しい人",
+    "sound": {
+      "freqResponse": 78,
+      "lowFreq": 72,
+      "thdN": 86,
+      "stepResponse": 82,
+      "impulse": 90,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": -1,
+      "resolution": 78,
+      "dynamicRange": 84,
+      "timbre": 82,
+      "micPre": -1,
+      "outputPower": 70
+    },
+    "summary": "Shure SM58は、ライブボーカル用途の世界標準とも言える単一指向性ダイナミックマイク。50Hz〜15kHzのボーカル向け帯域設計、内蔵ポップフィルター、空気圧ショックマウント、堅牢な筐体が強み。測定スペックだけなら低自己雑音コンデンサーには届かないが、部屋鳴りや環境音を拾いにくく、近接ボーカルを安定して録れる実用性を評価。",
+    "pros": [
+      "安価で非常に壊れにくい定番機",
+      "近接ボーカルで扱いやすい中域設計",
+      "コンデンサーより部屋鳴りや環境音を拾いにくい",
+      "ファンタム電源不要"
+    ],
+    "cons": [
+      "感度が低く、安いIFではゲイン不足やノイズが出やすい場合がある",
+      "周波数レンジと微細解像度はコンデンサーマイクより狭い",
+      "測定上の透明度や低ノイズ性能を狙うマイクではない"
+    ],
+    "alts": [
+      "Shure SM7B",
+      "Audio-Technica AT2020",
+      "sE Electronics X1 S"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.86
+      },
+      "basis": [
+        "メーカー公式仕様",
+        "公式スペックシート",
+        "長期業務使用実績",
+        "既存DB内マイクとの測定項目比較"
+      ],
+      "note": "公式仕様で50Hz-15kHz、単一指向性、150Ω定格/300Ω実効インピーダンス、-54.5dBV/Pa(1.85mV)前後の低感度を確認。測定限界・聴覚限界級ではなく、堅牢性、近接ボーカルでの安定性、低価格での実用性を中心にA評価。",
+      "sources": [
+        {
+          "label": "Shure SM58 official product page",
+          "type": "manufacturer specs",
+          "url": "https://www.shure.com/en-US/products/microphones/sm58"
+        },
+        {
+          "label": "Shure SM58 spec sheet PDF",
+          "type": "manufacturer datasheet",
+          "url": "https://content-files.shure.com/publications/specSheet/en/sm58-spec-sheet.pdf"
+        },
+        {
+          "label": "Shure SM58 user guide",
+          "type": "manufacturer manual",
+          "url": "https://pubs.shure.com/view/guide/SM58/en-US.pdf"
+        }
+      ],
+      "scorePolicy": "Measurement-first. SM58 is not scored as a transparent studio measurement microphone; subjective fame is excluded, while documented frequency range, sensitivity, impedance, polar behavior, and practical rejection/durability are reflected."
+    },
+    "image": {
+      "url": "https://media.sweetwater.com/m/products/image/41c864ed11uImX0bYwIbu8PpOQzuc7MmwEGIhvSJ.jpg?quality=82&width=1080&height=1080&fit=bounds&canvas=1080%2C1080&ha=41c864ed115a4baa",
+      "alt": "Shure SM58 dynamic vocal microphone",
+      "sourceUrl": "https://www.sweetwater.com/store/detail/SM58--shure-sm58-cardioid-dynamic-vocal-microphone",
+      "credit": "Sweetwater product image"
+    },
+    "impedance": 300,
+    "sensitivity": 1.85,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": 300,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "mV/Pa",
+    "requiredPowerUnit": null,
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm actual / 150 ohm rated",
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specSource": "https://content-files.shure.com/publications/specSheet/en/sm58-spec-sheet.pdf",
+    "specNotes": "Official specs list cardioid dynamic design, 50 Hz-15 kHz vocal-tailored frequency response, -54.5 dBV/Pa sensitivity, 150 ohm rated impedance / 300 ohm actual impedance, built-in spherical filter, and pneumatic shock-mount system.",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Dynamic vocal microphone score is measurement/spec-first. SM58 is intentionally below low-noise condenser microphones for resolution/noise, while practical rejection, ruggedness, and close vocal reliability are credited."
+    }
+  },
+  "neumann tlm 103": {
+    "name": "Neumann TLM 103",
+    "category": "コンデンサーマイク",
+    "price": "約¥180,000〜220,000",
+    "grade": "S",
+    "score": 93,
+    "metrics": {
+      "build": 94,
+      "value": 78,
+      "specs": 95,
+      "comfort": 88,
+      "features": 68
+    },
+    "freq": "7dB-A低ノイズ・高感度・単一指向性ラージダイアフラム",
+    "target": "ボーカル、ナレーション、アコースティック楽器を低ノイズで録りたい本格録音環境",
+    "sound": {
+      "freqResponse": 91,
+      "lowFreq": 90,
+      "thdN": 94,
+      "stepResponse": 93,
+      "impulse": 86,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": -1,
+      "resolution": 94,
+      "dynamicRange": 98,
+      "timbre": 89,
+      "micPre": -1,
+      "outputPower": 94
+    },
+    "summary": "Neumann TLM 103は、U 87系カプセルの流れを持つ単一指向性ラージダイアフラムコンデンサー。公式仕様では自己雑音7dB-A、最大SPL 138dB、感度23mV/Pa、50Ω出力で、測定上はU 87 Aiより低ノイズかつ高SPL寄り。マルチパターンやパッド/ローカットはないため万能機能ではなく、低ノイズ・高感度の単一指向性スタジオマイクとしてS下位〜中位に配置。",
+    "pros": [
+      "7dB-Aの低自己雑音で静かな録音に強い",
+      "23mV/Paの高感度でゲインを稼ぎやすい",
+      "最大138dB SPLで大きめの音源にも対応",
+      "50Ω出力で長いケーブルや一般的なIFでも扱いやすい"
+    ],
+    "cons": [
+      "単一指向性のみでマルチパターンではない",
+      "パッドやローカットを本体に持たない",
+      "価格は高く、LCT 540 SやNT1のようなコスパ型ではない",
+      "明るめの周波数設計は音源や部屋との相性が出る"
+    ],
+    "alts": [
+      "Neumann U 87 Ai",
+      "Lewitt LCT 540 S",
+      "Rode NT1 5th Gen",
+      "sE Electronics X1 S"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.9
+      },
+      "basis": [
+        "メーカー公式仕様",
+        "公式データシート/マニュアル",
+        "第三者レビュー",
+        "既存DB内コンデンサーマイクとの測定項目比較"
+      ],
+      "note": "公式仕様で20Hz-20kHz、23mV/Pa、7dB-A自己雑音、87dB-A S/N、138dB max SPL、131dB dynamic range、50Ω出力を確認。低ノイズと高感度は強いが、単一指向性でパッド/フィルターがないため、機能面と価格面は抑えて総合93点。",
+      "sources": [
+        {
+          "label": "Neumann TLM 103 official specs",
+          "type": "manufacturer specs",
+          "url": "https://www.neumann.com/en-en/products/microphones/tlm-103/"
+        },
+        {
+          "label": "Neumann TLM 103 datasheet/user manual",
+          "type": "manufacturer datasheet",
+          "url": "https://www.neumann.com/globalassets/digizuite/59402-en-tlm103_ni_operation_manual_11_2021.pdf"
+        },
+        {
+          "label": "Sound On Sound Neumann TLM 103 review",
+          "type": "third-party review",
+          "url": "https://www.soundonsound.com/reviews/neumann-tlm103"
+        }
+      ],
+      "scorePolicy": "Measurement-first. Subjective tone preference and brand prestige are not used as primary score evidence. Values near 100 require measured/spec evidence tied to audibility; 110 requires measurement-limit evidence."
+    },
+    "image": {
+      "url": "https://assets.sennheiser.com/assets/TLM-103-with-EA1_Neumann-Studio-Microphone_M.png/Zz1kZTJmOTBjY2U3YWIxMWYwOGNiZDJhMzQxNzliYzkxZA==?width=730",
+      "alt": "Neumann TLM 103 condenser microphone with EA 1 shock mount",
+      "sourceUrl": "https://www.neumann.com/en-en/products/microphones/tlm-103/",
+      "credit": "Neumann official product image"
+    },
+    "impedance": 50,
+    "sensitivity": 23,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": 50,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": 138,
+    "sensitivityUnit": "mV/Pa",
+    "requiredPowerUnit": null,
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specSource": "https://www.neumann.com/en-en/products/microphones/tlm-103/",
+    "specNotes": "Official specs list cardioid polar pattern, 20 Hz-20 kHz frequency range, 23 mV/Pa sensitivity, 7 dB-A equivalent noise, 87 dB-A S/N ratio, 138 dB max SPL at 0.5% THD, 131 dB dynamic range, 50 ohm rated impedance, and 48 V phantom power.",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Microphone score is measurement/spec-first. TLM 103 earns high noise/dynamic/resolution scores from published self-noise, SPL, sensitivity, and impedance data, while pattern flexibility and subjective tonal preference are kept separate."
+    }
+  },
+  "universal audio sd-1": {
+    "name": "Universal Audio SD-1",
+    "category": "ダイナミックマイク",
+    "price": "約¥30,000〜40,000",
+    "grade": "A",
+    "score": 86,
+    "metrics": {
+      "build": 90,
+      "value": 86,
+      "specs": 82,
+      "comfort": 86,
+      "features": 86
+    },
+    "freq": "放送/配信向け・低域カット/プレゼンス切替付きダイナミック",
+    "target": "配信、ポッドキャスト、ボーカル、ギターアンプを1本で扱いたい人",
+    "sound": {
+      "freqResponse": 82,
+      "lowFreq": 76,
+      "thdN": 88,
+      "stepResponse": 84,
+      "impulse": 90,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": -1,
+      "resolution": 82,
+      "dynamicRange": 86,
+      "timbre": 82,
+      "micPre": -1,
+      "outputPower": 62
+    },
+    "summary": "Universal Audio SD-1は、50Hz〜16kHz、カーディオイド、感度1.3mV/Pa、出力インピーダンス200Ωの放送/配信向けダイナミックマイク。200Hzローカットと3〜5kHzのアーティキュレーション・ブーストを本体に備え、Apolloや対応環境ではHemisphereモデリングも使える。測定上は低感度でゲインを多く必要とするため、低ノイズコンデンサーや高感度マイクのようには採点せず、機能性と近接収音の実用性を中心にA評価。",
+    "pros": [
+      "ローカットとプレゼンス切替を本体で使える",
+      "近接音声や配信で背景音を拾いにくい",
+      "内蔵ウインドスクリーンと堅牢な筐体で扱いやすい",
+      "Hemisphereモデリング対応で音作りの幅がある"
+    ],
+    "cons": [
+      "1.3mV/Paの低感度で、十分なクリーンゲインが必要",
+      "周波数レンジと微細解像度は低ノイズコンデンサーに届かない",
+      "Hemisphereは便利だが測定性能そのものではない",
+      "本体が大きく、楽器収録では設置性に注意"
+    ],
+    "alts": [
+      "Shure SM7B",
+      "Shure SM58",
+      "Rode Procaster",
+      "Electro-Voice RE20"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.87
+      },
+      "basis": [
+        "メーカー公式仕様",
+        "国内代理店スペック表",
+        "第三者レビュー",
+        "既存DB内ダイナミックマイクとの測定項目比較"
+      ],
+      "note": "公開仕様で50Hz〜16kHz、カーディオイド、-58dB/Pa(1.3mV)、200Ω、200Hzローカット、3〜5kHzプレゼンスブーストを確認。MusicRadarも高ゲイン要求を指摘しているため、出力感度は明確に減点し、機能性と近接用途の実用性を加点した。",
+      "sources": [
+        {
+          "label": "Universal Audio SD-1 official product page",
+          "type": "manufacturer specs",
+          "url": "https://www.uaudio.com/products/sd-1-standard-dynamic-microphone"
+        },
+        {
+          "label": "Hookup SD-1 spec page",
+          "type": "authorized distributor specs",
+          "url": "https://hookup.co.jp/products/universal-audio/sd-1/spec"
+        },
+        {
+          "label": "MusicRadar Universal Audio SD-1 review",
+          "type": "third-party review",
+          "url": "https://www.musicradar.com/music-tech/microphones/a-versatile-and-durable-dynamic-microphone-suitable-for-a-range-of-applications-universal-audio-sd-1-review"
+        }
+      ],
+      "scorePolicy": "Measurement-first. Software modeling and brand reputation are not treated as raw microphone transparency. Sensitivity, impedance, frequency range, polar behavior, filters, and practical gain requirements drive the score."
+    },
+    "image": {
+      "url": "https://www.uaudio.com/cdn/shop/files/sd-1_gallery_4_1280853b-1710-46d3-9197-b2b242df4d94.png?crop=center&height=1024&v=1747838414&width=1024",
+      "alt": "Universal Audio SD-1 dynamic microphone",
+      "sourceUrl": "https://www.uaudio.com/products/sd-1-standard-dynamic-microphone",
+      "credit": "Universal Audio official product image"
+    },
+    "impedance": 200,
+    "sensitivity": 1.3,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": 200,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "mV/Pa",
+    "requiredPowerUnit": null,
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specSource": "https://hookup.co.jp/products/universal-audio/sd-1/spec",
+    "specNotes": "Published specs list dynamic cardioid design, 50 Hz-16 kHz frequency response, -58 dB (1.3 mV) sensitivity referenced to 1 V/Pa at 1 kHz, 200 ohm output impedance, recommended load impedance above 1 kohm, 200 Hz low-cut filter, 3-5 kHz articulation boost, XLR output, and 735 g body weight.",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Dynamic broadcast microphone score is measurement/spec-first. SD-1 is credited for rejection, switches, and close-vocal practicality, but low sensitivity prevents hearing-limit-style scoring."
+    }
+  },
+  "topping professional cl101": {
+    "name": "TOPPING Professional CL101",
+    "category": "コンデンサーマイク",
+    "price": "約$159 / 約¥25,000〜35,000",
+    "grade": "S",
+    "score": 92,
+    "metrics": {
+      "build": 88,
+      "value": 96,
+      "specs": 96,
+      "comfort": 86,
+      "features": 72
+    },
+    "freq": "4dB-A超低ノイズ・140dB SPL対応コンデンサー",
+    "target": "低価格で自己雑音の少ないXLRコンデンサーマイクを探している宅録・配信・ナレーション用途",
+    "sound": {
+      "freqResponse": 91,
+      "lowFreq": 90,
+      "thdN": 96,
+      "stepResponse": 94,
+      "impulse": 84,
+      "soundstage": -1,
+      "imaging": -1,
+      "channelSep": -1,
+      "resolution": 96,
+      "dynamicRange": 100,
+      "timbre": 88,
+      "micPre": -1,
+      "outputPower": 94
+    },
+    "summary": "TOPPING Professional CL101は、34mmカプセルを使う単一指向性XLRコンデンサーマイク。公式マニュアルでは20Hz〜20kHz、感度20mV/Pa、最大SPL 140dB、A-weighted自己雑音4dB SPL、ダイナミックレンジ136dB、出力インピーダンス68Ω未満を公称しており、価格帯としては非常に強い測定スペック。ただし第三者の本格測定がまだ少ないため、LCT 540 S級の超低ノイズ値をそのまま満点扱いせず、信頼度を少し控えめにして92点に配置。",
+    "pros": [
+      "公称4dB-Aの非常に低い自己雑音",
+      "最大140dB SPLと136dBダイナミックレンジで大音量にも強い",
+      "20mV/Paの感度で一般的なオーディオIFでも扱いやすい",
+      "ショックマウントとポップフィルターが付属し、価格に対する仕様が強い"
+    ],
+    "cons": [
+      "独立した第三者測定がまだ少なく、公称スペック依存が大きい",
+      "単一指向性のみでマルチパターンではない",
+      "本体にパッドやローカット切替はない",
+      "マイク分野では新しい製品なので長期実績は少ない"
+    ],
+    "alts": [
+      "Lewitt LCT 540 S",
+      "Rode NT1 5th Gen",
+      "sE Electronics X1 S",
+      "Audio-Technica AT2020"
+    ],
+    "evidence": {
+      "confidence": {
+        "level": "medium-high",
+        "score": 0.78
+      },
+      "basis": [
+        "メーカー公式マニュアル",
+        "公式/直販製品ページ",
+        "第三者レビュー/仕様検証記事",
+        "既存DB内コンデンサーマイクとの測定項目比較"
+      ],
+      "note": "公式マニュアルで20Hz-20kHz、20mV/Pa、140dB SPL、4dB-A自己雑音、136dBダイナミックレンジ、68Ω未満の出力インピーダンスを確認。数値だけなら上位マイク級だが、独立測定が不足しているためconfidenceを下げ、総合点は92に抑えた。",
+      "sources": [
+        {
+          "label": "TOPPING Professional CL101 official page",
+          "type": "manufacturer specs",
+          "url": "https://topping.pro/CL-101/"
+        },
+        {
+          "label": "TOPPING CL101 user manual PDF",
+          "type": "manufacturer manual",
+          "url": "https://www.topping.pro/downloads/cl101.pdf"
+        },
+        {
+          "label": "TOPPING CL101 store/spec page",
+          "type": "official store specs",
+          "url": "https://www.topping.store/products/topping-cl101-studio-condenser-microphone"
+        },
+        {
+          "label": "Frieve Audio Review TOPPING CL101",
+          "type": "third-party review",
+          "url": "https://audioreview.frieve.com/products/en/topping-cl101/"
+        }
+      ],
+      "scorePolicy": "Measurement-first. Manufacturer specifications are strong, but without established independent measurements, scores near the hearing-limit tier are capped below the most validated ultra-low-noise microphones."
+    },
+    "image": {
+      "url": "https://www.topping.store/cdn/shop/files/27083162399011badeeee5136cb3cfe9.jpg?v=1741921696&width=1200",
+      "alt": "TOPPING Professional CL101 studio condenser microphone",
+      "sourceUrl": "https://www.topping.store/products/topping-cl101-studio-condenser-microphone",
+      "credit": "TOPPING official store product image"
+    },
+    "impedance": 68,
+    "sensitivity": 20,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": 68,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": 140,
+    "sensitivityUnit": "mV/Pa",
+    "requiredPowerUnit": null,
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm or less",
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specSource": "https://www.topping.pro/downloads/cl101.pdf",
+    "specNotes": "Official manual lists condenser externally polarized design, 34 mm capsule, cardioid polar pattern, 20-20000 Hz frequency response, 20 mV/Pa sensitivity, 140 dB SPL max SPL, A-weighted 4 dB SPL equivalent noise level, A-weighted <0 dB SPL internal noise level, 136 dB dynamic range, <68 ohm electrical impedance, >1 kohm recommended load, and 48 V phantom power at 5.0 mA.",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Microphone score is measurement/spec-first. CL101 earns high noise/dynamic/resolution scores from published specifications, but lack of independent laboratory microphone measurements prevents measurement-limit style scoring."
+    }
+  },
+  "ollo audio x1": {
+    "name": "OLLO Audio X1",
+    "category": "開放型ヘッドホン",
+    "price": "€539 / 約¥90,000前後",
+    "grade": "S",
+    "score": 91,
+    "metrics": {
+      "build": 92,
+      "value": 82,
+      "specs": 91,
+      "comfort": 86,
+      "features": 88
+    },
+    "freq": "開放型・ミキシング向け・個体別キャリブレーション対応",
+    "target": "ミックス、マスタリング、音像確認をヘッドホンで安定させたい制作環境",
+    "sound": {
+      "freqResponse": 91,
+      "lowFreq": 86,
+      "thdN": 95,
+      "stepResponse": 92,
+      "impulse": 91,
+      "soundstage": 88,
+      "imaging": 91,
+      "channelSep": 90,
+      "resolution": 91,
+      "dynamicRange": 90,
+      "timbre": 90,
+      "micPre": -1,
+      "outputPower": 92
+    },
+    "summary": "OLLO Audio X1は、50mmダイナミックドライバーを使う開放型スタジオヘッドホン。公式仕様では32Ω、101dB SPL、5Hz〜22kHz、THDは94dB SPL/1kHz測定で2次<0.02%、総合<0.05%、左右マッチング±1dB、個体別キャリブレーションUSC II付属。素の周波数特性はHD600系ほど長期実績のある基準機ではないが、低歪み、個体測定、補正前提の運用を含めると制作向けとして非常に強い。",
+    "pros": [
+      "個体別キャリブレーションUSC IIが付属し、補正運用に強い",
+      "32Ω/101dB SPLでスマホや小型IFでも比較的鳴らしやすい",
+      "公式仕様上の歪みが低く、左右マッチングも明記されている",
+      "パーツ交換性、5年保証、90日トライアルなど長期運用に向く"
+    ],
+    "cons": [
+      "開放型なので録音ブースや外音のある環境には向かない",
+      "価格はK371やHD600系より高め",
+      "個体別キャリブレーションを使わない場合、評価はやや下がる",
+      "第三者の独立測定は増えている途中で、超定番機ほど長期データはない"
+    ],
+    "alts": [
+      "Sennheiser HD 600",
+      "Sennheiser HD 650",
+      "Beyerdynamic DT 1990 PRO",
+      "Sony MDR-MV1"
+    ],
+    "eq": {
+      "gradeEq": "S",
+      "scoreEq": 94,
+      "soundEq": {
+        "freqResponse": 96,
+        "lowFreq": 90,
+        "thdN": 95,
+        "stepResponse": 92,
+        "impulse": 91,
+        "soundstage": 89,
+        "imaging": 92,
+        "channelSep": 90,
+        "resolution": 93,
+        "dynamicRange": 90,
+        "timbre": 94,
+        "micPre": -1,
+        "outputPower": 92
+      },
+      "diff": "付属のUSC II個体別キャリブレーションを使うと、素材誤差や個体差を含めて目標特性へ寄せられるため、ミックス判断用の周波数特性は大きく改善します。",
+      "tips": [
+        "USC IIキャリブレーションを使用",
+        "補正後の音量差をゲインで補正"
+      ]
+    },
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.84
+      },
+      "basis": [
+        "メーカー公式仕様",
+        "個体別キャリブレーション仕様",
+        "第三者レビュー",
+        "既存DB内開放型ヘッドホンとの相対比較"
+      ],
+      "note": "公式仕様で32Ω、101dB SPL、5Hz-22kHz、50mmドライバー、THD<0.05%/2nd<0.02%、左右±1dBマッチング、USC II個体別キャリブレーション、390gを確認。Sound On SoundやHeadphoneCheckではミキシング用途のニュートラル性と補正込みの実用性が評価されている。主観的な好みではなく、低歪み・補正可能性・左右管理を重視して91点、USC II使用時94点。",
+      "sources": [
+        {
+          "label": "OLLO Audio X1 official specs",
+          "type": "manufacturer specs",
+          "url": "https://olloaudio.com/products/x1"
+        },
+        {
+          "label": "OLLO Audio measurements page",
+          "type": "manufacturer measurements",
+          "url": "https://olloaudio.com/pages/measurements"
+        },
+        {
+          "label": "Sound On Sound OLLO Audio X1 review",
+          "type": "third-party review",
+          "url": "https://www.soundonsound.com/reviews/ollo-audio-x1"
+        },
+        {
+          "label": "HeadphoneCheck OLLO Audio X1 review",
+          "type": "third-party review",
+          "url": "https://www.headphonecheck.com/test/ollo-audio-x1/"
+        },
+        {
+          "label": "Audiofanzine OLLO Audio X1 measurement review",
+          "type": "third-party measurements/review",
+          "url": "https://fr.audiofanzine.com/casque-studio/ollo/x1/editorial/tests/test-du-casque-x1-d-ollo-audio.html"
+        }
+      ],
+      "scorePolicy": "Measurement-first. X1 is scored as an open-back studio headphone; unit-specific calibration improves frequency-response reliability, but long-term third-party measurement coverage is still below the most established references."
+    },
+    "image": {
+      "url": "https://olloaudio.com/cdn/shop/files/X1-white-large-4_1024x1024.jpg?v=1728283741",
+      "alt": "OLLO Audio X1 open-back studio headphones",
+      "sourceUrl": "https://olloaudio.com/products/x1",
+      "credit": "OLLO Audio official product image"
+    },
+    "impedance": 32,
+    "sensitivity": 101,
+    "requiredPower": 1.26,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "dB SPL @ 0 dBu / approx dB SPL per 1mW class",
+    "requiredPowerUnit": "mW for approx 110 dB SPL estimate",
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specSource": "https://olloaudio.com/products/x1",
+    "specNotes": "Official specs list open-back over-ear design, 50 mm dynamic neodymium driver, 32 ohm impedance, 101 dB SPL sensitivity at 1 kHz RMS 3 dB at 0 dBu into 1 ohm output, frequency range 5 Hz-22 kHz, THD <0.05% and 2nd harmonic <0.02% at 94 dB SPL/1 kHz sweep on IEC 60318-1 ear simulator, +/-1 dB left/right matched speakers from 100 Hz-10 kHz, USC II unit-specific calibration, 2 m detachable cable, and 390 g weight excluding cable.",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Headphone score is measurement/spec-first. Frequency-response reliability is credited mainly when using the supplied unit-specific calibration; non-calibrated subjective preference is not treated as evidence."
+    }
+  },
+  "neumann ndh 30": {
+    "name": "Neumann NDH 30",
+    "category": "開放型ヘッドホン",
+    "price": "約¥90,000〜100,000",
+    "grade": "S",
+    "score": 92,
+    "metrics": {
+      "build": 92,
+      "value": 82,
+      "specs": 94,
+      "comfort": 87,
+      "features": 78
+    },
+    "freq": "開放型・KHモニター思想のニュートラル系スタジオヘッドホン",
+    "target": "ミックス、マスタリング、編集でスピーカーに近いニュートラル判断をしたい制作環境",
+    "sound": {
+      "freqResponse": 94,
+      "lowFreq": 90,
+      "thdN": 98,
+      "stepResponse": 93,
+      "impulse": 92,
+      "soundstage": 87,
+      "imaging": 92,
+      "channelSep": 91,
+      "resolution": 93,
+      "dynamicRange": 92,
+      "timbre": 93,
+      "micPre": -1,
+      "outputPower": 86
+    },
+    "summary": "Neumann NDH 30は、KHモニタースピーカーの思想に近いニュートラルな判断を狙った開放型スタジオヘッドホン。公式仕様では120Ω、104dB SPL/V、12Hz〜34kHz、THD<0.03%@1kHz/100dB SPL。SonarworksではHD650級の中高域ニュートラルさとより良いサブベース拡張が評価され、headphonecheckでも低域・高レベル時の低歪みが確認されている。価格は高めだが、測定重視の制作向け開放型として非常に強い。",
+    "pros": [
+      "非常にニュートラル寄りの周波数バランス",
+      "公式THD<0.03%で歪み性能が強い",
+      "低域の伸びが開放型として優秀",
+      "折りたたみ可能でプロ用途の作りが良い"
+    ],
+    "cons": [
+      "120Ωなのでスマホ直挿しよりIF/アンプ推奨",
+      "音場の広さはHD800Sのような広大系ではない",
+      "価格はHD600/HD650よりかなり高い",
+      "装着位置で音が変わりやすいという報告がある"
+    ],
+    "alts": [
+      "Sennheiser HD 600",
+      "Sennheiser HD 650",
+      "OLLO Audio X1",
+      "Beyerdynamic DT 1990 PRO",
+      "Sony MDR-MV1"
+    ],
+    "eq": {
+      "gradeEq": "S",
+      "scoreEq": 95,
+      "soundEq": {
+        "freqResponse": 97,
+        "lowFreq": 92,
+        "thdN": 98,
+        "stepResponse": 93,
+        "impulse": 92,
+        "soundstage": 88,
+        "imaging": 93,
+        "channelSep": 91,
+        "resolution": 94,
+        "dynamicRange": 92,
+        "timbre": 96,
+        "micPre": -1,
+        "outputPower": 86
+      },
+      "diff": "もともとの中高域ニュートラル性が高いため、装着差や耳介差を補う軽いEQでリファレンス用途としてさらに安定します。低域をわずかに整え、4kHz付近の個人差を調整する程度が中心です。",
+      "tips": [
+        "装着位置を固定してから補正",
+        "軽い低域/プレゼンス調整"
+      ]
+    },
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.88
+      },
+      "basis": [
+        "メーカー公式仕様",
+        "Sonarworks測定レビュー",
+        "第三者測定/レビュー",
+        "既存DB内開放型ヘッドホンとの相対比較"
+      ],
+      "note": "公式仕様で120Ω、104dB SPL/V、12Hz-34kHz、THD<0.03%@1kHz/100dB SPLを確認。SonarworksはHD650級の中高域ニュートラルさと良いサブベース拡張を示し、headphonecheckも高レベル・低域での低歪みを評価。HD600/650より高価格だが、制作向け測定性能と低歪みにより単体92点、軽い補正後95点。",
+      "sources": [
+        {
+          "label": "Neumann NDH 30 official specs",
+          "type": "manufacturer specs",
+          "url": "https://www.neumann.com/en-en/products/headphones/ndh-30/"
+        },
+        {
+          "label": "Neumann NDH 30 product review PDF",
+          "type": "manufacturer-hosted review/spec reference",
+          "url": "https://www.neumann.com/globalassets/digizuite/17266-en-professional_audio_review_neumann_ndh_30_en.pdf"
+        },
+        {
+          "label": "Sonarworks Neumann NDH 30 Studio Headphone Review",
+          "type": "third-party measurement review",
+          "url": "https://www.sonarworks.com/blog/reviews/neumann-ndh-30-studio-headphone-review"
+        },
+        {
+          "label": "HeadphoneCheck Neumann NDH 30 review",
+          "type": "third-party measurements/review",
+          "url": "https://www.headphonecheck.com/test/neumann-ndh-30/"
+        },
+        {
+          "label": "SoundGuys Neumann NDH 30 review",
+          "type": "third-party review",
+          "url": "https://www.soundguys.com/neumann-ndh-30-review-111124/"
+        }
+      ],
+      "scorePolicy": "Measurement-first. NDH 30 is scored for published neutral frequency response evidence, very low distortion, bass extension, and production-monitoring usefulness; price and brand reputation are not primary score evidence."
+    },
+    "image": {
+      "url": "https://assets.sennheiser.com/assets/NDH-30-WhiteFond_Neumann-Headphone_M.png/Zz05MDE1NzEwZWU3YWIxMWYwOGM4OTJhMzQxNzliYzkxZA==?width=730",
+      "alt": "Neumann NDH 30 open-back studio headphones",
+      "sourceUrl": "https://www.neumann.com/en-en/products/headphones/ndh-30/",
+      "credit": "Neumann official product image"
+    },
+    "impedance": 120,
+    "sensitivity": 104,
+    "requiredPower": 7.94,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "outputImpedance": null,
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "sensitivityUnit": "dB SPL/V",
+    "requiredPowerUnit": "mW for approx 110 dB SPL estimate",
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL",
+    "specSource": "https://www.neumann.com/en-en/products/headphones/ndh-30/",
+    "specNotes": "Official specs list open-back circumaural dynamic design, 120 ohm nominal impedance, 104 dB SPL sensitivity at 1 kHz/1 Vrms, 12 Hz-34 kHz frequency response, <0.03% THD at 1 kHz/100 dB SPL, max power handling 1000 mW, 6.3 mm stereo jack with 3.5 mm adapter, and 352 g weight without cable.",
+    "audibilityCalibration": {
+      "version": "2026-05-11-audibility-limit-v1",
+      "note": "Headphone score is measurement/spec-first. Frequency response and distortion are scored from published measurements/specs; perceived speaker-like translation is treated as secondary support, not standalone evidence."
+    }
+  },
+  "sennheiser ie 200": {
+    "name": "Sennheiser IE 200",
+    "category": "インイヤーモニター",
+    "price": "約¥18,000〜25,000",
+    "grade": "A",
+    "score": 88,
+    "metrics": {
+      "build": 86,
+      "value": 92,
+      "specs": 86,
+      "comfort": 90,
+      "features": 55
+    },
+    "freq": "ニュートラル寄り・7mm TrueResponse・チップ位置で低域を調整可能",
+    "target": "低価格でバランスの良い有線IEMを探している人、配信/外出/作業用にワイヤレスより音質を優先したい人",
+    "sound": {
+      "freqResponse": 90,
+      "lowFreq": 84,
+      "thdN": 88,
+      "stepResponse": 88,
+      "impulse": 90,
+      "soundstage": 80,
+      "imaging": 84,
+      "channelSep": 86,
+      "resolution": 86,
+      "dynamicRange": 86,
+      "timbre": 88,
+      "micPre": -1,
+      "outputPower": 95
+    },
+    "summary": "Sennheiser IE 200は、7mm TrueResponseダイナミックドライバーを採用した有線IEM。仕様上は6Hz-20kHz、18Ω、119dB(1kHz, 1Vrms)、THD<0.08%。測定レビューでは全体にニュートラル寄りで、付属イヤーチップの装着位置で低域量を調整できる点が特徴。価格帯としては周波数バランスが良く、鳴らしやすさも高いが、音場/定位などは測定上の聴覚限界スコアにはせず、A上位の基準機として88点に配置。",
+    "pros": [
+      "価格帯として周波数バランスが良い(測定レビューで確認されやすい)",
+      "18Ω/119dB(1Vrms)で鳴らしやすい",
+      "チップ装着位置で低域量を調整できる",
+      "軽く装着性が良い"
+    ],
+    "cons": [
+      "付属ケーブル品質は価格相応という指摘がある",
+      "密閉の遮音性/低域量は装着に依存しやすい",
+      "上位IEMのような空間表現や分離の伸びは限定的"
+    ],
+    "alts": [
+      "TRUTHEAR HEXA",
+      "Moondrop KATO",
+      "7Hz Timeless",
+      "TRUTHEAR x Crinacle ZERO: RED"
+    ],
+    "eq": {
+      "gradeEq": "A",
+      "scoreEq": 90,
+      "soundEq": {
+        "freqResponse": 93,
+        "lowFreq": 88,
+        "thdN": 88,
+        "stepResponse": 88,
+        "impulse": 90,
+        "soundstage": 80,
+        "imaging": 86,
+        "channelSep": 86,
+        "resolution": 88,
+        "dynamicRange": 86,
+        "timbre": 90,
+        "micPre": -1,
+        "outputPower": 95
+      },
+      "diff": "低域量はチップ位置でも調整できますが、さらにフラット寄りにしたい場合は低域/プレゼンスを軽く整える程度のEQが有効です。",
+      "tips": [
+        "低域を微調整",
+        "2〜4kHzを軽く整える"
+      ]
+    },
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.86
+      },
+      "basis": [
+        "公式仕様(スペックシート)",
+        "第三者測定/レビュー",
+        "既存DB内IEMとの相対比較"
+      ],
+      "note": "公式スペック(18Ω、119dB@1Vrms、THD<0.08%)と、RTINGS/Headphonesty/headphonecheck等の測定レビューを根拠に、周波数バランスと実用性を重視して採点。空間表現/解像感の多くは測定で厳密化しにくいため、聴覚限界スコアにはしない。",
+      "sources": [
+        {
+          "label": "IE 200 spec sheet (PDF)",
+          "type": "manufacturer spec sheet",
+          "url": "https://images.thomann.de/pics/atg/atgdata/document/specs/557921_ie_200_spec_sheet_en.pdf"
+        },
+        {
+          "label": "Sennheiser IE 200 product page",
+          "type": "manufacturer product page",
+          "url": "https://us.sennheiser-hearing.com/products/ie-200"
+        },
+        {
+          "label": "RTINGS Sennheiser IE 200 review",
+          "type": "third-party measurements/review",
+          "url": "https://www.rtings.com/headphones/reviews/sennheiser/ie-200"
+        },
+        {
+          "label": "Headphonesty Sennheiser IE 200 review (measurements)",
+          "type": "third-party measurements/review",
+          "url": "https://www.headphonesty.com/2023/02/review-sennheiser-ie-200/"
+        },
+        {
+          "label": "headphonecheck Sennheiser IE 200 review",
+          "type": "third-party measurements/review",
+          "url": "https://www.headphonecheck.com/test/sennheiser-ie-200/"
+        }
+      ],
+      "scorePolicy": "Measurement-first. Subjective impressions and brand reputation are not used as score evidence. Values near 100 require measured/spec evidence tied to an audibility threshold; 110 requires measurement-limit evidence."
+    },
+    "image": {
+      "url": "https://us.sennheiser-hearing.com/cdn/shop/files/Sennheiser_IE_200_Audiophile_In_Ear_Headphones_Main_Image.jpg?v=1759795489",
+      "alt": "Sennheiser IE 200 product image",
+      "sourceUrl": "https://us.sennheiser-hearing.com/products/ie-200",
+      "credit": "Sennheiser official product image"
+    },
+    "impedance": 18,
+    "sensitivity": 119,
+    "requiredPower": 7,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "outputImpedance": null,
+    "sensitivityUnit": "dB SPL/Vrms",
+    "requiredPowerUnit": "mW",
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "specNotes": "requiredPower is an approximate power for 110 dB SPL computed from 18 ohm impedance and 119 dB SPL/Vrms sensitivity. Very sensitive IEM; output impedance and noise floor matter more than raw power.",
+    "specSource": "https://images.thomann.de/pics/atg/atgdata/document/specs/557921_ie_200_spec_sheet_en.pdf",
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL"
+  },
+  "bose quietcomfort earbuds ii": {
+    "name": "Bose QuietComfort Earbuds II",
+    "category": "完全ワイヤレスイヤホン",
+    "price": "約¥33,000〜36,000",
+    "grade": "A",
+    "score": 87,
+    "metrics": {
+      "build": 86,
+      "value": 74,
+      "specs": 86,
+      "comfort": 90,
+      "features": 92
+    },
+    "freq": "世界最高級ANC・CustomTune・低域強め",
+    "target": "通勤/飛行機など騒音下で最優先にANCと快適性を取りたい人",
+    "sound": {
+      "freqResponse": 81,
+      "lowFreq": 92,
+      "thdN": 82,
+      "stepResponse": 78,
+      "impulse": 76,
+      "soundstage": 78,
+      "imaging": 81,
+      "channelSep": 83,
+      "resolution": 81,
+      "dynamicRange": 85,
+      "timbre": 79,
+      "micPre": 82,
+      "outputPower": 94
+    },
+    "summary": "Bose QuietComfort Earbuds IIは、CustomTuneによる個人最適化と強力なANCで評価される完全ワイヤレス。RTINGSとSoundGuysの測定レビューでは、特に低域ノイズの抑え込みが非常に強い一方、デフォルトの音は低域寄りでニュートラル志向では好みが分かれる。音質単体で満点を狙う機種ではなく、「騒音下の快適性込みで高評価」のAレンジとして87点に配置。",
+    "pros": [
+      "TWS最高クラスのANC(第三者測定/レビュー多数)",
+      "装着安定性が高く、騒音下での快適性が高い",
+      "CustomTuneで装着差を吸収しやすい",
+      "操作やアプリ機能が実用的"
+    ],
+    "cons": [
+      "デフォルト音は低域寄りでニュートラルではない",
+      "価格は高めでコスパは最強ではない",
+      "高解像度コーデックや有線USB音声などは弱い",
+      "機能は強いが音質の絶対評価ではAirPods Pro 2やWF-1000XM5と好みが分かれる"
+    ],
+    "alts": [
+      "Apple AirPods Pro 2",
+      "Sony WF-1000XM5",
+      "Bose QC Ultra Earbuds",
+      "Samsung Galaxy Buds3 Pro"
+    ],
+    "eq": {
+      "gradeEq": "S",
+      "scoreEq": 90,
+      "soundEq": {
+        "freqResponse": 88,
+        "lowFreq": 88,
+        "thdN": 82,
+        "stepResponse": 78,
+        "impulse": 76,
+        "soundstage": 78,
+        "imaging": 82,
+        "channelSep": 83,
+        "resolution": 83,
+        "dynamicRange": 85,
+        "timbre": 87,
+        "micPre": 82,
+        "outputPower": 94
+      },
+      "diff": "Bose Musicアプリで低域を少し下げ、耳に刺さる帯域を軽く整えると、ANC性能を保ったまま聴きやすいバランスになります。",
+      "tips": [
+        "低域を少し下げる",
+        "高域が刺さる場合は控えめに調整"
+      ]
+    },
+    "evidence": {
+      "confidence": {
+        "level": "high",
+        "score": 0.86
+      },
+      "basis": [
+        "第三者測定レビュー",
+        "メーカー公式発表/資料",
+        "既存TWSとの相対比較"
+      ],
+      "note": "RTINGSとSoundGuysの測定レビューを根拠に、ANC性能と快適性を強く加点。一方で周波数特性はニュートラル寄りではないため、音質の絶対評価は抑えた。",
+      "sources": [
+        {
+          "label": "RTINGS Bose QuietComfort Earbuds II review",
+          "type": "third-party measurement review",
+          "url": "https://www.rtings.com/headphones/reviews/bose/quietcomfort-earbuds-ii-truly-wireless/"
+        },
+        {
+          "label": "SoundGuys Bose QuietComfort Earbuds II review",
+          "type": "third-party measurement review",
+          "url": "https://www.soundguys.com/Bose-quietcomfort-earbuds-ii-review-78772/"
+        },
+        {
+          "label": "Bose pressroom: QuietComfort Earbuds II",
+          "type": "manufacturer pressroom",
+          "url": "https://www.bose.com/pressroom/quietcomfort-earbuds-ii"
+        },
+        {
+          "label": "Bose QuietComfort Earbuds II manual",
+          "type": "manufacturer manual",
+          "url": "https://assets.bose.com/content/dam/Bose_DAM/Web/consumer_electronics/global/products/headphones/bose-quietcomfort-earbuds-ii/manuals/875097_og_bose-quietcomfort-earbuds-ii_en.pdf"
+        }
+      ],
+      "scorePolicy": "Measurement-first. ANC and usability are supported by third-party measurements. Subjective preference and brand reputation are not used as score evidence; near-100 requires audibility-threshold evidence."
+    },
+    "image": {
+      "url": "https://assets.bosecreative.com/m/2cef8b8e3f383537/webimage-COM-1750_QCEBII_RT_2000x2000_DynamicAngle_black_RGB-psd.png",
+      "alt": "Bose QuietComfort Earbuds II product image",
+      "sourceUrl": "https://www.bose.com/pressroom/quietcomfort-earbuds-ii",
+      "credit": "Bose pressroom product image"
+    },
+    "impedance": null,
+    "sensitivity": null,
+    "requiredPower": null,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "outputImpedance": null,
+    "sensitivityUnit": null,
+    "requiredPowerUnit": "mW",
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "specNotes": "TWSは公称のインピーダンス/感度が公開されないことが多いため、組み合わせ診断の数値項目は未設定。",
+    "specSource": "https://www.bose.com/pressroom/quietcomfort-earbuds-ii",
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL"
+  },
+  "shure srh1540": {
+    "name": "Shure SRH1540",
+    "category": "密閉型ヘッドホン",
+    "price": "約¥55,000〜65,000",
+    "grade": "A",
+    "score": 89,
+    "metrics": {
+      "build": 92,
+      "value": 78,
+      "specs": 88,
+      "comfort": 95,
+      "features": 60
+    },
+    "freq": "密閉型・低歪み寄り・装着快適性が非常に高い",
+    "target": "録音/編集/作業で長時間使える、上質な密閉型を探している人",
+    "sound": {
+      "freqResponse": 86,
+      "lowFreq": 88,
+      "thdN": 86,
+      "stepResponse": 86,
+      "impulse": 86,
+      "soundstage": 78,
+      "imaging": 84,
+      "channelSep": 86,
+      "resolution": 86,
+      "dynamicRange": 86,
+      "timbre": 84,
+      "micPre": -1,
+      "outputPower": 78
+    },
+    "summary": "Shure SRH1540は、プレミアム密閉型として装着快適性と作り、そして比較的素直な周波数特性で評価されるモデル。Stereophile(InnerFidelity系)の測定では位置ズレに対して周波数特性の変化が小さめとされ、headphonecheckでも中域のバランスが良いと評価されている。一方、絶対的なニュートラルさや価格対性能ではK371のような「測定コスパ最強」系とは方向性が違うため、密閉型の上質機としてA/89に配置。",
+    "pros": [
+      "装着感が非常に良く長時間作業に向く",
+      "密閉型としてバランスが良い傾向(測定/レビューあり)",
+      "作りと付属品が良い",
+      "取り回しが良い"
+    ],
+    "cons": [
+      "価格が高く、測定コスパではK371などに劣る",
+      "密閉型なので音場は開放型ほど広くない",
+      "低域の歪みは音量/個体差で指摘されることがある",
+      "素の音は好みが分かれる可能性がある"
+    ],
+    "alts": [
+      "AKG K371",
+      "Beyerdynamic DT 770 Pro 80ohm",
+      "Meze 99 Classics",
+      "Sennheiser HD 490 Pro"
+    ],
+    "eq": {
+      "gradeEq": "A",
+      "scoreEq": 91,
+      "soundEq": {
+        "freqResponse": 90,
+        "lowFreq": 88,
+        "thdN": 86,
+        "stepResponse": 86,
+        "impulse": 86,
+        "soundstage": 78,
+        "imaging": 85,
+        "channelSep": 86,
+        "resolution": 87,
+        "dynamicRange": 86,
+        "timbre": 88,
+        "micPre": -1,
+        "outputPower": 78
+      },
+      "diff": "低域の量感とプレゼンス帯域の個人差を軽く整える程度のEQで、よりニュートラル寄りにできます。",
+      "tips": [
+        "低域を微調整",
+        "2〜4kHzを軽く整える"
+      ]
+    },
+    "evidence": {
+      "confidence": {
+        "level": "medium-high",
+        "score": 0.8
+      },
+      "basis": [
+        "第三者測定(周波数特性)",
+        "メーカー公式仕様",
+        "第三者レビュー",
+        "既存DB内密閉型との相対比較"
+      ],
+      "note": "Stereophile/InnerFidelity系の測定PDFとheadphonecheckの測定レビューを根拠に、周波数バランスと作業用快適性を評価。価格を測定根拠にせず、密閉型としての実用性で89点に設定。",
+      "sources": [
+        {
+          "label": "Shure SRH1540 spec sheet (PDF)",
+          "type": "manufacturer spec sheet",
+          "url": "https://content-files.shure.com/Pubs/srh1540/srh1540-specsheet-letter-en.pdf"
+        },
+        {
+          "label": "Stereophile SRH1540 measurements",
+          "type": "third-party measurements",
+          "url": "https://www.stereophile.com/content/cool-comfy-and-competent-shure-srh1540-measurements"
+        },
+        {
+          "label": "Stereophile / InnerFidelity SRH1540 measurement PDF",
+          "type": "third-party measurements",
+          "url": "https://www.stereophile.com/images/ifmeasure/ShureSRH1540.pdf"
+        },
+        {
+          "label": "headphonecheck Shure SRH1540 review",
+          "type": "third-party measurements/review",
+          "url": "https://www.headphonecheck.com/test/shure-srh1540/"
+        }
+      ],
+      "scorePolicy": "Measurement-first. Subjective impressions and brand reputation are not used as score evidence. Values near 100 require audibility-threshold evidence; 110 requires measurement-limit evidence."
+    },
+    "image": {
+      "url": "https://products.shureweb.eu/shure_product_db/product_main_images/files/cca/17c/1d-/setcard/60f2412037a8d80079664ea0832690a1.jpeg",
+      "alt": "Shure SRH1540 closed-back headphones",
+      "sourceUrl": "https://www.shure.com/en-US/products/headphones/srh1540",
+      "credit": "Shure official product image"
+    },
+    "impedance": 46,
+    "sensitivity": 99,
+    "requiredPower": 27.2,
+    "ampPower8ohm": null,
+    "ampPower4ohm": null,
+    "outputImpedance": null,
+    "sensitivityUnit": "dB SPL/mW",
+    "requiredPowerUnit": "mW",
+    "ampPowerUnit": "W",
+    "outputImpedanceUnit": "ohm",
+    "specNotes": "requiredPower is an approximate power for 110 dB SPL computed from 46 ohm impedance and 99 dB SPL/mW sensitivity. High volume may raise distortion in bass for some units.",
+    "specSource": "https://content-files.shure.com/Pubs/srh1540/srh1540-specsheet-letter-en.pdf",
+    "headphonePower32ohm": null,
+    "headphonePower300ohm": null,
+    "headphonePowerUnit": "mW",
+    "lineOutputImpedance": null,
+    "internalAmpPower": null,
+    "maxSPL": null,
+    "lineOutputImpedanceUnit": "ohm",
+    "internalAmpPowerUnit": "W",
+    "maxSPLUnit": "dB SPL"
   }
 }
