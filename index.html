@@ -226,59 +226,18 @@
       <button class="search-btn" onclick="evaluateSearch()">評価する</button>
     </div>
 
-    <section class="ai-research-card" aria-label="AI仮調査">
-      <div class="ai-research-head" onclick="toggleAiResearch()">
-        <div>
-          <div class="ai-research-title">未登録製品をAIで仮調査</div>
-          <div class="ai-research-sub">まずは登録済みDBと公開されている根拠リンクを確認してください。見つからない製品だけ、最終手段として利用者本人のAI APIキーで仮調査できます。</div>
-        </div>
-        <div class="ai-research-toggle">
-          <div class="ai-draft-badge">ユーザー持ち込みAI</div>
-          <span id="icon-ai-research" class="rot-icon is-open">▼</span>
-        </div>
-      </div>
-      <div id="ai-research-body" class="ai-research-body is-open">
-        <div class="ai-research-inner">
-          <div class="ai-research-row">
-            <input type="text" id="ai-research-input" class="ai-research-input" placeholder="例: Sony WH-1000XM6, KEF Q Concerto Meta">
-            <button type="button" id="ai-research-btn" class="ai-research-btn" onclick="event.stopPropagation();researchMissingProduct()">AIで調査する</button>
-          </div>
-          <div class="ai-provider-row">
-            <select id="ai-provider" class="ai-provider-select" onchange="updateAiProviderHelp()">
-              <option value="openai">OpenAI（GPT）</option>
-              <option value="gemini">Google Gemini</option>
-              <option value="anthropic">Anthropic Claude</option>
-            </select>
-            <div id="ai-provider-help" class="ai-research-sub">OpenAI Responses APIのWeb検索を使います。</div>
-          </div>
-          <div class="ai-key-row">
-            <input type="password" id="ai-api-key" class="ai-key-input" placeholder="あなたのOpenAI APIキーを入力（sk-...）" autocomplete="off" spellcheck="false">
-            <label class="ai-key-toggle"><input type="checkbox" id="ai-save-key"> このブラウザに保存</label>
-          </div>
-          <div class="ai-safety-note">
-            <strong>APIキーなしでできること:</strong> 製品名で検索して登録済みデータを確認する、各製品の根拠リンクから公式仕様や測定レビューを読む、必要な製品名をサイト管理者へ追加依頼する、という使い方ならAPIキーは不要です。AI仮調査は、どうしても未登録製品をその場で調べたい場合の最終手段です。
-          </div>
-          <div class="ai-safety-note">
-            <strong>安心のための設計:</strong> APIキーは評価リクエスト1回ごとにサーバーへ送られ、サーバー側では保存しません。チェックを入れない限りブラウザにも保存しません。通信先はこのサイトの調査APIと、選択したAI会社のAPIだけです。
-          </div>
-          <div id="ai-research-status" class="ai-research-status">APIキー入力は任意です。未登録製品をその場でAI仮調査したい場合だけ、利用者本人のキーを入力してください。サイト運営側のAI費用ではなく、入力したキーのアカウントに課金されます。</div>
-          <div id="ai-research-result"></div>
-        </div>
-      </div>
-    </section>
-
     <section class="ai-research-card request-card" aria-label="製品追加依頼">
       <div class="ai-research-head" onclick="toggleProductRequest()">
         <div>
           <div class="ai-research-title">製品追加を依頼</div>
-          <div class="ai-research-sub">APIキーなしで使えます。欲しい製品名と参考URLを入力し、内容を確認してからサイト管理者へ依頼できます。</div>
+          <div class="ai-research-sub">見たい製品がない場合はここから依頼できます。欲しい製品名と参考URLを入力し、内容を確認してからサイト管理者へ送ってください。</div>
         </div>
         <div class="ai-research-toggle">
           <div class="ai-draft-badge">APIキー不要</div>
-          <span id="icon-product-request" class="rot-icon">▼</span>
+          <span id="icon-product-request" class="rot-icon is-open">▼</span>
         </div>
       </div>
-      <div id="product-request-body" class="ai-research-body">
+      <div id="product-request-body" class="ai-research-body is-open">
         <div class="ai-research-inner">
           <div class="request-grid two">
             <input type="text" id="request-product-name" class="request-field" placeholder="製品名 例: Sennheiser HDB 630">
@@ -289,7 +248,7 @@
             <textarea id="request-note" class="request-field" placeholder="依頼メモ 任意: 知りたい点、用途、比較したい製品など"></textarea>
           </div>
           <div class="ai-safety-note">
-            <strong>送信前に確認:</strong> 入力内容はまずこの画面で確認できます。送信ボタンを押すとGitHub Issuesの作成画面を開きます。個人情報やAPIキーは入力しないでください。
+            <strong>依頼の確認方法:</strong> 送信するとGitHub Issuesに依頼が作られます。管理者はGitHubリポジトリのIssuesタブで確認します。GitHubを使わない場合は依頼文をコピーして、SNSやコメントで管理者へ送ってください。個人情報は入力しないでください。
           </div>
           <div class="request-actions">
             <button type="button" class="ai-research-btn" onclick="previewProductRequest()">内容を確認</button>
@@ -326,29 +285,10 @@ const DATA_URLS = [
   "audio_db.with_sources.json",
   "https://gist.githubusercontent.com/kougutiankou-web/253ab0834b42f06b979a35266a3dc622/raw/audio_db.json"
 ];
-const AI_RESEARCH_ENDPOINT = location.protocol === 'file:' ? 'http://127.0.0.1:8787/api/research' : '/api/research';
 const LOCAL_IMAGE_PROXY = 'http://127.0.0.1:8787/api/image?url=';
-const AI_KEY_STORAGE_PREFIX = 'audioDbUserAiApiKey:';
 const PRODUCT_REQUEST_ISSUE_URL = 'https://github.com/kougutiankou-web/audio-product-evaluation-db/issues/new';
-let DB = {}, searchIndex = [], isEqOn = false, isSubOn = false, currentData = null, currentKey = null, radarOpen = true, barOpen = true, descDetailOpen = false, matchToolOpen = false, inlineComboOpen = false, aiResearchOpen = true, productRequestOpen = false, categorySortMode = 'alpha', showProductImages = true;
+let DB = {}, searchIndex = [], isEqOn = false, isSubOn = false, currentData = null, currentKey = null, radarOpen = true, barOpen = true, descDetailOpen = false, matchToolOpen = false, inlineComboOpen = false, productRequestOpen = true, categorySortMode = 'alpha', showProductImages = true;
 
-const AI_PROVIDERS = {
-  openai: {
-    label: 'OpenAI',
-    placeholder: 'あなたのOpenAI APIキーを入力（sk-...）',
-    help: '最終手段としてOpenAI Responses APIのWeb検索を使います。キーなしで登録済みDBを見るだけなら不要です。'
-  },
-  gemini: {
-    label: 'Google Gemini',
-    placeholder: 'あなたのGemini APIキーを入力',
-    help: '最終手段としてGemini APIのGoogle Search groundingを使います。キーなしで登録済みDBを見るだけなら不要です。'
-  },
-  anthropic: {
-    label: 'Anthropic Claude',
-    placeholder: 'あなたのAnthropic APIキーを入力（sk-ant-...）',
-    help: '最終手段としてClaude APIのWeb search toolを使います。キーなしで登録済みDBを見るだけなら不要です。'
-  }
-};
 
 // 💡 4. デッドコード(tLabel, aLabel)を削除しスッキリさせました
 const THRESHOLDS = {
@@ -400,14 +340,14 @@ const ELEC_THRESHOLDS = {
 const ELEC_DESCRIPTIONS = {
   freqResponse: "高音から低音まで、一切の増減なく「完全に真っ直ぐ（フラット）」に出力できるか。",
   lowFreq:      "DC（0Hz）付近の超低域信号まで減衰なく伝達・増幅できるか。（現代機は基本クリア）",
-  thdN:         "デジタルからアナログへ変換・増幅する際に、どれだけノイズや歪み（不純物）が混ざらないか。",
+  thdN:         "デジタルからアナログへ変換・増幅する際に、どれだけノイズや歪み（不純物）が混ざらないか。再生系ではSINAD約100dB前後から通常音量で差がかなり出にくい聴覚限界寄りとして扱います。",
   stepResponse: "音の立ち上がりの速さやキレ（スルーレート）など、信号への反応の良さ。",
   impulse:      "アンプ側の抵抗値の低さ。低いほどイヤホン接続時に周波数特性が勝手に変わるのを防げる。",
   soundstage:   "機器が独自の残響（エコー）を足していないか。（理想の機器に音場は存在しないため基本N/A）",
   imaging:      "左右の位相差がないこと。（※定位は録音データとイヤホン等の再生機器に依存するため基本N/A）",
   channelSep:   "左の音が右に、右の音が左に漏れないか。ここが優れていると各パートが聴き分けやすい。",
   resolution:   "DACチップや回路の質による、息遣いや微細な信号（マイクロディテール）の再現性。",
-  dynamicRange: "無音時のノイズフロアの低さと、最大出力時の音量の幅の広さ。",
+  dynamicRange: "無音時のノイズフロアの低さと、最大出力時の音量の幅の広さ。再生系ではダイナミックレンジ約120dB前後を、通常環境では差が出にくい聴覚限界寄りの目安にします。",
   timbre:       "周波数偏差、歪み成分、ノイズ、出力インピーダンス由来の色付けが測定上どれだけ少ないか。再生機器側で差が測定限界以下なら基本N/Aに近い項目です。",
   micPre:       "マイクプリアンプのノイズの少なさ（EIN）や、ADCの変換精度（録音品質）。",
   outputPower:  "鳴らしにくい（低能率な）ヘッドホン等でも、余裕を持って大音量で駆動できる最大出力の高さ。"
@@ -462,11 +402,11 @@ function getThresholdsAndDesc(mainCat) {
 
 async function loadDatabase() {
   const statusEl = document.getElementById('sync-status');
-  loadSavedAiKey();
-  if (window.LOCAL_AUDIO_DB) {
-    DB = window.LOCAL_AUDIO_DB;
+  const embeddedDb = window.EMBEDDED_AUDIO_DB || window.LOCAL_AUDIO_DB;
+  if (embeddedDb) {
+    DB = embeddedDb;
     const imageCount = Object.values(DB).filter(item => item.image || item.images).length;
-    statusEl.innerHTML = `✅ 同期完了：${Object.keys(DB).length} 機種読み込み（ローカルJS / 画像 ${imageCount}件）`;
+    statusEl.innerHTML = `✅ 同期完了：${Object.keys(DB).length} 機種読み込み（埋め込みDB / 画像 ${imageCount}件）`;
     statusEl.className = 'status-box';
     buildSearchIndex();
     buildCategoryUI();
@@ -624,13 +564,6 @@ function toggleMatchTool(forceOpen = null) {
   if (text) text.textContent = matchToolOpen ? '閉じる' : '開く';
 }
 
-function toggleAiResearch(forceOpen = null) {
-  aiResearchOpen = forceOpen === null ? !aiResearchOpen : !!forceOpen;
-  const body = document.getElementById('ai-research-body');
-  const icon = document.getElementById('icon-ai-research');
-  if (body) body.classList.toggle('is-open', aiResearchOpen);
-  if (icon) icon.classList.toggle('is-open', aiResearchOpen);
-}
 
 function toggleProductRequest(forceOpen = null) {
   productRequestOpen = forceOpen === null ? !productRequestOpen : !!forceOpen;
@@ -693,7 +626,7 @@ function previewProductRequest() {
       <a class="ai-research-btn" href="${escHtml(issueUrl)}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">この内容で追加依頼を送る</a>
       <button type="button" class="request-secondary-btn" onclick="copyProductRequest()">依頼文をコピー</button>
     </div>
-    <div class="ai-research-status">GitHubを使わない場合は、依頼文をコピーして管理者へ送れます。</div>
+    <div class="ai-research-status">送信後の依頼はGitHubリポジトリのIssuesタブで確認できます。GitHubを使わない場合は、依頼文をコピーして管理者へ送れます。</div>
   `;
 }
 
@@ -1116,7 +1049,7 @@ function evaluateSearch(specificKey = null) {
   // 💡 2. 見つからなかった時に親切なエラーメッセージを表示
   if (!found) { 
     const researchQuery = escHtml(JSON.stringify(query));
-    document.getElementById('result').innerHTML = `<div class="card" style="text-align:center; padding: 3rem 1rem; color: var(--color-text-secondary);">「${escHtml(query)}」は見つかりませんでした。<br>APIキーなしなら追加依頼、すぐ調べたい場合はAI仮調査を使えます。<br><button type="button" class="ai-research-btn" style="margin-top:16px;" onclick="seedProductRequest(${researchQuery})">この製品を追加依頼</button><button type="button" class="request-secondary-btn" style="margin-top:16px;margin-left:8px;" onclick="seedAiResearch(${researchQuery})">AIで仮調査</button></div>`;
+    document.getElementById('result').innerHTML = `<div class="card" style="text-align:center; padding: 3rem 1rem; color: var(--color-text-secondary);">「${escHtml(query)}」は見つかりませんでした。<br>必要なら製品追加を依頼してください。<br><button type="button" class="ai-research-btn" style="margin-top:16px;" onclick="seedProductRequest(${researchQuery})">この製品を追加依頼</button></div>`;
     currentKey = null;
     return; 
   }
@@ -1229,51 +1162,8 @@ function escHtml(value) {
   }[ch]));
 }
 
-function loadSavedAiKey() {
-  const input = document.getElementById('ai-api-key');
-  const save = document.getElementById('ai-save-key');
-  const providerSelect = document.getElementById('ai-provider');
-  if (!input || !save || !providerSelect) return;
-  updateAiProviderHelp();
-  const provider = providerSelect.value || 'openai';
-  const saved = localStorage.getItem(AI_KEY_STORAGE_PREFIX + provider) || '';
-  if (saved) {
-    input.value = saved;
-    save.checked = true;
-  }
-  save.addEventListener('change', () => {
-    const currentProvider = providerSelect.value || 'openai';
-    if (save.checked && input.value.trim()) localStorage.setItem(AI_KEY_STORAGE_PREFIX + currentProvider, input.value.trim());
-    if (!save.checked) localStorage.removeItem(AI_KEY_STORAGE_PREFIX + currentProvider);
-  });
-  input.addEventListener('input', () => {
-    const currentProvider = providerSelect.value || 'openai';
-    if (save.checked) localStorage.setItem(AI_KEY_STORAGE_PREFIX + currentProvider, input.value.trim());
-  });
-}
 
-function updateAiProviderHelp() {
-  const providerSelect = document.getElementById('ai-provider');
-  const input = document.getElementById('ai-api-key');
-  const save = document.getElementById('ai-save-key');
-  const help = document.getElementById('ai-provider-help');
-  const provider = providerSelect?.value || 'openai';
-  const info = AI_PROVIDERS[provider] || AI_PROVIDERS.openai;
-  if (input) {
-    input.placeholder = info.placeholder;
-    const saved = localStorage.getItem(AI_KEY_STORAGE_PREFIX + provider) || '';
-    input.value = saved;
-  }
-  if (save) save.checked = !!localStorage.getItem(AI_KEY_STORAGE_PREFIX + provider);
-  if (help) help.textContent = info.help;
-}
 
-function seedAiResearch(query) {
-  const input = document.getElementById('ai-research-input');
-  if (input) input.value = query || document.getElementById('inp').value.trim();
-  document.getElementById('ai-research-result').innerHTML = '';
-  researchMissingProduct();
-}
 
 function seedProductRequest(query) {
   const value = query || document.getElementById('inp').value.trim();
@@ -1285,111 +1175,8 @@ function seedProductRequest(query) {
   if (preview) preview.scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
 
-function setAiResearchBusy(isBusy, message = '') {
-  const btn = document.getElementById('ai-research-btn');
-  const status = document.getElementById('ai-research-status');
-  if (btn) {
-    btn.disabled = isBusy;
-    btn.textContent = isBusy ? '調査中...' : 'AIで調査する';
-  }
-  if (status && message) status.textContent = message;
-}
 
-function renderAiDraft(data) {
-  if (!data || typeof data !== 'object') {
-    return `<div class="ai-draft-text">AIから読み取れる仮評価が返りませんでした。</div>`;
-  }
 
-  const sources = Array.isArray(data.sources) ? data.sources : [];
-  const metrics = data.scores || data.sound || {};
-  const scoreItems = [
-    ['総合', data.score],
-    ['信頼度', data.confidence],
-    ['周波数', metrics.freqResponse],
-    ['歪み/ノイズ', metrics.thdN],
-    ['解像度', metrics.resolution],
-    ['駆動/出力', metrics.outputPower || metrics.drive]
-  ].filter(([, value]) => value !== undefined && value !== null && value !== '');
-
-  const sourceHtml = sources.map((src, idx) => {
-    const url = typeof src === 'string' ? src : src.url;
-    const label = typeof src === 'string' ? `Source ${idx + 1}` : (src.label || src.title || `Source ${idx + 1}`);
-    return url ? `<a class="source-link" href="${escHtml(url)}" target="_blank" rel="noopener noreferrer">${escHtml(label)}</a>` : '';
-  }).join('');
-
-  const pros = Array.isArray(data.pros) ? data.pros : [];
-  const cons = Array.isArray(data.cons) ? data.cons : [];
-
-  return `
-    <div class="ai-draft">
-      <div class="ai-draft-top">
-        <div>
-          <div class="ai-draft-name">${escHtml(data.name || '未登録製品')}</div>
-          <div class="ai-research-sub">${escHtml(data.category || 'カテゴリ未判定')} ${data.price ? ` / ${escHtml(data.price)}` : ''}</div>
-        </div>
-        <div class="ai-draft-badge">${escHtml(data.grade || '仮評価')}</div>
-      </div>
-      <div class="ai-draft-grid">
-        ${scoreItems.map(([label, value]) => `<div class="ai-draft-metric"><strong>${escHtml(value)}</strong>${escHtml(label)}</div>`).join('')}
-      </div>
-      ${data.summary ? `<div class="ai-draft-text">${escHtml(data.summary)}</div>` : ''}
-      ${(pros.length || cons.length) ? `
-        <div class="ai-draft-list">
-          ${pros.length ? `<div><strong style="color:var(--color-text-primary);">強み:</strong> ${pros.map(escHtml).join(' / ')}</div>` : ''}
-          ${cons.length ? `<div><strong style="color:var(--color-text-primary);">注意:</strong> ${cons.map(escHtml).join(' / ')}</div>` : ''}
-        </div>
-      ` : ''}
-      ${data.notes ? `<div class="ai-draft-text">${escHtml(data.notes)}</div>` : ''}
-      ${sourceHtml ? `<div class="ai-draft-sources">${sourceHtml}</div>` : ''}
-      <div class="ai-research-status">これは正式DBには保存されていない仮評価です。根拠URLを確認してからJSONへ追加してください。</div>
-    </div>
-  `;
-}
-
-async function researchMissingProduct() {
-  const input = document.getElementById('ai-research-input');
-  const keyInput = document.getElementById('ai-api-key');
-  const saveKey = document.getElementById('ai-save-key');
-  const resultEl = document.getElementById('ai-research-result');
-  const query = (input?.value || document.getElementById('inp').value || '').trim();
-  const userApiKey = (keyInput?.value || '').trim();
-  const provider = document.getElementById('ai-provider')?.value || 'openai';
-  const providerLabel = AI_PROVIDERS[provider]?.label || 'AI';
-  if (!query) {
-    setAiResearchBusy(false, '調べたい製品名を入力してください。');
-    return;
-  }
-  if (!userApiKey) {
-    setAiResearchBusy(false, `AI仮調査にはあなたの${providerLabel} APIキーが必要です。キー入力に抵抗がある場合は、登録済みDBの検索・根拠リンク確認・管理者への追加依頼を使ってください。`);
-    return;
-  }
-
-  if (saveKey?.checked) localStorage.setItem(AI_KEY_STORAGE_PREFIX + provider, userApiKey);
-  else localStorage.removeItem(AI_KEY_STORAGE_PREFIX + provider);
-
-  setAiResearchBusy(true, `あなたの${providerLabel} APIキーで公式仕様と第三者情報を検索しています。数十秒かかることがあります。`);
-  resultEl.innerHTML = '';
-
-  try {
-    const res = await fetch(AI_RESEARCH_ENDPOINT, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ query, provider, userApiKey })
-    });
-    const payload = await res.json().catch(() => ({}));
-    if (!res.ok) throw new Error(payload.error || `HTTP ${res.status}`);
-
-    setAiResearchBusy(false, '仮評価を生成しました。正式追加前に根拠URLを確認してください。');
-    resultEl.innerHTML = renderAiDraft(payload.product || payload);
-  } catch (err) {
-    const isFile = location.protocol === 'file:';
-    const serverHint = isFile
-      ? 'file://で開いている場合は、ローカルサーバー http://127.0.0.1:8787/index.html を起動して使います。'
-      : 'サーバー側のOPENAI_API_KEY設定を確認してください。';
-    setAiResearchBusy(false, `AI仮調査を実行できませんでした。${serverHint}`);
-    resultEl.innerHTML = `<div class="ai-draft"><div class="ai-draft-text">${escHtml(err.message)}</div></div>`;
-  }
-}
 
 function renderEvidence(d) {
   const ev = d.evidence;
@@ -1554,11 +1341,11 @@ function renderCard(d) {
   
   const legendHtml = `
     <div style="font-size: 12px; line-height: 1.6; color: var(--color-text-secondary); background: var(--color-background-secondary); padding: 12px; border-radius: 8px; margin-bottom: 16px; text-align: left;">
-      <div style="margin-bottom: 4px;"><span style="color: var(--color-text-primary); font-weight: 700;">測定限界 (110)</span>：測定機器や公表データ上でも差がほぼ見えない、または測定誤差に埋もれる領域。</div>
-      <div style="margin-bottom: 4px;"><span style="color: var(--color-text-primary); font-weight: 700;">聴覚限界 (100)</span>：測定差は残っていても、人間の耳では通常条件で差として判別しにくい領域。</div>
-      <div style="margin-bottom: 4px;"><span style="color: #10B981; font-weight: 700;">理想水準 (90)</span>：実用上はかなり優秀だが、条件によっては可聴差が残る領域。</div>
-      <div><span style="color: #F59E0B; font-weight: 700;">実用水準 (80)</span>：普通に使うには十分。注意深く聴くと癖や限界が分かることがあります。</div>
-      <div style="margin-top: 6px;">※100/110はメーカー宣伝やレビュー感想ではなく、測定値・仕様値が閾値を満たす場合だけ付けます。</div>
+      <div style="margin-bottom: 4px;"><span style="color: var(--color-text-primary); font-weight: 700;">測定限界 (110)</span>：測定器や公表スペック上でも余裕が大きい領域。再生系ならSINAD 115〜120dB級、DR 125〜130dB級などが目安。</div>
+      <div style="margin-bottom: 4px;"><span style="color: var(--color-text-primary); font-weight: 700;">聴覚限界 (100)</span>：通常音量では差がかなり出にくい領域。再生系ならSINAD約100dB、DR約120dB級を目安にします。</div>
+      <div style="margin-bottom: 4px;"><span style="color: #10B981; font-weight: 700;">理想水準 (90)</span>：かなり高性能。多くの用途で透明に近いが、高感度IEM・大音量・録音ゲインなど条件次第で差が残ることがあります。</div>
+      <div><span style="color: #F59E0B; font-weight: 700;">実用水準 (80)</span>：普通に使える水準。上位機との差や相性が測定・使用条件で見えやすい領域です。</div>
+      <div style="margin-top: 6px;">※100/110は価格やブランドではなく、測定値・仕様値が閾値を満たす場合だけ付けます。マイクやスピーカーは別の物理条件も見ます。</div>
     </div>
   `;
 
@@ -1707,11 +1494,11 @@ function updateModalContent() {
   
   const legendHtmlModal = `
     <div style="font-size: 12px; line-height: 1.6; color: var(--color-text-secondary); background: var(--color-background-secondary); padding: 12px; border-radius: 8px; margin-top: 16px; text-align: left; cursor: default;" onclick="event.stopPropagation()">
-      <div style="margin-bottom: 4px;"><span style="color: var(--color-text-primary); font-weight: 700;">測定限界 (110)</span>：測定機器や公表データ上でも差がほぼ見えない、または測定誤差に埋もれる領域。</div>
-      <div style="margin-bottom: 4px;"><span style="color: var(--color-text-primary); font-weight: 700;">聴覚限界 (100)</span>：測定差は残っていても、人間の耳では通常条件で差として判別しにくい領域。</div>
-      <div style="margin-bottom: 4px;"><span style="color: #10B981; font-weight: 700;">理想水準 (90)</span>：実用上はかなり優秀だが、条件によっては可聴差が残る領域。</div>
-      <div><span style="color: #F59E0B; font-weight: 700;">実用水準 (80)</span>：普通に使うには十分。注意深く聴くと癖や限界が分かることがあります。</div>
-      <div style="margin-top: 6px;">※100/110はメーカー宣伝やレビュー感想ではなく、測定値・仕様値が閾値を満たす場合だけ付けます。</div>
+      <div style="margin-bottom: 4px;"><span style="color: var(--color-text-primary); font-weight: 700;">測定限界 (110)</span>：測定器や公表スペック上でも余裕が大きい領域。再生系ならSINAD 115〜120dB級、DR 125〜130dB級などが目安。</div>
+      <div style="margin-bottom: 4px;"><span style="color: var(--color-text-primary); font-weight: 700;">聴覚限界 (100)</span>：通常音量では差がかなり出にくい領域。再生系ならSINAD約100dB、DR約120dB級を目安にします。</div>
+      <div style="margin-bottom: 4px;"><span style="color: #10B981; font-weight: 700;">理想水準 (90)</span>：かなり高性能。多くの用途で透明に近いが、高感度IEM・大音量・録音ゲインなど条件次第で差が残ることがあります。</div>
+      <div><span style="color: #F59E0B; font-weight: 700;">実用水準 (80)</span>：普通に使える水準。上位機との差や相性が測定・使用条件で見えやすい領域です。</div>
+      <div style="margin-top: 6px;">※100/110は価格やブランドではなく、測定値・仕様値が閾値を満たす場合だけ付けます。マイクやスピーカーは別の物理条件も見ます。</div>
     </div>
   `;
   
